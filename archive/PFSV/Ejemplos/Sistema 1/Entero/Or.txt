@@ -1,0 +1,21 @@
+# Obtiene una or, entre el primer y segundo bit de cada celda,
+# el resultado lo escribe en el tercer bit, el cuál debe poseer cero
+# como estado inicial.
+
+
+DECIMAL
+
+CANTIDAD_DE_PARAMETROS_DE_INSTRUCCION_MAP  5
+
+# Ingreso de datos distribuídos
+DATO1=138, DATO2=40, DATO3=0, DATO4=0
+
+EXADECIMAL
+
+# Código de                    Dato      Dirección
+# Operación   Dato   Máscara   Patrón    Patrón  
+     0         1       1         7         0
+     1         4       4         7         0 
+     0         2       2         7         0
+     1         4       4         7         0
+

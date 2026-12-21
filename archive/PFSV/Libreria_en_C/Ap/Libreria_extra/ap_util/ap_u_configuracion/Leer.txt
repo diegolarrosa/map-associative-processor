@@ -1,0 +1,7 @@
+CREA FUNCIONES ÚTILES
+
+El programa principal es: "p_ut_cxx.c"
+Contiene un programa para probar funciones útiles de configuración de datos
+
+Librería: mapadm.c, mapadm.h, mapfap.c, mapfap.h, maputil.c, maputil.h, f_pfsv.c, 
+map2.c, cmap_01.h, stdio.h

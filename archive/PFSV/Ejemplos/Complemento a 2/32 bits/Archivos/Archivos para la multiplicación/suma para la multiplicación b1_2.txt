@@ -1,0 +1,61 @@
+# SUMA DE DOS BITS PARA LA MULTIPLICACION B1 2
+
+# Sistema de codificacion numerica
+DECIMAL
+
+################################################################
+#                                                              #
+#             DECLARA LA CONFIGURACION DEL SISTEMA             #
+#                                                              #
+################################################################
+#                                                              #
+  NOMBRE_DE_SISTEMA_MAP   SIS_MAP_8_POTENCIA_DE_DOS_7
+#                                                              #
+  CANTIDAD_DE_PARAMETROS_DE_INSTRUCCION_MAP     6              #
+  CANTIDAD_DE_BITS_MAP                          8              #
+  CANTIDAD_DE_SALTOS_MAP                        7              #
+  CANTIDAD_DE_SALTOS_ADICIONAL_MAP              0              #
+   SALTO1_MAP                                 1                #
+   SALTO2_MAP                                 2                #
+   SALTO3_MAP                                 4                #
+   SALTO4_MAP                                 8                #
+   SALTO5_MAP                                16                #
+   SALTO6_MAP                                32                #
+   SALTO7_MAP                                64                #
+#                                                              #
+################################################################
+
+# Declara la cantidad de celdas del programa
+CANTIDAD_DE_CELDAS  128
+
+# Formato 'b' de datos
+EXADECIMAL
+#                 tipo   dato      dir     coma
+FORMATO_B_DATO1     4     68       10        0 # multiplicando 8 bits
+FORMATO_B_DATO2     1     68        0        0 # multiplicando en módulo
+
+DECIMAL
+# Ingreso de datos distribuídos
+DATO1=56
+DATO2=-5
+
+#celda5=1
+#celda22=1
+
+# Sistema de codificacion numerica
+EXADECIMAL
+
+################################################################
+# COMIENZO DE INSTRUCCIONES                                    #
+#                                                              #
+#  (Codigo                              (Dato     (Direccion   #
+#  de Op.) (Salto)  (Dato)  (Mascara)   Patron)   Patron)      #
+      0       0         0         0        7d         0
+      1       0        28        38        7d         0
+      0       0         0         6        7d         0
+      1       0         0        28        7d         0
+      0       0         6         6        7d         0
+      1       0        10        38        7d         0
+      7       0         8         8        7c         1
+      6       0        20        20        7c         1
+      1       0        10        18        7c         1

@@ -1,0 +1,9 @@
+CREACIÓN DE FUNCIONES PARA SIMPLIFICAR
+
+"mapsfap"
+
+El programa principal es: "p_ap16_x.c"
+Contiene un programa para probar las funciones de simplificación de "mapfap"
+
+Librería: mapadm.c, mapadm.h, mapfap.c, mapfap.h, maputil.c, maputil.h, f_pfsv.c, 
+map2.c, cmap_01.h, stdio.h

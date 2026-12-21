@@ -1,0 +1,72 @@
+# ARCHIVO NUEVO
+
+
+# Sistema de codificacion numerica
+DECIMAL
+
+################################################################
+#                                                              #
+#             DECLARA LA CONFIGURACION DEL SISTEMA             #
+#                                                              #
+################################################################
+#                                                              #
+  NOMBRE_DE_SISTEMA_MAP   SIS_MAP_5_POTENCIA_DE_DOS_4
+#                                                              #
+  CANTIDAD_DE_PARAMETROS_DE_INSTRUCCION_MAP     6              #
+  CANTIDAD_DE_BITS_MAP                          4              #
+  CANTIDAD_DE_SALTOS_MAP                        5              #
+  CANTIDAD_DE_SALTOS_ADICIONAL_MAP              0              #
+   SALTO1_MAP                                 1                #
+   SALTO2_MAP                                 2                #
+   SALTO3_MAP                                 4                #
+   SALTO4_MAP                                 8                #
+   SALTO5_MAP                                16                #
+#                                                              #
+################################################################
+
+# Declara la cantidad de celdas del programa
+CANTIDAD_DE_CELDAS   32
+
+# Formato 'b' de datos
+
+EXADECIMAL
+#                 tipo   dato      dir     coma
+FORMATO_B_DATO1     1     7c        0        0
+FORMATO_B_DATO2     1     7c        1        0
+#FORMATO_B_DATO3     1     f8        1        0
+
+DECIMAL
+# Ingreso de datos distribuídos
+DATO1=16207
+DATO2=11144
+
+celda25=1
+
+# Sistema de codificacion numerica
+EXADECIMAL
+
+################################################################
+# COMIENZO DE INSTRUCCIONES                                    #
+#                                                              #
+#  (Codigo                              (Dato     (Direccion   #
+#  de Op.) (Salto)  (Dato)  (Mascara)   Patron)   Patron)      #
+      0       0         0         0        1f         0
+      1       0         0         2        1f         0
+      0       0         1         1        1f         0
+      1       0         2         2        1f         0
+      0       0         2         2        1e         1
+      2       0         0         0        1e         0
+      1       0         2         2        1e         0
+      0       0         2         2        1e         0
+      2       1         0         0        1c         0
+      1       0         2         2        1c         0
+      0       0         2         2        1c         0
+      2       2         0         0        18         0
+      1       0         2         2        18         0
+      0       0         2         2        18         0
+      2       3         0         0        10         0
+      1       0         2         2        10         0
+      0       0         2         2        10         0
+      1       0         2         2        10         0
+      2       4         0         0         0         0
+      1       0         2         2         0         0

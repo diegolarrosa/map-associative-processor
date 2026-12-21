@@ -1,0 +1,12 @@
+ Algunas operaciones no producen las cífras que deberían, por lo tanto
+se tienen que arreglar.
+
+ Como por ejemplo:
+
+_La multiplicación
+-La raíz cuadrada
+
+-La raiz cuadrada cuando se acerca a uno, esto genera problemas
+en varias operaciones, como la potencia y el logaritmo ya que 
+necesitan una raíz acumulada. Pero para solucionar este problema
+hay que programar funciones nuevas.

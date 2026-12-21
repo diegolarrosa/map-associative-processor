@@ -1,0 +1,26 @@
+# ---------------------------------------------------------------------------
+# Line-ending policy.
+#
+# The last matching pattern wins, so order matters: general rules first,
+# specific overrides after.
+# ---------------------------------------------------------------------------
+
+# Default: normalise text in the repository, native on checkout.
+* text=auto
+
+# Scripts must keep LF or bash fails with $'\r': command not found
+*.sh        text eol=lf
+*.py        text eol=lf
+Dockerfile  text eol=lf
+
+# ---------------------------------------------------------------------------
+# THE ARCHIVE IS NEVER TOUCHED.
+#
+# -text disables all line-ending conversion, so the bytes checked out are
+# byte-for-byte the bytes committed, on every platform. This is required for
+# docs/history/archive-sha256.txt to verify anywhere, and for the claim that
+# archive/ is unmodified to mean something.
+#
+# Do not remove this line.
+# ---------------------------------------------------------------------------
+archive/** -text

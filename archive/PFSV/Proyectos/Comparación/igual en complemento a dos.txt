@@ -1,0 +1,67 @@
+# IGUALDAD, CON SALTOS EN CASCADA POTENCIA DE DOS
+# PARA NÚMEROS EN COMPLEMENTO A DOS
+
+# igual: el tercer bit de la primer celda es uno
+
+# Sistema de codificacion numerica
+DECIMAL
+
+################################################################
+#                                                              #
+#             DECLARA LA CONFIGURACION DEL SISTEMA             #
+#                                                              #
+################################################################
+#                                                              #
+  NOMBRE_DE_SISTEMA_MAP   SIS_MAP_4_POTENCIA_DE_DOS_5
+#                                                              #
+  CANTIDAD_DE_PARAMETROS_DE_INSTRUCCION_MAP     6              #
+  CANTIDAD_DE_BITS_MAP                          4              #
+  CANTIDAD_DE_SALTOS_MAP                        5              #
+  CANTIDAD_DE_SALTOS_ADICIONAL_MAP              0              #
+   SALTO1_MAP                                 1                #
+   SALTO2_MAP                                 2                #
+   SALTO3_MAP                                 4                #
+   SALTO4_MAP                                 8                #
+   SALTO5_MAP                                16                #
+#                                                              #
+################################################################
+
+# Declara la cantidad de celdas del programa
+CANTIDAD_DE_CELDAS   8
+
+# Formato 'b' de datos
+
+EXADECIMAL
+#                 tipo   dato      dir     coma
+FORMATO_B_DATO1     4     1c        0        0
+FORMATO_B_DATO2     4     1c        1        0
+FORMATO_B_DATO3     1      0        2        0 # resultado
+
+DECIMAL
+# Ingreso de datos distribuídos
+DATO1=56
+DATO2=112
+
+#celda5=1
+#celda22=1
+
+# Sistema de codificacion numerica
+EXADECIMAL
+
+################################################################
+# COMIENZO DE INSTRUCCIONES                                    #
+#                                                              #
+#  (Codigo                              (Dato     (Direccion   #
+#  de Op.) (Salto)  (Dato)  (Mascara)   Patron)   Patron)      #
+      0       0         0         0         7         0
+      1       0         0         4         7         0
+      0       0         0         3         7         0
+      1       0         4         4         7         0
+      0       0         3         3         7         0
+      1       0         4         4         7         0
+      0       0         0         4         6         1
+      3       0         0         4         6         0
+      0       0         0         4         6         0
+      3       1         0         4         4         0
+      0       1         0         4         4         0
+      3       2         0         4         0         0

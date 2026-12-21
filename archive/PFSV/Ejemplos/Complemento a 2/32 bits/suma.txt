@@ -1,0 +1,130 @@
+# SUMA, EN COMPLEMENTO A DOS DE 32 BITS PARA NUMEROS REALES
+
+# REPRESENTACIÓN DE NÚMEROS REALES:
+#PARTE ENTERA.............. 16 BITS
+#PARTE FRACCIONARIA........ 16 BITS 
+
+# Sistema de codificacion numerica
+DECIMAL
+
+################################################################
+#                                                              #
+#             DECLARA LA CONFIGURACION DEL SISTEMA             #
+#                                                              #
+################################################################
+#                                                              #
+  NOMBRE_DE_SISTEMA_MAP   SIS_MAP_8_POTENCIA_DE_DOS_5
+#                                                              #
+  CANTIDAD_DE_PARAMETROS_DE_INSTRUCCION_MAP     6              #
+  CANTIDAD_DE_BITS_MAP                          8              #
+  CANTIDAD_DE_SALTOS_MAP                        5              #
+  CANTIDAD_DE_SALTOS_ADICIONAL_MAP              0              #
+   SALTO1_MAP                                 1                #
+   SALTO2_MAP                                 2                #
+   SALTO3_MAP                                 4                #
+   SALTO4_MAP                                 8                #
+   SALTO5_MAP                                16                #
+#                                                              #
+################################################################
+
+# Declara la cantidad de celdas del programa
+CANTIDAD_DE_CELDAS   32
+
+# Formato 'b' de datos
+
+EXADECIMAL
+#                 tipo   dato      dir     coma
+FORMATO_B_DATO1     4     f8        0        10
+FORMATO_B_DATO2     4     f8        1        10
+FORMATO_B_DATO3     4     f8        2        10
+
+DECIMAL
+# Ingreso de datos distribuídos
+DATO1=1156.001
+DATO2=-5.10022
+
+# Sistema de codificacion numerica
+EXADECIMAL
+
+################################################################
+# COMIENZO DE INSTRUCCIONES                                    #
+#                                                              #
+#  (Codigo                              (Dato     (Direccion   #
+#  de Op.) (Salto)  (Dato)  (Mascara)   Patron)   Patron)      #
+      0       0         0         0        1f         0
+      1       0        14        1c        1f         0
+      0       0         0         3        1f         0
+      1       0         0        14        1f         0
+      0       0         3         3        1f         0
+      1       0         8        1c        1f         0
+      7       0         4         4        1e         1
+      6       0        10        10        1e         1
+      1       0         8         c        1e         1
+      0       0         0         0        1d         2
+      1       0         0        10        1d         2
+      0       0         4         4        1d         2
+      1       0        10        10        1d         2
+      0       0         8         8        1c         1
+      7       0         4         4        1c         2
+      6       0        10        10        1c         2
+      7       0         4         4        1c         3
+      6       0        10        10        1c         3
+      1       0         8         c        1d         2
+      0       0         0         0        1b         4
+      1       0         0        10        1b         4
+      0       0         4         4        1b         4
+      1       0        10        10        1b         4
+      0       0         8         8        18         3
+      7       0         4         4        18         4
+      6       0        10        10        18         4
+      7       0         4         4        18         5
+      6       0        10        10        18         5
+      7       0         4         4        18         6
+      6       0        10        10        18         6
+      7       0         4         4        18         7
+      6       0        10        10        18         7
+      1       0         8         c        1b         4
+      0       0         0         0        1f         0
+      1       0        10        10        1f         0
+      0       0         4         4        16         8
+      7       0         0        10        16         9
+      0       0         4        14        16         9
+      7       0         0        10        16         8
+      0       0        10        10        16         8
+      7       1        10        10        14         8
+      0       0         0         0        10         8
+      1       0         0        10        10         8
+      0       0         0         8        10         7
+      7       0        10        10        10         8
+      7       2        10        10        10         c
+      0       0        10        10        14         8
+      7       1        10        10        14         a
+      0       0        10        10        16         8
+      7       0        10        10        16         9
+      0       0         0        14        17         8
+      1       0        14        14        17         8
+      0       0         4        14        17         8
+      1       0        18        1c        17         8
+      0       0         4         4         e        10
+      7       0         0        10         e        11
+      0       0         4        14         e        11
+      7       0         0        10         e        10
+      0       0        10        10         e        10
+      7       1        10        10         c        10
+      0       0        10        10         c        10
+      7       2        10        10         8        10
+      0       0         0         0         0        10
+      1       0         0        10         0        10
+      0       0         0         8         0         f
+      7       0        10        10         0        10
+      7       3        10        10         0        18
+      0       0        10        10         8        10
+      7       2        10        10         8        14
+      0       0        10        10         c        10
+      7       1        10        10         c        12
+      0       0        10        10         e        10
+      7       0        10        10         e        11
+      0       0         0        14         f        10
+      1       0        14        14         f        10
+      0       0         0        10         f        10
+      1       0        18        1c         f        10

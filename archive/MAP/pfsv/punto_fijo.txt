@@ -1,0 +1,87 @@
+#######################################################################
+#
+#          REPRESENTACIÓN DE NÚMEROS EN PUNTO FIJO:
+#          ---------------------------------------
+#          ---------------------------------------
+#
+#----------------------------------------------------------------------
+#
+#TIPO:
+#----
+#
+#1- MODULO
+#2- SIGNO_Y_MODULO
+#3- COMPLEMENTO_A_UNO
+#4- COMPLEMENTO_A_DOS
+#
+#
+#----------------------------------------------------------------------
+#
+#                   FORMATO DE DATOS:
+#                   ----------------
+#
+#
+#CAMBIA EL FORMATO DE DATOS:
+#--------------------------
+#           
+#FORMATO_DATO1    1        4            0          16           0   
+#                 |        |            |           |           |
+#               tipo    número      posición    cantidad   posición de
+#                       de bits     del bit     de bits      la coma
+#                      que salta    inicial    del número  
+#                     para formar
+#                      un número 
+#
+#
+#ESTADO INICIAL: 
+#--------------
+#
+#FORMATO_DATO1  1   4    0    8    0
+#FORMATO_DATO2  1   4    1    8    0
+#FORMATO_DATO3  1   4    2    8    0
+#FORMATO_DATO4  1   4    3    8    0
+#
+#
+#
+#
+#FORMATO DE DATOS 'B':
+#--------------------
+#
+#
+#FORMATO_B_DATO1    1        5         0           0   
+#                   |        |         |           |
+#                 tipo     dato    dirección   posición de
+#                           del       del       la coma
+#                         patrón    patrón      
+#                         binario   binario
+#                         
+#
+#
+#
+#----------------------------------------------------------------------
+#
+#REPRESENTACIÓN DE NÚMEROS: (AMPLIACIÓN)
+#-------------------------
+#
+#1_____(MODULO)
+#Se ingresa e imprime como 'unsigned int'
+#
+#2_____(SIGNO_Y_MODULO)
+#Se ingresa e imprime como 'int'
+#El último bit indica el signo
+#
+#3_____(COMPLEMENTO_A_UNO)
+#Se ingresa e imprime como 'int'
+#
+#
+#4_____(COMPLEMENTO_A_DOS)
+#Se ingresa e imprime como 'int'
+#
+#----------------------------------------------------------------------
+#
+#EJEMPLO:
+#-------
+#
+#DATO1 = 37.8       
+#
+#######################################################################

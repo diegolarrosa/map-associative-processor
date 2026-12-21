@@ -1,0 +1,19 @@
+# Suma de punto fijo c=a+b, clock_1 por fase. Escalera de 13 saltos (NSALTOS=13), 8 bits por celda.
+# Filas de la suma de 2004: tools/site_trace/clasifica.py. Fila kogge_stone: tools/kogge_stone/ks_suma.cpp, medida.
+fase,8,16,32,64,128,256,512,1024,2048
+"A preparacion",6,6,6,6,6,6,6,6,6
+"B nivel 1",3,3,3,3,3,3,3,3,3
+"C nivel 2 (MAPLOT1)",28,28,28,28,28,28,28,28,28
+"D1 incremento: desplazamiento inicial",0,4,8,12,16,20,24,28,32
+"D2 incremento: prefijo-AND, ida",0,2,6,12,20,30,42,56,72
+"D3 incremento: borra el primer bit",0,2,4,6,8,10,12,14,16
+"D4 incremento: prefijo-AND, vuelta",0,4,10,18,28,40,54,70,88
+"E traslado del acarreo, mitad baja -> alta",0,2,4,6,8,10,12,14,16
+"F difusion del acarreo en la mitad alta",0,3,7,12,18,25,33,42,52
+"G incremento: aplica",0,4,8,12,16,20,24,28,32
+"H actualiza el acarreo",0,1,2,3,4,5,6,7,8
+"W envoltorio C++ de 2008",52,52,52,52,52,52,52,52,52
+"TOTAL = clock_1",89,111,138,170,207,249,296,348,405
+"profundidad de cadena maxima",1,1,1,1,1,1,1,1,1
+"kogge_stone (nucleo, sin envoltorio; medido)",60,74,88,102,116,130,144,158,172
+"kogge_stone profundidad de cadena maxima",1,1,1,1,1,1,1,1,1

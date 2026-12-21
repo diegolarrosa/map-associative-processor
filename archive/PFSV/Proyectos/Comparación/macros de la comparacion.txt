@@ -1,0 +1,186 @@
+# macros PARA LA COMPARACION
+
+DECIMAL
+
+VERIFICA_CONFIGURACION CANTIDAD_DE_PARAMETROS_DE_INSTRUCCION_MAP == 6
+
+VERIFICA_CONFIGURACION CANTIDAD_DE_BITS_MAP >= 4
+
+VERIFICA_CONFIGURACION CANTIDAD_DE_SALTOS_MAP >= 4
+VERIFICA_CONFIGURACION SALTO1_MAP == 1
+VERIFICA_CONFIGURACION SALTO2_MAP == 2
+VERIFICA_CONFIGURACION SALTO3_MAP == 4
+VERIFICA_CONFIGURACION SALTO4_MAP == 8
+
+EXADECIMAL
+
+COMIENZO_DE_MACRO IGUAL_8_BITS
+EXADECIMAL
+# para números sin signo
+
+      0       0         0         0         7         0
+      1       0         0         4         7         0
+      0       0         0         3         7         0
+      1       0         4         4         7         0
+      0       0         3         3         7         0
+      1       0         4         4         7         0
+      0       0         0         4         6         1
+      3       0         0         4         6         0
+      0       0         0         4         6         0
+      3       1         0         4         4         0
+      0       1         0         4         4         0
+      3       2         0         4         0         0
+
+FIN_DE_MACRO
+
+COMIENZO_DE_MACRO MENOR_O_IGUAL_8_BITS
+EXADECIMAL
+# para números sin signo
+
+      0       0         0         0         7         0
+      1       0         0         c         7         0
+      0       0         2         3         7         0
+      1       0         4         4         7         0
+      0       0         4         4         6         0
+      3       0         4         4         6         1
+      0       0         4         4         6         1
+      3       1         4         4         4         3
+      0       0         0         0         0         7
+      1       0         0         4         0         7
+      0       0         2         3         0         7
+      1       0         4         4         0         7
+      3       2         4         4         0         3
+      0       0         4         4         4         3
+      3       1         4         4         4         1
+      0       0         4         4         6         1
+      3       0         4         4         6         0
+      0       0         1         7         7         0
+      1       0         8         8         7         0
+
+      0       0         8         8         6         0
+      3       0         8         8         6         1
+      0       0         8         8         6         1
+      3       1         8         8         4         3
+      0       0         1         7         0         7
+      3       2         8         8         0         3
+      0       0         8         8         4         3
+      3       1         8         8         4         1
+      0       0         8         8         6         1
+      3       0         8         8         6         0
+
+FIN_DE_MACRO
+
+
+COMIENZO_DE_MACRO MAYOR_O_IGUAL_8_BITS
+EXADECIMAL
+# para números sin signo
+
+      0       0         0         0         7         0
+      1       0         0         c         7         0
+      0       0         1         3         7         0
+      1       0         4         4         7         0
+      0       0         4         4         6         0
+      3       0         4         4         6         1
+      0       0         4         4         6         1
+      3       1         4         4         4         3
+      0       0         0         0         0         7
+      1       0         0         4         0         7
+      0       0         1         3         0         7
+      1       0         4         4         0         7
+      3       2         4         4         0         3
+      0       0         4         4         4         3
+      3       1         4         4         4         1
+      0       0         4         4         6         1
+      3       0         4         4         6         0
+      0       0         2         7         7         0
+      1       0         8         8         7         0
+
+      0       0         8         8         6         0
+      3       0         8         8         6         1
+      0       0         8         8         6         1
+      3       1         8         8         4         3
+      0       0         2         7         0         7
+      3       2         8         8         0         3
+      0       0         8         8         4         3
+      3       1         8         8         4         1
+      0       0         8         8         6         1
+      3       0         8         8         6         0
+
+FIN_DE_MACRO
+
+COMIENZO_DE_MACRO MENOR_O_IGUAL_8_BITS_EN_COMPLEMENTO_A_DOS
+EXADECIMAL
+# para números en complemento a dos
+
+      0       0         0         0         7         0
+      1       0         0         c         7         0
+      0       0         2         3         7         0
+      1       0         4         4         7         0
+      0       0         4         4         6         0
+      3       0         4         4         6         1
+      0       0         4         4         6         1
+      3       1         4         4         4         3
+      0       0         0         0         0         7
+      1       0         0         4         0         7
+      0       0         1         3         0         7
+      1       0         4         4         0         7
+      3       2         4         4         0         3
+      0       0         4         4         4         3
+      3       1         4         4         4         1
+      0       0         4         4         6         1
+      3       0         4         4         6         0
+      0       0         1         7         7         0
+      1       0         8         8         7         0
+
+      0       0         8         8         6         0
+      3       0         8         8         6         1
+      0       0         8         8         6         1
+      3       1         8         8         4         3
+      0       0         2         7         0         7
+      3       2         8         8         0         3
+      0       0         8         8         4         3
+      3       1         8         8         4         1
+      0       0         8         8         6         1
+      3       0         8         8         6         0
+
+FIN_DE_MACRO
+
+
+COMIENZO_DE_MACRO MAYOR_O_IGUAL_8_BITS_EN_COMPLEMENTO_A_DOS
+EXADECIMAL
+# para números en complemento a dos
+
+      0       0         0         0         7         0
+      1       0         0         c         7         0
+      0       0         1         3         7         0
+      1       0         4         4         7         0
+      0       0         4         4         6         0
+      3       0         4         4         6         1
+      0       0         4         4         6         1
+      3       1         4         4         4         3
+      0       0         0         0         0         7
+      1       0         0         4         0         7
+      0       0         2         3         0         7
+      1       0         4         4         0         7
+      3       2         4         4         0         3
+      0       0         4         4         4         3
+      3       1         4         4         4         1
+      0       0         4         4         6         1
+      3       0         4         4         6         0
+      0       0         2         7         7         0
+      1       0         8         8         7         0
+
+      0       0         8         8         6         0
+      3       0         8         8         6         1
+      0       0         8         8         6         1
+      3       1         8         8         4         3
+      0       0         1         7         0         7
+      3       2         8         8         0         3
+      0       0         8         8         4         3
+      3       1         8         8         4         1
+      0       0         8         8         6         1
+      3       0         8         8         6         0
+
+FIN_DE_MACRO
+
+

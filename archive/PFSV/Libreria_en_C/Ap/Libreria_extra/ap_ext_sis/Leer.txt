@@ -1,0 +1,10 @@
+CREA UNA EXTENSIÓN DEL SISTEMA DE SIMULACIÓN
+
+El programa principal es: "p_ap4_xx.c"
+
+Librería: mapadm.c, mapadm.h, mapfap.c, mapfap.h, maputil.c, maputil.h, f_pfsv.c, 
+map2.c, cmap_01.h, stdio.h
+
+ARCHIVO CREADO:
+
+mapext.c

@@ -1,0 +1,108 @@
+# ARCHIVO NUEVO
+
+
+# Sistema de codificacion numerica
+DECIMAL
+
+################################################################
+#                                                              #
+#             DECLARA LA CONFIGURACION DEL SISTEMA             #
+#                                                              #
+################################################################
+#                                                              #
+  NOMBRE_DE_SISTEMA_MAP   SIS_MAP_4_POTENCIA_DE_DOS_10
+#                                                              #
+  CANTIDAD_DE_PARAMETROS_DE_INSTRUCCION_MAP     6              #
+  CANTIDAD_DE_BITS_MAP                          4              #
+  CANTIDAD_DE_SALTOS_MAP                       10              #
+  CANTIDAD_DE_SALTOS_ADICIONAL_MAP              0              #
+   SALTO1_MAP                                 1                #
+   SALTO2_MAP                                 2                #
+   SALTO3_MAP                                 4                #
+   SALTO4_MAP                                 8                #
+   SALTO5_MAP                                16                #
+   SALTO6_MAP                                32                #
+   SALTO7_MAP                                64                #
+   SALTO8_MAP                               128                #
+   SALTO9_MAP                               256                #
+   SALTO10_MAP                              512                #
+#                                                              #
+################################################################
+
+# Declara la cantidad de celdas del programa
+CANTIDAD_DE_CELDAS   1024
+
+# Formato 'b' de datos
+
+EXADECIMAL
+#                 tipo   dato      dir     coma
+FORMATO_B_DATO1     1     fc        0        0
+FORMATO_B_DATO2     1     fc        1        0
+#FORMATO_B_DATO3     1     f8        1        0
+
+DECIMAL
+# Ingreso de datos distribuídos
+DATO1=16208000
+DATO2=111440
+
+EXADECIMAL
+#celda5=1
+celda322=f
+
+# Sistema de codificacion numerica
+EXADECIMAL
+
+################################################################
+# COMIENZO DE INSTRUCCIONES                                    #
+#                                                              #
+#  (Codigo                              (Dato     (Direccion   #
+#  de Op.) (Salto)  (Dato)  (Mascara)   Patron)   Patron)      #
+      0       0         0         0       3ff         0
+      1       0         0         6       3ff         0
+      0       0         1         1       3ff         0
+      1       0         2         2       3ff         0
+      7       0         2         2       3fe         1
+      0       0         2         2       3fe         1
+      7       1         2         2       3fc         3
+      0       0         2         2       3fc         3
+      7       2         2         2       3f8         7
+      0       0         2         2       3f8         7
+      7       3         2         2       3f0         f
+      0       0         2         2       3f0         f
+      7       4         2         2       3e0        1f
+      0       0         2         2       3e0        1f
+      7       5         2         2       3c0        3f
+      0       0         2         2       3c0        3f
+      7       6         2         2       380        7f
+      0       0         2         2       380        7f
+      7       7         2         2       300        ff
+      0       0         2         2       300        ff
+      7       8         2         2       200       1ff
+      0       0         2         2       3fe         1
+      7       0         4         4       3fe         0
+      0       0         0         0         0         0
+      1       0         0         4         0         0
+      0       0         2         2       3fe         0
+      7       0         4         4       3fe         1
+      0       0         4         4       200         0
+      7       8         4         4       200       100
+      0       0         4         4       300         0
+      7       7         4         4       300        80
+      0       0         4         4       380         0
+      7       6         4         4       380        40
+      0       0         4         4       3c0         0
+      7       5         4         4       3c0        20
+      0       0         4         4       3e0         0
+      7       4         4         4       3e0        10
+      0       0         4         4       3f0         0
+      7       3         4         4       3f0         8
+      0       0         4         4       3f8         0
+      7       2         4         4       3f8         4
+      0       0         4         4       3fc         0
+      7       1         4         4       3fc         2
+      0       0         4         4       3fe         0
+      7       0         4         4       3fe         1
+      0       0         0         4       3ff         0
+      1       0         0         1       3ff         0
+      0       0         0         6       3ff         0
+      1       0         1         1       3ff         0

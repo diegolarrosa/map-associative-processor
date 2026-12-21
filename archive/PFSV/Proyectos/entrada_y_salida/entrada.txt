@@ -1,0 +1,87 @@
+# Realiza la entrada de un dato de 8 bits 
+
+
+# Sistema de codificación numérica
+DECIMAL
+
+################################################################
+#                                                              #
+#             DECLARA LA CONFIGURACION DEL SISTEMA             #
+#                                                              #
+################################################################
+#                                                              #
+  NOMBRE_DE_SISTEMA_MAP   SIS_MAP_8_POTENCIA_DE_DOS_5
+#                                                              #
+  CANTIDAD_DE_PARAMETROS_DE_INSTRUCCION_MAP     6              #
+  CANTIDAD_DE_BITS_MAP                          8              #
+  CANTIDAD_DE_SALTOS_MAP                        5              #
+  CANTIDAD_DE_SALTOS_ADICIONAL_MAP              0              #
+   SALTO1_MAP                                 1                #
+   SALTO2_MAP                                 2                #
+   SALTO3_MAP                                 4                #
+   SALTO4_MAP                                 8                #
+   SALTO5_MAP                                16                #
+#                                                              #
+################################################################
+
+# Declara la cantidad de celdas del programa
+CANTIDAD_DE_CELDAS   32
+
+# Formato 'b' de datos
+EXADECIMAL
+#                 tipo   dato      dir     coma
+FORMATO_B_DATO1     4      7        0        0 # dato a ordenar, de la entrada
+FORMATO_B_DATO2     4     70       80        0 # dato ordenado
+FORMATO_B_DATO3     4     70       81        0 # otro dato
+
+DECIMAL
+# Ingreso de datos distribuídos
+#DATO1=56
+#DATO2=5
+
+celda1=25
+
+# Sistema de codificacion numerica
+EXADECIMAL
+
+################################################################
+# COMIENZO DE INSTRUCCIONES                                    #
+#                                                              #
+#  (Codigo                              (Dato     (Direccion   #
+#  de Op.) (Salto)  (Dato)  (Mascara)   Patron)   Patron)      #
+      0       0         1         1         0         0
+      6       4         0         0         0        10
+      1       0         1         1         0        10
+      0       0         2         2         0         0
+      6       4         0         0         0        10
+      6       1         0         0         0        12
+      1       0         1         1         0        12
+      0       0         4         4         0         0
+      6       4         0         0         0        10
+      6       2         0         0         0        14
+      1       0         1         1         0        14
+      0       0         8         8         0         0
+      6       4         0         0         0        10
+      6       2         0         0         0        14
+      6       1         0         0         0        16
+      1       0         1         1         0        16
+      0       0        10        10         0         0
+      6       4         0         0         0        10
+      6       3         0         0         0        18
+      1       0         1         1         0        18
+      0       0        20        20         0         0
+      6       4         0         0         0        10
+      6       3         0         0         0        18
+      6       1         0         0         0        1a
+      1       0         1         1         0        1a
+      0       0        40        40         0         0
+      6       4         0         0         0        10
+      6       3         0         0         0        18
+      6       2         0         0         0        1c
+      1       0         1         1         0        1c
+      0       0        80        80         0         0
+      6       4         0         0         0        10
+      6       3         0         0         0        18
+      6       2         0         0         0        1c
+      6       1         0         0         0        1e
+      1       0         1         1         0        1e

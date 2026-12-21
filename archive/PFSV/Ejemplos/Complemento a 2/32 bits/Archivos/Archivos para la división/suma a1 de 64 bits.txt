@@ -1,0 +1,155 @@
+# SUMA PARA LA DIVISION, EN COMPLEMENTO A DOS DE 64 BITS
+# DE 2 CELDAS POR BIT Y DOBLE LONGITUD.
+
+# Sistema de codificacion numerica
+DECIMAL
+
+################################################################
+#                                                              #
+#             DECLARA LA CONFIGURACION DEL SISTEMA             #
+#                                                              #
+################################################################
+#                                                              #
+  NOMBRE_DE_SISTEMA_MAP   SIS_MAP_8_POTENCIA_DE_DOS_7
+#                                                              #
+  CANTIDAD_DE_PARAMETROS_DE_INSTRUCCION_MAP     6              #
+  CANTIDAD_DE_BITS_MAP                          8              #
+  CANTIDAD_DE_SALTOS_MAP                        7              #
+  CANTIDAD_DE_SALTOS_ADICIONAL_MAP              0              #
+   SALTO1_MAP                                 1                #
+   SALTO2_MAP                                 2                #
+   SALTO3_MAP                                 4                #
+   SALTO4_MAP                                 8                #
+   SALTO5_MAP                                16                #
+   SALTO6_MAP                                32                #
+   SALTO7_MAP                                64                #
+#                                                              #
+################################################################
+
+# Declara la cantidad de celdas del programa
+CANTIDAD_DE_CELDAS  128
+
+# Formato 'b' de datos
+EXADECIMAL
+#                 tipo   dato      dir     coma
+FORMATO_B_DATO1     4    3f0        0        0 # operando 1
+FORMATO_B_DATO2     4    3f0        1        0 # operando 2
+FORMATO_B_DATO3     4    3f0        2        0 # resultado
+
+DECIMAL
+# Ingreso de datos distribuídos
+DATO1=-56222222133311
+DATO2=-20000300
+
+# Sistema de codificacion numerica
+EXADECIMAL
+
+################################################################
+# COMIENZO DE INSTRUCCIONES                                    #
+#                                                              #
+#  (Codigo                              (Dato     (Direccion   #
+#  de Op.) (Salto)  (Dato)  (Mascara)   Patron)   Patron)      #
+      0       0         0         0        7e         0
+      1       0        14        1c        7e         0
+      0       0         0         3        7e         0
+      1       0         0        14        7e         0
+      0       0         3         3        7e         0
+      1       0         8        1c        7e         0
+      7       1         4         4        7c         2
+      6       1        10        10        7c         2
+      1       0         8         c        7c         2
+      0       0         0         0        7a         4
+      1       0         0        10        7a         4
+      0       0         4         4        7a         4
+      1       0        10        10        7a         4
+      0       0         8         8        78         2
+      7       1         4         4        78         4
+      6       1        10        10        78         4
+      7       1         4         4        78         6
+      6       1        10        10        78         6
+      1       0         8         c        7a         4
+      0       0         0         0        76         8
+      1       0         0        10        76         8
+      0       0         4         4        76         8
+      1       0        10        10        76         8
+      0       0         8         8        70         6
+      7       1         4         4        70         8
+      6       1        10        10        70         8
+      7       1         4         4        70         a
+      6       1        10        10        70         a
+      7       1         4         4        70         c
+      6       1        10        10        70         c
+      7       1         4         4        70         e
+      6       1        10        10        70         e
+      1       0         8         c        76         8
+      0       0         0         0        7f         0
+      1       0        10        10        7f         0
+      0       0         4         4        6c        10
+      7       1         0        10        6c        12
+      0       0         4        14        6c        12
+      7       1         0        10        6c        10
+      0       0        10        10        6c        10
+      7       2        10        10        68        10
+      0       0         0         0        60        10
+      1       0         0        10        60        10
+      0       0         0         8        60         e
+      7       1        10        10        60        10
+      7       3        10        10        60        18
+      0       0        10        10        68        10
+      7       2        10        10        68        14
+      0       0        10        10        6c        10
+      7       1        10        10        6c        12
+      0       0         0        14        6e        10
+      1       0        14        14        6e        10
+      0       0         4        14        6e        10
+      1       0        18        1c        6e        10
+      0       0         4         4        5c        20
+      7       1         0        10        5c        22
+      0       0         4        14        5c        22
+      7       1         0        10        5c        20
+      0       0        10        10        5c        20
+      7       2        10        10        58        20
+      0       0        10        10        58        20
+      7       3        10        10        50        20
+      0       0         0         0        40        20
+      1       0         0        10        40        20
+      0       0         0         8        40        1e
+      7       1        10        10        40        20
+      7       4        10        10        40        30
+      0       0        10        10        50        20
+      7       3        10        10        50        28
+      0       0        10        10        58        20
+      7       2        10        10        58        24
+      0       0        10        10        5c        20
+      7       1        10        10        5c        22
+      0       0         0        14        5e        20
+      1       0        14        14        5e        20
+      0       0         0        10        5e        20
+      1       0        18        1c        5e        20
+      0       0         4         4        3c        40
+      7       1         0        10        3c        42
+      0       0         4        14        3c        42
+      7       1         0        10        3c        40
+      0       0        10        10        3c        40
+      7       2        10        10        38        40
+      0       0        10        10        38        40
+      7       3        10        10        30        40
+      0       0        10        10        30        40
+      7       4        10        10        20        40
+      0       0         0         0         0        40
+      1       0         0        10         0        40
+      0       0         0         8         0        3e
+      7       1        10        10         0        40
+      7       5        10        10         0        60
+      0       0        10        10        20        40
+      7       4        10        10        20        50
+      0       0        10        10        30        40
+      7       3        10        10        30        48
+      0       0        10        10        38        40
+      7       2        10        10        38        44
+      0       0        10        10        3c        40
+      7       1        10        10        3c        42
+      0       0         0        14        3e        40
+      1       0        14        14        3e        40
+      0       0         0        10        3e        40
+      1       0        18        1c        3e        40

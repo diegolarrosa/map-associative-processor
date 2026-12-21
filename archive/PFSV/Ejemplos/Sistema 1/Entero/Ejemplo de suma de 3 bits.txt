@@ -1,0 +1,106 @@
+######################################################################
+#                                                                    #
+#                Ejemplo de una suma de 3 bits                       #
+#                                                                    #
+#                                                                    #
+# El siguiente ejemplo muestra como se programa una suma de dos      #
+# números enteros sin signo de tres bits. Se realiza sobre palabras  #
+# de cuatro celdas.                                                  #
+# El primer operando se carga en los primeros tres bits de la primer #
+# celda, el segundo operando se carga en los primeros tres bits de   #
+# la segunda celda, y el resultado se escribe en la tercer celda.    #
+#                                                                    #  
+#                                                                    #
+######################################################################
+
+DECIMAL
+
+CANTIDAD_DE_PARAMETROS_DE_INSTRUCCION_MAP  5
+
+CANTIDAD_DE_CELDAS=4 
+
+EXADECIMAL
+
+# Ingreso de datos por celda
+CELDA1=5, CELDA2=4, CELDA3=0, CELDA4=0
+
+
+#                 INSTRUCCIONES:
+#
+# Código de                    Dato      Dirección
+# Operación   Dato   Máscara   Patrón    Patrón  
+     0         0       0         0         2 
+     1         0       F         0         2 
+     4         1       1         0         0 
+     6         0       0         0         1 
+     6         0       1         0         1 
+     6         0       0         0         2 
+     7         1       1         0         2 
+     4         0       1         0         0 
+     6         0       0         0         1 
+     6         1       1         0         1 
+     6         0       0         0         2 
+     7         1       1         0         2 
+     4         1       1         0         0 
+     6         0       0         0         1 
+     6         1       1         0         1 
+     6         0       0         0         2 
+     7         2       2         0         2 
+     4         2       2         0         0 
+     6         0       0         0         1 
+     6         2       2         0         1 
+     6         0       0         0         2 
+     7         4       4         0         2 
+     4         0       2         0         0 
+     6         0       0         0         1 
+     6         2       2         0         1 
+     6         0       0         0         2 
+     6         2       2         0         2 
+     5         4       6         0         2 
+     4         2       2         0         0 
+     6         0       0         0         1 
+     6         0       2         0         1 
+     6         0       0         0         2 
+     6         2       2         0         2 
+     5         4       6         0         2 
+     4         0       2         0         0 
+     6         0       0         0         1 
+     6         2       2         0         1 
+     6         0       0         0         2 
+     6         0       4         0         2 
+     1         2       2         0         2 
+     4         2       2         0         0 
+     6         0       0         0         1 
+     6         0       2         0         1 
+     6         0       0         0         2 
+     6         0       4         0         2 
+     1         2       2         0         2 
+     4         4       4         0         0 
+     6         0       0         0         1 
+     6         4       4         0         1 
+     6         0       0         0         2 
+     7         8       8         0         2 
+     4         0       4         0         0 
+     6         0       0         0         1 
+     6         4       4         0         1 
+     6         0       0         0         2 
+     6         4       4         0         2 
+     5         8       C         0         2 
+     4         4       4         0         0 
+     6         0       0         0         1 
+     6         0       4         0         1 
+     6         0       0         0         2 
+     6         4       4         0         2 
+     5         8       C         0         2 
+     4         0       4         0         0 
+     6         0       0         0         1 
+     6         4       4         0         1 
+     6         0       0         0         2 
+     6         0       8         0         2 
+     1         4       4         0         2 
+     4         4       4         0         0 
+     6         0       0         0         1 
+     6         0       4         0         1 
+     6         0       0         0         2 
+     6         0       8         0         2 
+     1         4       4         0         2 

@@ -1,0 +1,272 @@
+# MULTIPLICACION, EN COMPLEMENTO A UNO DE 32 BITS PARA NUMEROS REALES
+# DE 2 CELDAS POR BIT, DOBLE LONGITUD Y DISTRIBUCIÓN COMPLEJA.
+
+# REPRESENTACIÓN DE NÚMEROS REALES:
+#PARTE ENTERA.............. 16 BITS
+#PARTE FRACCIONARIA........ 16 BITS 
+
+# Sistema de codificacion numerica
+DECIMAL
+
+################################################################
+#                                                              #
+#             DECLARA LA CONFIGURACION DEL SISTEMA             #
+#                                                              #
+################################################################
+#                                                              #
+  NOMBRE_DE_SISTEMA_MAP   SIS_MAP_8_POTENCIA_DE_DOS_7
+#                                                              #
+  CANTIDAD_DE_PARAMETROS_DE_INSTRUCCION_MAP     6              #
+  CANTIDAD_DE_BITS_MAP                          8              #
+  CANTIDAD_DE_SALTOS_MAP                        7              #
+  CANTIDAD_DE_SALTOS_ADICIONAL_MAP              0              #
+   SALTO1_MAP                                 1                #
+   SALTO2_MAP                                 2                #
+   SALTO3_MAP                                 4                #
+   SALTO4_MAP                                 8                #
+   SALTO5_MAP                                16                #
+   SALTO6_MAP                                32                #
+   SALTO7_MAP                                64                #
+#                                                              #
+################################################################
+
+# Declara la cantidad de celdas del programa
+CANTIDAD_DE_CELDAS  128
+
+EXADECIMAL
+
+INCLUIR "macros de la multiplicacion b1 de 32 bits.txt"
+
+# Formato 'b' de datos
+EXADECIMAL
+#                 tipo   dato      dir     coma
+FORMATO_B_DATO1     3    1e8      210       10 # multiplicador 32 bits
+FORMATO_B_DATO2     3    1e8       10       10 # multiplicando 32 bits
+FORMATO_B_DATO3     3    3e8        1       20 # resultado 64 bits
+
+FORMATO_B_DATO4     3    3e8        3       20 # resultado 64 bits
+
+FORMATO_B_DATO5     3    1e8      200        0 # multiplicador en módulo
+FORMATO_B_DATO6     3    1e8        0        0 # multiplicando en módulo
+
+DECIMAL
+# Ingreso de datos distribuídos
+
+DATO1=31271.07027
+DATO2=8540.13399
+
+#Sistema de codificacion numerica
+EXADECIMAL
+
+################################################################
+# COMIENZO DE INSTRUCCIONES                                    #
+#                                                              #
+#  (Codigo                              (Dato     (Direccion   #
+#  de Op.) (Salto)  (Dato)  (Mascara)   Patron)   Patron)      #
+MACRO CONVIERTE_COMPLEMENTO_A_UNO_EN_MODULO
+      0       0         0         0        3d         2
+      1       0         0         4        3d         2
+      0       0         1         1        3d        40
+      1       0         0         1        3d        40
+      6       1         0         0        3d        42
+      3       6         4         4        3d         2
+      0       0         0         0        7f         2
+      1       0         0         2        7f         2
+MACRO EXPANCION_1
+      2       1         1         1        3d         0
+      1       0         2         2        3d         0
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_2
+      3       1         0         2        7d         0
+      2       1         8         8        7d         0
+      1       0         2         2        7d         0
+      2       0        10        10        7c         1
+      7       0         2         2        7c         2
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_1_M
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_2
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+#-----------------------------------------------------
+
+MACRO SUMA_B1_2_M
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_1_M
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_2
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_1_M
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO SUMA_B1_2_M
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_2
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_1_M
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_2
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+#-----------------------------------------------------
+
+MACRO SUMA_B1_2_M
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_1_M
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_2
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_1_M
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO SUMA_B1_2_M
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_2
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_1_M
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_2
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO SUMA_B1_2_M
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_1_M
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+#-----------------------------------------------------
+
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_2
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_1_M
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO SUMA_B1_2_M
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_2
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_1_M
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_2
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO SUMA_B1_2_M
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_1_M
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+#-----------------------------------------------------
+
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_2
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_1_M
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO SUMA_B1_2_M
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_2
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_1_M
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_2
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO SUMA_B1_2_M
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_1_M
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+#-----------------------------------------------------
+
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_2
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_1_M
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO SUMA_B1_2_M
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_2
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+MACRO DESPLAZAMIENTO_DEL_MULTIPLICANDO
+MACRO SUMA_B1_1
+MACRO EXPANCION_1_M
+MACRO COPIA_CONDICIONAL_DE_SUMA_1
+
+      0       0         0         0        7d         0
+      1       0         0         4        7d         0
+      0       0         2         2        7d         2
+      1       0         0         2        7d         2
+      7       1         4         4        7d         0
+      1       0         0         4         1         0
+MACRO SUMA_FINAL
+      0       0         0         0        7f         0
+      1       0         0         2        7f         0
+      0       0         8         8        7d         0
+      1       0         2         2        7d         0
+MACRO CONVERSION_B1_FINAL_A_COMPLEMENTO_A_UNO

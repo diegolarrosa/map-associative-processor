@@ -1,0 +1,6 @@
+
+El programa principal es: "p_ap11_x.c"
+Contiene un programa para probar las funciones de multiplicación
+
+Librería: mapadm.c, mapadm.h, mapfap.c, mapfap.h, maputil.c, maputil.h, f_pfsv.c, 
+map2.c, cmap_01.h, stdio.h

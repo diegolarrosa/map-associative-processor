@@ -1,0 +1,3 @@
+  Cambios que se quieren hacer:
+
+1- Probar que hace lenta la simulación rápida

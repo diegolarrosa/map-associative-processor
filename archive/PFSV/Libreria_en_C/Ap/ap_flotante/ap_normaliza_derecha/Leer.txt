@@ -1,0 +1,6 @@
+
+El programa principal es: "p_ap19_x.c"
+Contiene un programa para probar las funciones normalización a la derecha
+
+Librería: mapadm.c, mapadm.h, mapfap.c, mapfap.h, maputil.c, maputil.h, f_pfsv.c, 
+map2.c, cmap_01.h, stdio.h

@@ -1,0 +1,24 @@
+# compiled benchmarks (produced by tools/build.sh)
+/pi
+/pi_clang
+/add_scaling
+/a.out
+*.o
+
+# run artifacts
+d.txt
+digits.txt
+*.log
+
+# editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# The archive is committed in full, including its build artefacts.
+!archive/**
+
+# Python
+__pycache__/
+.reproduce/

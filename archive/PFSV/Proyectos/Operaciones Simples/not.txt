@@ -1,0 +1,49 @@
+# Copia el primer bit negado en el segundo bit en todas las celdas. 
+
+
+# Sistema de codificación numérica
+DECIMAL
+
+################################################################
+#                                                              #
+#             DECLARA LA CONFIGURACION DEL SISTEMA             #
+#                                                              #
+################################################################
+#                                                              #
+  NOMBRE_DE_SISTEMA_MAP   SIS_MAP_8_BITS
+#                                                              #
+  CANTIDAD_DE_PARAMETROS_DE_INSTRUCCION_MAP     6              #
+  CANTIDAD_DE_BITS_MAP                          4              #
+  CANTIDAD_DE_SALTOS_MAP                        1              #
+  CANTIDAD_DE_SALTOS_ADICIONAL_MAP              0              #
+   SALTO1_MAP                                 1                #
+#                                                              #
+################################################################
+
+# Declara la cantidad de celdas del programa
+CANTIDAD_DE_CELDAS  32
+
+EXADECIMAL
+
+# Ingreso de datos por celda
+CELDA1=a, CELDA2=4, CELDA3=7, CELDA4=c 
+CELDA5=1, CELDA6=5, CELDA7=4, CELDA8=f
+CELDA9=0, CELDA10=7,CELDA11=2,CELDA12=6 
+CELDA13=1,CELDA14=5,CELDA15=1,CELDA16=b
+CELDA17=a,CELDA18=4,CELDA19=7,CELDA20=c 
+CELDA21=1,CELDA22=5,CELDA23=4,CELDA24=f
+CELDA25=0,CELDA26=7,CELDA27=2,CELDA28=6 
+CELDA29=1,CELDA30=5,CELDA31=1,CELDA32=b
+
+# Sistema de codificación numérica
+EXADECIMAL
+
+################################################################
+# COMIENZO DE INSTRUCCIONES                                    #
+#                                                              #
+#  (Codigo                              (Dato     (Direccion   #
+#  de Op.) (Salto)  (Dato)  (Mascara)   Patron)   Patron)      #
+      0       0         0         0        1f         0
+      1       0         0         2        1f         0
+      0       0         0         1        1f         0
+      1       0         2         2        1f         0

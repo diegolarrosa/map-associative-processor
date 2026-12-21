@@ -1,0 +1,6 @@
+
+El programa principal es: "p_ap3_xx.c"
+Contiene un programa para probar las funciones de manipulación de bits
+
+Librería: mapadm.c, mapadm.h, mapfap.c, mapfap.h, maputil.c, maputil.h, f_pfsv.c, 
+map2.c, cmap_01.h, stdio.h

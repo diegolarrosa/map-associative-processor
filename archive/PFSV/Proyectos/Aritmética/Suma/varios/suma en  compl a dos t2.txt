@@ -1,0 +1,83 @@
+# SUMA, EN COMPLEMENTO A DOS DE 8 BITS CON 2 CELDAS POR BIT
+
+# Sistema de codificacion numerica
+DECIMAL
+
+################################################################
+#                                                              #
+#             DECLARA LA CONFIGURACION DEL SISTEMA             #
+#                                                              #
+################################################################
+#                                                              #
+  NOMBRE_DE_SISTEMA_MAP   SIS_MAP_8_POTENCIA_DE_DOS_5
+#                                                              #
+  CANTIDAD_DE_PARAMETROS_DE_INSTRUCCION_MAP     6              #
+  CANTIDAD_DE_BITS_MAP                          8              #
+  CANTIDAD_DE_SALTOS_MAP                        5              #
+  CANTIDAD_DE_SALTOS_ADICIONAL_MAP              0              #
+   SALTO1_MAP                                 1                #
+   SALTO2_MAP                                 2                #
+   SALTO3_MAP                                 4                #
+   SALTO4_MAP                                 8                #
+   SALTO5_MAP                                16                #
+#                                                              #
+################################################################
+
+# Declara la cantidad de celdas del programa
+CANTIDAD_DE_CELDAS   16
+
+# Formato 'b' de datos
+
+EXADECIMAL
+#                 tipo   dato      dir     coma
+FORMATO_B_DATO1     4     70        0        0
+FORMATO_B_DATO2     4     70        1        0
+FORMATO_B_DATO3     4     70        2        0
+
+DECIMAL
+# Ingreso de datos distribuídos
+DATO1=56
+DATO2=-5
+
+#celda5=1
+#celda22=1
+
+# Sistema de codificacion numerica
+EXADECIMAL
+
+################################################################
+# COMIENZO DE INSTRUCCIONES                                    #
+#                                                              #
+#  (Codigo                              (Dato     (Direccion   #
+#  de Op.) (Salto)  (Dato)  (Mascara)   Patron)   Patron)      #
+      0       0         0         0         f         0
+      1       0         4        1c         f         0
+      0       0         0         3         e         0
+      1       0         0         4         e         0
+      0       0         3         3         e         0
+      1       0         8         c         e         0
+      7       1         4         4         c         2
+      6       1         1         3         c         2
+      1       0         8         c         c         2
+      6       1         2         3         c         2
+      1       0         8         c         c         2
+      0       0         4         4         a         4
+      6       0         0         0         a         5
+      0       0         8         8         8         2
+      7       1         4         4         8         4
+      7       0         4         4         8         6
+      2       0         0         0         8         6
+      1       0         0         4         a         4
+      1       0         8         8         8         6
+      0       0         4         4         6         8
+      6       0         0         0         6         9
+      0       0         8         8         0         3
+      7       0         4         4         0         4
+      6       0        10        10         0         4
+      7       0         4         4         0         5
+      6       0        10        10         0         5
+      7       0         4         4         0         6
+      6       0        10        10         0         6
+      7       0         4         4         0         7
+      6       0        10        10         0         7
+      1       0         0         4         3         4

@@ -1,0 +1,16 @@
+PROGRAMA:             "sp4_1.exe"
+--------
+
+Datos:
+
+1_ Celdas: 4 bits cada una
+2_ Cantidad de celdas representadas: 64
+
+Descripción:
+
+Éste programa sirve para probar los valores de la selección por
+patrón. No para la creación de instrucciones, sino para la selección
+de bits, que se utiliza en el ingreso de datos
+
+Comandos:
+

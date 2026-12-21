@@ -1,0 +1,7 @@
+CREA FUNCIONES ÚTILES
+
+El programa principal es: "p_ut_bxx.c"
+Contiene un programa para probar funciones útiles para le entrada y la salida de datos en serie
+
+Librería: mapadm.c, mapadm.h, mapfap.c, mapfap.h, maputil.c, maputil.h, f_pfsv.c, 
+map2.c, cmap_01.h, stdio.h

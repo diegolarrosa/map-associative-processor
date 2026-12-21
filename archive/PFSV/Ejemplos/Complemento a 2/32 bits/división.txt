@@ -1,0 +1,151 @@
+# DIVISION, EN COMPLEMENTO A DOS DE 32 BITS PARA NUMEROS REALES
+# DE 2 CELDAS POR BIT Y DOBLE LONGITUD.
+
+# REPRESENTACIÓN DE NÚMEROS REALES:
+#PARTE ENTERA.............. 16 BITS
+#PARTE FRACCIONARIA........ 16 BITS 
+
+# Sistema de codificacion numerica
+DECIMAL
+
+################################################################
+#                                                              #
+#             DECLARA LA CONFIGURACION DEL SISTEMA             #
+#                                                              #
+################################################################
+#                                                              #
+  NOMBRE_DE_SISTEMA_MAP   SIS_MAP_8_POTENCIA_DE_DOS_7
+#                                                              #
+  CANTIDAD_DE_PARAMETROS_DE_INSTRUCCION_MAP     6              #
+  CANTIDAD_DE_BITS_MAP                          8              #
+  CANTIDAD_DE_SALTOS_MAP                        7              #
+  CANTIDAD_DE_SALTOS_ADICIONAL_MAP              0              #
+   SALTO1_MAP                                 1                #
+   SALTO2_MAP                                 2                #
+   SALTO3_MAP                                 4                #
+   SALTO4_MAP                                 8                #
+   SALTO5_MAP                                16                #
+   SALTO6_MAP                                32                #
+   SALTO7_MAP                                64                #
+#                                                              #
+################################################################
+
+# Declara la cantidad de celdas del programa
+CANTIDAD_DE_CELDAS  128
+
+EXADECIMAL
+
+INCLUIR "macros de la division de 32 bits.txt"
+
+# Formato 'b' de datos
+EXADECIMAL
+#                 tipo   dato      dir     coma
+FORMATO_B_DATO1     4    1f0        8       10 # dividendo 32 bits
+FORMATO_B_DATO2     4    1f0      208       10 # divisor 32 bits
+FORMATO_B_DATO3     4    3f0        1       20 # resultado 64 bits
+
+FORMATO_B_DATO4     1    1f0        1       10 # dividendo en negativo y complemento a dos
+FORMATO_B_DATO5     4    1f0      200       10 # divisor en módulo
+
+DECIMAL
+# Ingreso de datos distribuídos
+DATO1=11130
+DATO2=0.2
+
+# Sistema de codificacion numerica
+EXADECIMAL
+
+################################################################
+# COMIENZO DE INSTRUCCIONES                                    #
+#                                                              #
+#  (Codigo                              (Dato     (Direccion   #
+#  de Op.) (Salto)  (Dato)  (Mascara)   Patron)   Patron)      #
+MACRO CONVIERTE_COMPLEMENTO_A_DOS_EN_NEG_Y_POS
+      0       0         0         0        7f         0
+      1       0         0        3e        7f         0
+      0       0         1         1        3e        40
+      1       0         2         3        3e        40
+MACRO SUMA_DE_64_BITS_A1
+      0       0         0         4         0        7e
+      6       0         0         0         0        7f
+MACRO EXPANSION_PARA_LA_DIVISION_A1
+      1       0         2         2         0         1
+      3       0         0         1        7e         0
+      2       0         4         4        7e         0
+      1       0         1         1        7e         0
+
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+
+MACRO PREPARA_CALCULO_DE_LA_PARTE_FRACCIONARIA
+
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+MACRO PARTE_DE_DIVISION
+
+MACRO CONVIERTE_MODULO_A_COMPLEMENTO_A_DOS

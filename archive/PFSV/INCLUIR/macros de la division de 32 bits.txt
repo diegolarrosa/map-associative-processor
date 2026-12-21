@@ -1,0 +1,377 @@
+# macros PARA LA DIVISION A1 DE 32 BITS
+
+DECIMAL
+
+VERIFICA_CONFIGURACION CANTIDAD_DE_PARAMETROS_DE_INSTRUCCION_MAP == 6
+
+VERIFICA_CONFIGURACION CANTIDAD_DE_BITS_MAP >= 8
+
+VERIFICA_CONFIGURACION CANTIDAD_DE_SALTOS_MAP >= 7
+VERIFICA_CONFIGURACION SALTO1_MAP == 1
+VERIFICA_CONFIGURACION SALTO2_MAP == 2
+VERIFICA_CONFIGURACION SALTO3_MAP == 4
+VERIFICA_CONFIGURACION SALTO4_MAP == 8
+VERIFICA_CONFIGURACION SALTO5_MAP == 16
+VERIFICA_CONFIGURACION SALTO6_MAP == 32
+VERIFICA_CONFIGURACION SALTO7_MAP == 64
+
+EXADECIMAL
+
+COMIENZO_DE_MACRO CONVIERTE_COMPLEMENTO_A_DOS_EN_NEG_Y_POS
+EXADECIMAL
+
+      0       0         0         0        7e         0
+      1       0         0         7        7e         0
+      0       0         1         1         0        3f
+      0       0         0         1         0        7f
+      2       5         0         0        40        1f
+      2       4         0         0        60         f
+      2       3         0         0        70         7
+      2       2         0         0        78         3
+      2       1         0         0        7c         1
+      2       0         0         0        7e         0
+      1       0         6         6        7e         0
+      0       0         1         1        7e         1
+      2       0         0         2        7e         0
+      1       0         1         1        7e         0
+      0       0         0         1        7e         1
+      2       0         2         2        7e         0
+      1       0         1         1        7e         0
+      0       0         1         1        7c         0
+      7       1         0         4        7c         2
+      0       0         1         5        7c         2
+      7       1         0         4        7c         0
+      0       0         4         4        7c         0
+      7       2         4         4        78         0
+      0       0         4         4        78         0
+      7       3         4         4        70         0
+      0       0         4         4        70         0
+      7       4         4         4        60         0
+      0       0         0         0        40         0
+      1       0         0         4        40         0
+      0       0         4         4        60         0
+      7       4         4         4        60        10
+      0       0         4         4        70         0
+      7       3         4         4        70         8
+      0       0         4         4        78         0
+      7       2         4         4        78         4
+      0       0         4         4        7c         0
+      7       1         4         4        7c         2
+      0       0         2         7        7e         0
+      1       0         5         5        7e         0
+      0       0         2         6        7e         0
+      1       0         4         5        7e         0
+
+FIN_DE_MACRO
+
+
+COMIENZO_DE_MACRO CONVIERTE_COMPLEMENTO_A_UNO_EN_NEG_C2_Y_POS
+EXADECIMAL
+
+      0       0         0         0        7e         0
+      1       0         0         7        7e         0
+      0       0         1         1         0        3f
+      0       0         0         1         0        7f
+      2       5         0         0        40        1f
+      2       4         0         0        60         f
+      2       3         0         0        70         7
+      2       2         0         0        78         3
+      2       1         0         0        7c         1
+      2       0         0         0        7e         0
+      1       0         6         6        7e         0
+      0       0         1         1        7e         1
+      2       0         0         2        7e         0
+      1       0         1         1        7e         0
+      0       0         0         1        7e         1
+      2       0         2         2        7e         0
+      1       0         1         1        7e         0
+      0       0         0         0        7e         0
+      1       0         6         6        7e         0
+      0       0         1         1        3c        40
+      7       1         0         4        3c        42
+      0       0         1         5        3c        42
+      7       1         0         4        3c        40
+      0       0         4         4        3c        40
+      7       2         4         4        38        40
+      0       0         4         4        38        40
+      7       3         4         4        30        40
+      0       0         4         4        30        40
+      7       4         4         4        20        40
+      0       0         0         0         0        40
+      1       0         0         4         0        40
+      0       0         4         4        20        40
+      7       4         4         4        20        50
+      0       0         4         4        30        40
+      7       3         4         4        30        48
+      0       0         4         4        38        40
+      7       2         4         4        38        44
+      0       0         4         4        3c        40
+      7       1         4         4        3c        42
+      0       0         2         7        3e        40
+      1       0         5         5        3e        40
+      0       0         2         6        3e        40
+      1       0         4         5        3e        40
+
+FIN_DE_MACRO
+
+
+COMIENZO_DE_MACRO SUMA_DE_64_BITS_A1
+EXADECIMAL
+
+      0       0         0         0        7e         0
+      1       0        14        1c        7e         0
+      0       0         0         3        7e         0
+      1       0         0        14        7e         0
+      0       0         3         3        7e         0
+      1       0         8        1c        7e         0
+      7       1         4         4        7c         2
+      6       1        10        10        7c         2
+      1       0         8         c        7c         2
+      0       0         0         0        7a         4
+      1       0         0        10        7a         4
+      0       0         4         4        7a         4
+      1       0        10        10        7a         4
+      0       0         8         8        78         2
+      7       1         4         4        78         4
+      6       1        10        10        78         4
+      7       1         4         4        78         6
+      6       1        10        10        78         6
+      1       0         8         c        7a         4
+      0       0         0         0        76         8
+      1       0         0        10        76         8
+      0       0         4         4        76         8
+      1       0        10        10        76         8
+      0       0         8         8        70         6
+      7       1         4         4        70         8
+      6       1        10        10        70         8
+      7       1         4         4        70         a
+      6       1        10        10        70         a
+      7       1         4         4        70         c
+      6       1        10        10        70         c
+      7       1         4         4        70         e
+      6       1        10        10        70         e
+      1       0         8         c        76         8
+      0       0         0         0        7f         0
+      1       0        10        10        7f         0
+      0       0         4         4        6c        10
+      7       1         0        10        6c        12
+      0       0         4        14        6c        12
+      7       1         0        10        6c        10
+      0       0        10        10        6c        10
+      7       2        10        10        68        10
+      0       0         0         0        60        10
+      1       0         0        10        60        10
+      0       0         0         8        60         e
+      7       1        10        10        60        10
+      7       3        10        10        60        18
+      0       0        10        10        68        10
+      7       2        10        10        68        14
+      0       0        10        10        6c        10
+      7       1        10        10        6c        12
+      0       0         0        14        6e        10
+      1       0        14        14        6e        10
+      0       0         4        14        6e        10
+      1       0        18        1c        6e        10
+      0       0         4         4        5c        20
+      7       1         0        10        5c        22
+      0       0         4        14        5c        22
+      7       1         0        10        5c        20
+      0       0        10        10        5c        20
+      7       2        10        10        58        20
+      0       0        10        10        58        20
+      7       3        10        10        50        20
+      0       0         0         0        40        20
+      1       0         0        10        40        20
+      0       0         0         8        40        1e
+      7       1        10        10        40        20
+      7       4        10        10        40        30
+      0       0        10        10        50        20
+      7       3        10        10        50        28
+      0       0        10        10        58        20
+      7       2        10        10        58        24
+      0       0        10        10        5c        20
+      7       1        10        10        5c        22
+      0       0         0        14        5e        20
+      1       0        14        14        5e        20
+      0       0         0        10        5e        20
+      1       0        18        1c        5e        20
+      0       0         4         4        3c        40
+      7       1         0        10        3c        42
+      0       0         4        14        3c        42
+      7       1         0        10        3c        40
+      0       0        10        10        3c        40
+      7       2        10        10        38        40
+      0       0        10        10        38        40
+      7       3        10        10        30        40
+      0       0        10        10        30        40
+      7       4        10        10        20        40
+      0       0         0         0         0        40
+      1       0         0        10         0        40
+      0       0         0         8         0        3e
+      7       1        10        10         0        40
+      7       5        10        10         0        60
+      0       0        10        10        20        40
+      7       4        10        10        20        50
+      0       0        10        10        30        40
+      7       3        10        10        30        48
+      0       0        10        10        38        40
+      7       2        10        10        38        44
+      0       0        10        10        3c        40
+      7       1        10        10        3c        42
+      0       0         0        14        3e        40
+      1       0        14        14        3e        40
+      0       0         0        10        3e        40
+      1       0        18        1c        3e        40
+
+FIN_DE_MACRO
+
+
+COMIENZO_DE_MACRO EXPANSION_PARA_LA_DIVISION_A1
+EXADECIMAL
+
+      2       6         0         0         0        3f
+      2       5         0         0        40        1f
+      2       4         0         0        60         f
+      2       3         0         0        70         7
+      2       2         0         0        78         3
+      2       1         0         0        7c         1
+
+FIN_DE_MACRO
+
+
+COMIENZO_DE_MACRO DESPLAZAMIENTO_DE_2_BITS_A1
+EXADECIMAL
+
+      0       0         0         2        7e         0
+      1       0         2         2        7e         0
+      2       0         0         0        7e         1
+      3       0         0         2        7e         0
+      1       0         2         2         0        7e
+      0       0         2         2        7e         1
+      1       0         0         2        7e         1
+      6       0         0         0        7e         0
+      7       0         2         2        7e         1
+      1       0         0         2         0         1
+
+FIN_DE_MACRO
+
+
+COMIENZO_DE_MACRO CONVIERTE_MODULO_A_COMPLEMENTO_A_DOS
+EXADECIMAL
+
+      0       0         0         0        7f         0
+      1       0         0        1c        7f         0
+      1       0         0         2        7e         0
+      0       0         2         2        7e         1
+      3       0         2         2        7e         0
+      0       0         1         1         0        3f
+      6       6         0         1         0        7f
+      1       0        18        18         0        7f
+      0       0         0         1         0        3f
+      6       6         1         1         0        7f
+      1       0        18        18         0        7f
+      0       0        18        18         0        7f
+      3       6        18        18         0        3f
+      3       5        18        18        40        1f
+      3       4        18        18        60         f
+      3       3        18        18        70         7
+      3       2        18        18        78         3
+      3       1        18        18        7c         1
+      3       0        18        18        7e         0
+      0       0         8         a        7e         0
+      1       0         4         4        7e         0
+      0       0         4         4        7c         0
+      7       1         0        10        7c         2
+      0       0         4        14        7c         2
+      7       1         0        10        7c         0
+      0       0        10        10        7c         0
+      7       2        10        10        78         0
+      0       0        10        10        78         0
+      7       3        10        10        70         0
+      0       0        10        10        70         0
+      7       4        10        10        60         0
+      0       0        10        10        60         0
+      7       5        10        10        40         0
+      0       0         0         0         0         0
+      1       0         0        10         0         0
+      0       0        10        10        40         0
+      7       5        10        10        40        20
+      0       0        10        10        60         0
+      7       4        10        10        60        10
+      0       0        10        10        70         0
+      7       3        10        10        70         8
+      0       0        10        10        78         0
+      7       2        10        10        78         4
+      0       0        10        10        7c         0
+      7       1        10        10        7c         2
+      0       0         8        1c        7e         0
+      1       0        14        14        7e         0
+      0       0         8        18        7e         0
+      1       0        10        14        7e         0
+      0       0         8         8        7e         0
+      1       0         0         2        7e         0
+      0       0         c         c        7e         0
+      1       0         2         2        7e         0
+
+FIN_DE_MACRO
+
+
+COMIENZO_DE_MACRO CONVIERTE_MODULO_A_COMPLEMENTO_A_UNO
+EXADECIMAL
+
+      0       0         0         0        7f         0
+      1       0         0         4        7f         0
+      1       0         0         2        7e         0
+      0       0         2         2        7e         1
+      3       0         2         2        7e         0
+      0       0         1         1         0        3f
+      6       6         0         1         0        7f
+      1       0         4         4         0        7f
+      0       0         0         1         0        3f
+      6       6         1         1         0        7f
+      1       0         4         4         0        7f
+      0       0         4         4         0        7f
+      3       6         4         4         0        3f
+      3       5         4         4        40        1f
+      3       4         4         4        60         f
+      3       3         4         4        70         7
+      3       2         4         4        78         3
+      3       1         4         4        7c         1
+      3       0         4         4        7e         0
+      0       0         6         6        7e         0
+      1       0         0         6        7e         0
+      0       0         4         6        7e         0
+      1       1         2         6        7e         0
+
+FIN_DE_MACRO
+
+
+COMIENZO_DE_MACRO PREPARA_CALCULO_DE_LA_PARTE_FRACCIONARIA
+EXADECIMAL
+
+      0       0         1         1        3e         0
+      1       0         0         1        3e         0
+      7       6         1         1        3e        40
+      0       0         0         0        3e        40
+      1       0         0         2        3e        40
+      0       0         2         2        3e         0
+      1       0         0         2        3e         0
+      7       6         2         2        3e        40
+
+FIN_DE_MACRO
+
+
+COMIENZO_DE_MACRO PARTE_DE_DIVISION
+EXADECIMAL
+
+MACRO DESPLAZAMIENTO_DE_2_BITS_A1
+MACRO SUMA_DE_64_BITS_A1
+      0       0         0         4         0        7e
+      6       0         0         0         0        7f
+MACRO EXPANSION_PARA_LA_DIVISION_A1
+      1       0         2         2         0         1
+      3       0         0         1        7e         0
+      2       0         4         4        7e         0
+      1       0         1         1        7e         0
+
+FIN_DE_MACRO

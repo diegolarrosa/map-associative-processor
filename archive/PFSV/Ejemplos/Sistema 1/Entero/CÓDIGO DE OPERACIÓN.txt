@@ -1,0 +1,30 @@
+#                      CÓDIGO DE OPERACIÓN 
+#                      -------------------
+#
+#----------------------------------------------------------------------------------
+# Valor            Acción       
+# 
+#  0    Búsqueda en paralelo,  con las entradas en cascada inhabilitadas
+#  1    Escritura en paralelo, con las entradas en cascada inhabilitadas
+#  2    Búsqueda en paralelo,  con las entradas en cascada descendentes habilitadas
+#  3    Escritura en paralelo, con las entradas en cascada descendentes habilitadas
+#  4    Búsqueda en paralelo,  con las entradas en cascada inhabilitadas
+#  5    Escritura en paralelo, con las entradas en cascada inhabilitadas
+#  6    Búsqueda en paralelo,  con las entradas en cascada ascendentes habilitadas
+#  7    Escritura en paralelo, con las entradas en cascada ascendentes habilitadas
+#
+#----------------------------------------------------------------------------------
+#
+#  INTERPRETACIÓN POR BIT
+#
+# Primer bit
+#    0 _______________  Búsqueda en paralelo
+#    1 _______________  Escritura en paralelo
+#
+# Segundo bit
+#    0 _______________  no habilita las entradas en cascada
+#    1 _______________  habilita las entradas en cascada
+#
+# Tercer bit
+#    0 _______________  cascada descendente
+#    1 _______________  cascada ascendente

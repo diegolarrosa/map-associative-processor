@@ -1,0 +1,65 @@
+# RESTA, EN COMPLEMENTO A UNO DE 32 BITS PARA NUMEROS REALES
+
+# REPRESENTACIÓN DE NÚMEROS REALES:
+#PARTE ENTERA.............. 16 BITS
+#PARTE FRACCIONARIA........ 16 BITS 
+
+# Sistema de codificacion numerica
+DECIMAL
+
+################################################################
+#                                                              #
+#             DECLARA LA CONFIGURACION DEL SISTEMA             #
+#                                                              #
+################################################################
+#                                                              #
+  NOMBRE_DE_SISTEMA_MAP   SIS_MAP_8_POTENCIA_DE_DOS_5
+#                                                              #
+  CANTIDAD_DE_PARAMETROS_DE_INSTRUCCION_MAP     6              #
+  CANTIDAD_DE_BITS_MAP                          8              #
+  CANTIDAD_DE_SALTOS_MAP                        5              #
+  CANTIDAD_DE_SALTOS_ADICIONAL_MAP              0              #
+   SALTO1_MAP                                 1                #
+   SALTO2_MAP                                 2                #
+   SALTO3_MAP                                 4                #
+   SALTO4_MAP                                 8                #
+   SALTO5_MAP                                16                #
+#                                                              #
+################################################################
+
+# Declara la cantidad de celdas del programa
+CANTIDAD_DE_CELDAS   32
+
+INCLUIR "macros de la resta de 32 bits.txt"
+
+# Formato 'b' de datos
+
+EXADECIMAL
+#                 tipo   dato      dir     coma
+FORMATO_B_DATO1     3     f8        0        10
+FORMATO_B_DATO2     3     f8        1        10
+FORMATO_B_DATO3     3     f8        2        10
+
+DECIMAL
+# Ingreso de datos distribuídos
+DATO1=16
+DATO2=-15
+
+#celda5=1
+#celda22=1
+
+# Sistema de codificacion numerica
+EXADECIMAL
+
+################################################################
+# COMIENZO DE INSTRUCCIONES                                    #
+#                                                              #
+#  (Codigo                              (Dato     (Direccion   #
+#  de Op.) (Salto)  (Dato)  (Mascara)   Patron)   Patron)      #
+      0       0         0         0        1f         0
+      1       0         4         4        1f         0
+      0       0         2         2        1f         0
+      1       0         0         6        1f         0
+      0       0         4         4        1f         0
+      1       0         2         6        1f         0
+MACRO SUMA_DE_32_BITS_EN_COMPLEMENTO_A_UNO

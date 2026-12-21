@@ -1,0 +1,739 @@
+# Manifiesto de fechas de archive/ — tools/dates/manifiesto.py
+# zip MAP.zip  sha256 c9bc99118ba248bf9ffcaa0f097330d63acf168a2b909c44c5437ab950512b5a
+# zip PFSV.zip  sha256 79b096f999d0503a30108a42b2dc44993a7beca10d6b56c494f796e90686b8c8
+# zip sis_con_obj.zip  sha256 a4a08ac1851f8369d8ae67ff06b36c7ef9c21193f09fe339970b6557a8062cdc
+ruta	bytes	sha256_ok	modificado_utc	creado_utc	dos_local	doc_creado	doc_guardado	zip
+MAP/Ap/mapadm.c	5106	si	2008-10-10 13:04:56	2026-08-12 20:59:46	2008-10-10 10:04:56			MAP.zip
+MAP/Ap/mapadm.h	5161	si	2008-10-25 07:41:32	2026-08-12 20:59:46	2008-10-25 05:41:32			MAP.zip
+MAP/Ap/mapasig.c	4720	si	2008-10-10 13:05:24	2026-08-12 20:59:46	2008-10-10 10:05:24			MAP.zip
+MAP/Ap/mapasig.h	1904	si	2008-10-25 07:41:54	2026-08-12 20:59:46	2008-10-25 05:41:54			MAP.zip
+MAP/Ap/mapext.c	4918	si	2008-10-10 12:59:58	2026-08-12 20:59:46	2008-10-10 09:59:58			MAP.zip
+MAP/Ap/mapext.h	8940	si	2008-10-25 07:42:14	2026-08-12 20:59:46	2008-10-25 05:42:14			MAP.zip
+MAP/Ap/mapfap.c	467570	si	2008-11-10 19:31:00	2026-08-12 20:59:46	2008-11-10 17:31:00			MAP.zip
+MAP/Ap/mapfap.h	81681	si	2008-11-10 19:31:46	2026-08-12 20:59:46	2008-11-10 17:31:46			MAP.zip
+MAP/Ap/mapflot.c	57505	si	2008-10-10 13:05:46	2026-08-12 20:59:46	2008-10-10 10:05:46			MAP.zip
+MAP/Ap/mapflot.h	16891	si	2008-10-25 07:42:40	2026-08-12 20:59:46	2008-10-25 05:42:40			MAP.zip
+MAP/Ap/mapsaso.c	43403	si	2008-10-10 13:06:04	2026-08-12 20:59:46	2008-10-10 10:06:04			MAP.zip
+MAP/Ap/mapsaso.h	15841	si	2008-10-25 07:43:04	2026-08-12 20:59:46	2008-10-25 05:43:04			MAP.zip
+MAP/Ap/mapsfad.c	7449	si	2008-11-10 19:33:42	2026-08-12 20:59:46	2008-11-10 17:33:42			MAP.zip
+MAP/Ap/mapsfad.h	3804	si	2008-11-10 19:34:06	2026-08-12 20:59:46	2008-11-10 17:34:06			MAP.zip
+MAP/Ap/mapsfap.c	540382	si	2008-11-10 19:59:36	2026-08-12 20:59:46	2008-11-10 17:59:36			MAP.zip
+MAP/Ap/mapsfap.h	123358	si	2008-11-10 20:00:12	2026-08-12 20:59:46	2008-11-10 18:00:12			MAP.zip
+MAP/Ap/maptabla.c	3649	si	2008-10-10 13:06:32	2026-08-12 20:59:46	2008-10-10 10:06:32			MAP.zip
+MAP/Ap/maptabla.h	678	si	2008-10-25 07:43:42	2026-08-12 20:59:46	2008-10-25 05:43:42			MAP.zip
+MAP/Ap/maputil.c	14296	si	2008-10-10 13:03:00	2026-08-12 20:59:46	2008-10-10 10:03:00			MAP.zip
+MAP/Ap/maputil.h	4894	si	2008-10-25 07:44:02	2026-08-12 20:59:46	2008-10-25 05:44:02			MAP.zip
+MAP/c8map.h	1586	si	2008-10-25 07:38:08	2026-08-12 20:59:46	2008-10-25 05:38:08			MAP.zip
+MAP/cmap.h	1586	si	2008-11-04 21:59:32	2026-08-12 20:59:46	2008-11-04 19:59:32			MAP.zip
+MAP/conf/cmap.h	2807	si	2008-10-10 13:04:46	2026-08-12 20:59:46	2008-10-10 10:04:46			MAP.zip
+MAP/conf/vcmap_01.h	996	si	2008-10-25 07:44:20	2026-08-12 20:59:46	2008-10-25 05:44:20			MAP.zip
+MAP/dll.h	225	si	2008-11-22 19:03:00	2026-08-12 20:59:46	2008-11-22 17:03:00			MAP.zip
+MAP/laux/f_impov.c	10578	si	2008-10-25 07:44:42	2026-08-12 20:59:46	2008-10-25 05:44:42			MAP.zip
+MAP/laux/f_impov.h	2324	si	2008-10-25 07:45:18	2026-08-12 20:59:46	2008-10-25 05:45:18			MAP.zip
+MAP/laux/f_ma.c	5164	si	2008-11-03 20:54:22	2026-08-12 20:59:46	2008-11-03 18:54:22			MAP.zip
+MAP/laux/f_ma.h	2903	si	2008-11-20 12:54:06	2026-08-12 20:59:46	2008-11-20 10:54:06			MAP.zip
+MAP/laux/f_mv.c	98811	si	2008-10-25 07:45:58	2026-08-12 20:59:46	2008-10-25 05:45:58			MAP.zip
+MAP/laux/f_mv.h	24402	si	2008-10-25 07:46:10	2026-08-12 20:59:46	2008-10-25 05:46:10			MAP.zip
+MAP/laux/f_mvcpp.c	4963	si	2008-10-25 07:46:36	2026-08-12 20:59:46	2008-10-25 05:46:36			MAP.zip
+MAP/laux/f_mvcpp.h	1743	si	2008-10-25 07:46:54	2026-08-12 20:59:46	2008-10-25 05:46:54			MAP.zip
+MAP/laux/f_ng.c	27600	si	2007-07-23 14:43:14	2026-08-12 20:59:46	2007-07-23 11:43:14			MAP.zip
+MAP/laux/f_ng.h	12150	si	2007-07-23 14:50:24	2026-08-12 20:59:46	2007-07-23 11:50:24			MAP.zip
+MAP/laux/f_pfsv.c	20430	si	2008-10-25 07:48:10	2026-08-12 20:59:46	2008-10-25 05:48:10			MAP.zip
+MAP/laux/f_pfsv.h	2223	si	2008-10-25 07:48:24	2026-08-12 20:59:46	2008-10-25 05:48:24			MAP.zip
+MAP/laux/laux.h	389	si	2008-10-25 07:48:38	2026-08-12 20:59:46	2008-10-25 05:48:38			MAP.zip
+MAP/map2.c	943	si	2008-10-25 07:38:26	2026-08-12 20:59:46	2008-10-25 05:38:26			MAP.zip
+MAP/map2.h	1020	si	2008-10-25 07:38:52	2026-08-12 20:59:46	2008-10-25 05:38:52			MAP.zip
+MAP/map2_def.c	20074	si	2008-10-25 07:39:14	2026-08-12 20:59:46	2008-10-25 05:39:14			MAP.zip
+MAP/map2_def.h	9909	si	2008-10-25 07:39:30	2026-08-12 20:59:46	2008-10-25 05:39:30			MAP.zip
+MAP/map_s.c	405	si	2008-10-25 07:39:54	2026-08-12 20:59:46	2008-10-25 05:39:54			MAP.zip
+MAP/map_s.h	433	si	2008-10-25 07:40:20	2026-08-12 20:59:46	2008-10-25 05:40:20			MAP.zip
+MAP/maperr.h	277	si	2008-10-03 13:11:36	2026-08-12 20:59:46	2008-10-03 10:11:36			MAP.zip
+MAP/ncmap.h	1379	si	2008-10-25 07:40:38	2026-08-12 20:59:46	2008-10-25 05:40:38			MAP.zip
+MAP/pfsv/PFSV_3.c	132908	si	2008-10-25 07:51:48	2026-08-12 20:59:46	2008-10-25 05:51:48			MAP.zip
+MAP/pfsv/PFbusca.c	41105	si	2004-05-12 19:36:50	2026-08-12 20:59:46	2004-05-12 16:36:50			MAP.zip
+MAP/pfsv/PFcad.c	2146	si	2004-02-28 10:53:52	2026-08-12 20:59:46	2004-02-28 07:53:52			MAP.zip
+MAP/pfsv/PFdato.c	13058	si	2004-04-16 16:17:46	2026-08-12 20:59:46	2004-04-16 13:17:46			MAP.zip
+MAP/pfsv/PFdato.h	2325	si	2004-03-05 02:43:48	2026-08-12 20:59:46	2004-03-04 23:43:48			MAP.zip
+MAP/pfsv/PFvisual.c	2064	si	2004-03-01 23:11:20	2026-08-12 20:59:46	2004-03-01 20:11:20			MAP.zip
+MAP/pfsv/ayuda.c	61236	si	2004-05-12 19:39:34	2026-08-12 20:59:46	2004-05-12 16:39:34			MAP.zip
+MAP/pfsv/b_e_m.c	3470	si	2004-02-28 11:14:04	2026-08-12 20:59:46	2004-02-28 08:14:04			MAP.zip
+MAP/pfsv/pf.h	3355	si	2004-03-13 10:50:18	2026-08-12 20:59:46	2004-03-13 07:50:18			MAP.zip
+MAP/pfsv/prueba.c	2764	si	2008-10-25 07:52:02	2026-08-12 20:59:46	2008-10-25 05:52:02			MAP.zip
+MAP/pfsv/prueba_pfsv.c	132833	si	2008-10-25 07:52:32	2026-08-12 20:59:46	2008-10-25 05:52:32			MAP.zip
+MAP/pfsv/punto_fijo.txt	2313	si	2004-03-16 20:27:30	2026-08-12 20:59:46	2004-03-16 17:27:30			MAP.zip
+MAP/pfsv/sis_map2.c	4570	si	2008-10-25 07:52:52	2026-08-12 20:59:46	2008-10-25 05:52:52			MAP.zip
+MAP/pfsv/v_c8map.h	1517	si	2008-10-25 07:53:12	2026-08-12 20:59:46	2008-10-25 05:53:12			MAP.zip
+MAP/pfsv/v_map2.c	718	si	2008-10-25 07:53:30	2026-08-12 20:59:46	2008-10-25 05:53:30			MAP.zip
+MAP/pfsv/v_map2_d.c	30662	si	2008-10-25 07:53:46	2026-08-12 20:59:46	2008-10-25 05:53:46			MAP.zip
+MAP/pfsv/v_ncmap.h	1318	si	2008-10-25 07:54:02	2026-08-12 20:59:46	2008-10-25 05:54:02			MAP.zip
+MAP/pfsv/vc8map.h	878	si	2004-03-10 21:47:54	2026-08-12 20:59:46	2004-03-10 18:47:54			MAP.zip
+MAP/rh_opt.gdt	1218	si	2007-12-19 15:00:58	2026-08-12 20:59:46	2007-12-19 12:00:58			MAP.zip
+MAP/rh_opt.gpr	11507	si	2007-12-19 15:00:58	2026-08-12 20:59:46	2007-12-19 12:00:58			MAP.zip
+MAP/spampa/spampa.cpp	101193	si	2009-04-03 15:06:20	2026-08-12 20:59:46	2009-04-03 12:06:20			MAP.zip
+MAP/spampa/spampa.h	32428	si	2009-04-03 14:58:40	2026-08-12 20:59:46	2009-04-03 11:58:40			MAP.zip
+MAP/spampa/spampa_def.h	12220	si	2008-11-28 22:03:54	2026-08-12 20:59:46	2008-11-28 20:03:54			MAP.zip
+MAP/spampa/spampap.cpp	11028	si	2009-04-02 15:11:26	2026-08-12 20:59:46	2009-04-02 12:11:26			MAP.zip
+MAP/spampa/spampap.h	1975	si	2008-11-22 19:06:34	2026-08-12 20:59:46	2008-11-22 17:06:34			MAP.zip
+MAP/spampa_def.h	672	si	2008-11-29 12:41:32	2026-08-12 20:59:46	2008-11-29 10:41:32			MAP.zip
+MAP/sr/mapsfapr.c	227108	si	2008-10-29 14:38:26	2026-08-12 20:59:46	2008-10-29 12:38:26			MAP.zip
+MAP/sr/mapsfapr.h	5880	si	2008-10-10 13:02:22	2026-08-12 20:59:46	2008-10-10 10:02:22			MAP.zip
+MAP/sr/spampasr.h	1604	si	2008-10-10 13:03:32	2026-08-12 20:59:46	2008-10-10 10:03:32			MAP.zip
+MAP/vc8map.h	877	si	2008-10-25 07:40:56	2026-08-12 20:59:46	2008-10-25 05:40:56			MAP.zip
+MAP/vcmap.h	996	si	2008-10-25 07:41:10	2026-08-12 20:59:46	2008-10-25 05:41:10			MAP.zip
+PFSV/BIN/and.txt	2167	si	2004-04-03 09:07:40	2026-08-12 20:59:29	2004-04-03 06:07:40			PFSV.zip
+PFSV/BIN/sp4_1.txt	342	si	2004-03-04 14:36:16	2026-08-12 20:59:29	2004-03-04 11:36:16			PFSV.zip
+PFSV/Código Fuente/Prueba Aleatoria de 32 bits/pr_div.c	5594	si	2004-05-31 22:19:58	2026-08-12 20:59:29	2004-05-31 19:19:58			PFSV.zip
+PFSV/Código Fuente/Prueba Aleatoria de 32 bits/pr_mult.c	5522	si	2004-05-30 10:14:54	2026-08-12 20:59:29	2004-05-30 07:14:54			PFSV.zip
+PFSV/Código Fuente/Prueba Aleatoria de 32 bits/pr_raiz.c	5093	si	2004-06-03 12:44:46	2026-08-12 20:59:29	2004-06-03 09:44:46			PFSV.zip
+PFSV/Código Fuente/Prueba Aleatoria de 32 bits/pr_resta.c	5528	si	2004-05-27 19:42:10	2026-08-12 20:59:29	2004-05-27 16:42:10			PFSV.zip
+PFSV/Código Fuente/Prueba Aleatoria de 32 bits/pr_suma.c	5526	si	2004-05-27 19:39:02	2026-08-12 20:59:29	2004-05-27 16:39:02			PFSV.zip
+PFSV/Código Fuente/include/MAP/pfsv/PFSV_3.c	132907	si	2004-03-22 00:27:16	2026-08-12 20:59:29	2004-03-21 21:27:16			PFSV.zip
+PFSV/Código Fuente/include/MAP/pfsv/PFbusca.c	41105	si	2004-05-12 15:36:50	2026-08-12 20:59:29	2004-05-12 12:36:50			PFSV.zip
+PFSV/Código Fuente/include/MAP/pfsv/PFcad.c	2146	si	2004-02-28 06:53:52	2026-08-12 20:59:29	2004-02-28 03:53:52			PFSV.zip
+PFSV/Código Fuente/include/MAP/pfsv/PFdato.c	13058	si	2004-04-16 12:17:46	2026-08-12 20:59:29	2004-04-16 09:17:46			PFSV.zip
+PFSV/Código Fuente/include/MAP/pfsv/PFdato.h	2325	si	2004-03-04 22:43:48	2026-08-12 20:59:29	2004-03-04 19:43:48			PFSV.zip
+PFSV/Código Fuente/include/MAP/pfsv/PFvisual.c	2064	si	2004-03-01 19:11:20	2026-08-12 20:59:29	2004-03-01 16:11:20			PFSV.zip
+PFSV/Código Fuente/include/MAP/pfsv/ayuda.c	61236	si	2004-05-12 15:39:34	2026-08-12 20:59:29	2004-05-12 12:39:34			PFSV.zip
+PFSV/Código Fuente/include/MAP/pfsv/b_e_m.c	3470	si	2004-02-28 07:14:04	2026-08-12 20:59:29	2004-02-28 04:14:04			PFSV.zip
+PFSV/Código Fuente/include/MAP/pfsv/pf.h	3355	si	2004-03-13 06:50:18	2026-08-12 20:59:29	2004-03-13 03:50:18			PFSV.zip
+PFSV/Código Fuente/include/MAP/pfsv/prueba.c	2762	si	2004-04-28 16:14:56	2026-08-12 20:59:29	2004-04-28 13:14:56			PFSV.zip
+PFSV/Código Fuente/include/MAP/pfsv/prueba_pfsv.c	132833	si	2004-04-29 07:30:22	2026-08-12 20:59:29	2004-04-29 04:30:22			PFSV.zip
+PFSV/Código Fuente/include/MAP/pfsv/punto_fijo.txt	2313	si	2004-03-16 16:27:30	2026-08-12 20:59:29	2004-03-16 13:27:30			PFSV.zip
+PFSV/Código Fuente/include/MAP/pfsv/sis_map2.c	4578	si	2004-03-18 16:45:32	2026-08-12 20:59:29	2004-03-18 13:45:32			PFSV.zip
+PFSV/Código Fuente/include/MAP/pfsv/v_c8map.h	1515	si	2004-03-18 16:44:40	2026-08-12 20:59:29	2004-03-18 13:44:40			PFSV.zip
+PFSV/Código Fuente/include/MAP/pfsv/v_map2.c	714	si	2004-03-05 09:56:32	2026-08-12 20:59:29	2004-03-05 06:56:32			PFSV.zip
+PFSV/Código Fuente/include/MAP/pfsv/v_map2_d.c	30660	si	2004-03-18 16:47:06	2026-08-12 20:59:29	2004-03-18 13:47:06			PFSV.zip
+PFSV/Código Fuente/include/MAP/pfsv/v_ncmap.h	1316	si	2004-03-18 09:12:26	2026-08-12 20:59:29	2004-03-18 06:12:26			PFSV.zip
+PFSV/Código Fuente/include/MAP/pfsv/vc8map.h	878	si	2004-03-10 17:47:54	2026-08-12 20:59:29	2004-03-10 14:47:54			PFSV.zip
+PFSV/Descomposición de Operaciones.doc	39424	si	2004-05-20 07:27:58	2026-08-12 20:59:29	2004-05-20 04:27:58	2004-05-19 10:17	2004-05-20 10:27	PFSV.zip
+PFSV/Ejemplos/Complemento a 1/32 bits/división.txt	5078	si	2004-06-03 14:42:26	2026-08-12 20:59:29	2004-06-03 11:42:26			PFSV.zip
+PFSV/Ejemplos/Complemento a 1/32 bits/multiplicación.txt	8447	si	2004-06-03 14:43:44	2026-08-12 20:59:30	2004-06-03 11:43:44			PFSV.zip
+PFSV/Ejemplos/Complemento a 1/32 bits/resta.txt	2682	si	2004-05-28 17:08:30	2026-08-12 20:59:30	2004-05-28 14:08:30			PFSV.zip
+PFSV/Ejemplos/Complemento a 1/32 bits/suma.txt	8558	si	2004-05-28 16:55:08	2026-08-12 20:59:30	2004-05-28 13:55:08			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la división/conversión a1 de complemento a uno.txt	5179	si	2004-05-31 19:23:58	2026-08-12 20:59:30	2004-05-31 16:23:58			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la división/conversión a1.txt	5065	si	2004-05-31 08:10:44	2026-08-12 20:59:30	2004-05-31 05:10:44			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la división/conversión a2 a complemento a uno.txt	3687	si	2004-05-31 19:31:00	2026-08-12 20:59:30	2004-05-31 16:31:00			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la división/conversión a2.txt	5348	si	2004-05-31 14:54:40	2026-08-12 20:59:30	2004-05-31 11:54:40			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la división/desplazamiento a1.txt	2989	si	2004-05-31 15:24:58	2026-08-12 20:59:30	2004-05-31 12:24:58			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la división/expansión a1.txt	2518	si	2004-05-31 15:30:44	2026-08-12 20:59:30	2004-05-31 12:30:44			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la división/prepara cálculo de la parte fraccionaria.txt	2780	si	2004-05-31 18:12:12	2026-08-12 20:59:30	2004-05-31 15:12:12			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la división/suma a1 de 64 bits.txt	8259	si	2004-05-31 16:54:08	2026-08-12 20:59:30	2004-05-31 13:54:08			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/conversión b1 de complemento a uno.txt	3227	si	2004-05-30 21:19:10	2026-08-12 20:59:30	2004-05-30 18:19:10			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/conversión b1 final a complemento a uno.txt	3587	si	2004-05-30 21:28:14	2026-08-12 20:59:30	2004-05-30 18:28:14			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/conversión b1 final.txt	5240	si	2004-05-29 18:43:26	2026-08-12 20:59:30	2004-05-29 15:43:26			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/conversión b1.txt	4650	si	2004-05-28 20:58:30	2026-08-12 20:59:30	2004-05-28 17:58:30			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/copia_a_convertido en x3.txt	2572	si	2004-05-30 09:12:44	2026-08-12 20:59:30	2004-05-30 06:12:44			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/desplazamiento del multiplicador.txt	2477	si	2004-05-28 21:12:12	2026-08-12 20:59:30	2004-05-28 18:12:12			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/desplazamiento del multiplicando.txt	2592	si	2004-05-28 21:14:00	2026-08-12 20:59:30	2004-05-28 18:14:00			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/expansión para la multiplicación b1_1.txt	2640	si	2004-05-28 21:06:06	2026-08-12 20:59:30	2004-05-28 18:06:06			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/expansión para la multiplicación b1_2.txt	2640	si	2004-05-28 21:08:04	2026-08-12 20:59:30	2004-05-28 18:08:04			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/suma para la multiplicación b1_1.txt	2761	si	2004-05-28 21:29:28	2026-08-12 20:59:30	2004-05-28 18:29:28			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/suma para la multiplicación b1_2.txt	2761	si	2004-05-28 21:30:48	2026-08-12 20:59:30	2004-05-28 18:30:48			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/suma para la multiplicación b1_final.txt	8752	si	2004-05-30 15:47:04	2026-08-12 20:59:30	2004-05-30 12:47:04			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la raíz cuadrada/desplazamiento 1.txt	2560	si	2004-06-02 18:27:48	2026-08-12 20:59:30	2004-06-02 15:27:48			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la raíz cuadrada/desplazamiento 2.txt	2560	si	2004-06-03 10:49:48	2026-08-12 20:59:30	2004-06-03 07:49:48			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la raíz cuadrada/desplazamiento final.txt	2742	si	2004-06-03 12:15:38	2026-08-12 20:59:30	2004-06-03 09:15:38			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la raíz cuadrada/escribe cero.txt	2321	si	2004-06-02 18:30:08	2026-08-12 20:59:30	2004-06-02 15:30:08			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la raíz cuadrada/escribe uno condicional.txt	2387	si	2004-06-02 18:31:08	2026-08-12 20:59:30	2004-06-02 15:31:08			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la raíz cuadrada/escribe uno.txt	2320	si	2004-06-02 18:31:34	2026-08-12 20:59:30	2004-06-02 15:31:34			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la raíz cuadrada/expansión.txt	2658	si	2004-06-02 18:36:04	2026-08-12 20:59:30	2004-06-02 15:36:04			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la raíz cuadrada/menor o igual sin signo.txt	5714	si	2004-06-02 19:52:02	2026-08-12 20:59:30	2004-06-02 16:52:02			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la raíz cuadrada/suma de 64 bits.txt	8240	si	2004-06-02 18:26:02	2026-08-12 20:59:30	2004-06-02 15:26:02			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Macros/macros de la division de 32 bits.txt	18154	si	2004-05-31 19:34:02	2026-08-12 20:59:30	2004-05-31 16:34:02			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Macros/macros de la multiplicacion b1 de 32 bits.txt	19103	si	2004-05-30 21:28:26	2026-08-12 20:59:30	2004-05-30 18:28:26			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Macros/macros de la raiz cuadrada de 32 bits.txt	12657	si	2004-06-03 12:17:12	2026-08-12 20:59:30	2004-06-03 09:17:12			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/Macros/macros de la resta de 32 bits.txt	8389	si	2004-05-27 19:26:00	2026-08-12 20:59:30	2004-05-27 16:26:00			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/división.txt	5075	si	2004-06-03 14:45:46	2026-08-12 20:59:30	2004-06-03 11:45:46			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/multiplicación.txt	8427	si	2004-06-03 14:46:28	2026-08-12 20:59:30	2004-06-03 11:46:28			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/raíz cuadrada.txt	3438	si	2004-06-03 14:47:16	2026-08-12 20:59:30	2004-06-03 11:47:16			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/resta.txt	4031	si	2004-06-03 14:47:52	2026-08-12 20:59:30	2004-06-03 11:47:52			PFSV.zip
+PFSV/Ejemplos/Complemento a 2/32 bits/suma.txt	6623	si	2004-05-28 16:18:02	2026-08-12 20:59:30	2004-05-28 13:18:02			PFSV.zip
+PFSV/Ejemplos/Sistema 1/Entero/And.txt	507	si	2004-03-22 00:32:54	2026-08-12 20:59:30	2004-03-21 21:32:54			PFSV.zip
+PFSV/Ejemplos/Sistema 1/Entero/CÓDIGO DE OPERACIÓN.txt	1320	si	2003-11-04 01:04:14	2026-08-12 20:59:30	2003-11-03 22:04:14			PFSV.zip
+PFSV/Ejemplos/Sistema 1/Entero/EXADECIMAL.txt	1186	si	2003-10-15 08:39:22	2026-08-12 20:59:30	2003-10-15 05:39:22			PFSV.zip
+PFSV/Ejemplos/Sistema 1/Entero/Ejemplo de suma de 3 bits.txt	4849	si	2004-03-22 00:35:24	2026-08-12 20:59:30	2004-03-21 21:35:24			PFSV.zip
+PFSV/Ejemplos/Sistema 1/Entero/Ejemplo de suma de 4 bits.txt	6506	si	2004-03-22 00:35:34	2026-08-12 20:59:30	2004-03-21 21:35:34			PFSV.zip
+PFSV/Ejemplos/Sistema 1/Entero/Ejemplo.txt	1319	si	2004-03-29 14:52:16	2026-08-12 20:59:30	2004-03-29 11:52:16			PFSV.zip
+PFSV/Ejemplos/Sistema 1/Entero/Nand.txt	700	si	2004-03-22 00:35:56	2026-08-12 20:59:30	2004-03-21 21:35:56			PFSV.zip
+PFSV/Ejemplos/Sistema 1/Entero/Nor.txt	507	si	2004-03-22 00:36:04	2026-08-12 20:59:30	2004-03-21 21:36:04			PFSV.zip
+PFSV/Ejemplos/Sistema 1/Entero/Not.txt	515	si	2004-03-22 00:36:14	2026-08-12 20:59:30	2004-03-21 21:36:14			PFSV.zip
+PFSV/Ejemplos/Sistema 1/Entero/Or.txt	599	si	2004-03-22 00:36:22	2026-08-12 20:59:30	2004-03-21 21:36:22			PFSV.zip
+PFSV/Ejemplos/Sistema 1/Entero/Recorrido completo.txt	1124	si	2004-03-22 00:36:32	2026-08-12 20:59:30	2004-03-21 21:36:32			PFSV.zip
+PFSV/Ejemplos/Sistema 1/Entero/Suma de 2 bits.txt	2693	si	2004-03-22 00:36:40	2026-08-12 20:59:30	2004-03-21 21:36:40			PFSV.zip
+PFSV/Ejemplos/Sistema 1/Entero/Suma de 8 bit.txt	2340	si	2004-03-22 00:37:46	2026-08-12 20:59:30	2004-03-21 21:37:46			PFSV.zip
+PFSV/Ejemplos/Sistema 1/Entero/Xnor.txt	598	si	2004-03-22 00:37:02	2026-08-12 20:59:30	2004-03-21 21:37:02			PFSV.zip
+PFSV/Ejemplos/Sistema 1/Entero/Xor.txt	597	si	2004-03-22 00:37:10	2026-08-12 20:59:30	2004-03-21 21:37:10			PFSV.zip
+PFSV/Ejemplos/Sistema 1/Entero/desplazamiento a la derecha.txt	605	si	2004-03-22 00:34:02	2026-08-12 20:59:30	2004-03-21 21:34:02			PFSV.zip
+PFSV/Ejemplos/Sistema 1/Entero/desplazamiento a la izquierda.txt	617	si	2004-03-22 00:34:10	2026-08-12 20:59:30	2004-03-21 21:34:10			PFSV.zip
+PFSV/INCLUIR/macro.txt	1438	si	2004-03-19 20:43:48	2026-08-12 20:59:30	2004-03-19 17:43:48			PFSV.zip
+PFSV/INCLUIR/macros de la comparacion.txt	8252	si	2004-05-02 07:14:22	2026-08-12 20:59:30	2004-05-02 04:14:22			PFSV.zip
+PFSV/INCLUIR/macros de la division a1.txt	12155	si	2004-05-31 15:27:42	2026-08-12 20:59:30	2004-05-31 12:27:42			PFSV.zip
+PFSV/INCLUIR/macros de la division de 32 bits.txt	18154	si	2004-05-31 19:34:02	2026-08-12 20:59:30	2004-05-31 16:34:02			PFSV.zip
+PFSV/INCLUIR/macros de la multiplicacion 1.txt	4725	si	2004-04-16 15:13:00	2026-08-12 20:59:30	2004-04-16 12:13:00			PFSV.zip
+PFSV/INCLUIR/macros de la multiplicacion 2.txt	8915	si	2004-04-16 19:39:54	2026-08-12 20:59:30	2004-04-16 16:39:54			PFSV.zip
+PFSV/INCLUIR/macros de la multiplicacion a1.txt	13882	si	2004-05-16 11:57:46	2026-08-12 20:59:30	2004-05-16 08:57:46			PFSV.zip
+PFSV/INCLUIR/macros de la multiplicacion b1 de 32 bits.txt	19103	si	2004-05-30 21:28:26	2026-08-12 20:59:30	2004-05-30 18:28:26			PFSV.zip
+PFSV/INCLUIR/macros de la multiplicacion b1.txt	13135	si	2004-05-20 18:02:54	2026-08-12 20:59:30	2004-05-20 15:02:54			PFSV.zip
+PFSV/INCLUIR/macros de la raiz cuadrada de 32 bits.txt	12657	si	2004-06-03 12:17:12	2026-08-12 20:59:30	2004-06-03 09:17:12			PFSV.zip
+PFSV/INCLUIR/macros de la raiz cuadrada.txt	8101	si	2004-05-22 20:07:42	2026-08-12 20:59:30	2004-05-22 17:07:42			PFSV.zip
+PFSV/INCLUIR/macros de la resta 1.txt	5928	si	2004-05-08 17:54:24	2026-08-12 20:59:30	2004-05-08 14:54:24			PFSV.zip
+PFSV/INCLUIR/macros de la resta de 32 bits.txt	11295	si	2004-05-28 17:03:24	2026-08-12 20:59:30	2004-05-28 14:03:24			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_administracion/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:33	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_administracion/mapadm.c	5043	si	2004-07-29 07:05:30	2026-08-12 20:59:33	2004-07-29 04:05:30			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_administracion/mapadm.h	5086	si	2004-07-29 07:04:20	2026-08-12 20:59:33	2004-07-29 04:04:20			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_administracion/p_adm01.c	9994	si	2004-07-29 06:32:00	2026-08-12 20:59:33	2004-07-29 03:32:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_administracion/p_adm02.c	5858	si	2004-07-29 07:20:02	2026-08-12 20:59:33	2004-07-29 04:20:02			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_asignacion/Leer.txt	262	si	2004-12-01 21:17:10	2026-08-12 20:59:33	2004-12-01 18:17:10			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_asignacion/cmap_01.h	1517	si	2004-09-21 00:23:56	2026-08-12 20:59:33	2004-09-20 21:23:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_asignacion/cmap_02.h	2717	si	2004-10-23 04:53:18	2026-08-12 20:59:33	2004-10-23 01:53:18			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_asignacion/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:33	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_asignacion/p_ap15_1.c	19287	si	2004-12-03 04:51:14	2026-08-12 20:59:33	2004-12-03 01:51:14			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_asignacion/p_ap15_2.c	19971	si	2004-12-03 07:08:56	2026-08-12 20:59:33	2004-12-03 04:08:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_asignacion/p_ap15_3.c	20069	si	2005-01-20 19:59:28	2026-08-12 20:59:33	2005-01-20 16:59:28			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_asignacion/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:33	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_ext_sis/Leer.txt	231	si	2004-10-17 21:29:00	2026-08-12 20:59:33	2004-10-17 18:29:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_ext_sis/cmap_01.h	1517	si	2004-09-21 00:23:56	2026-08-12 20:59:33	2004-09-20 21:23:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_ext_sis/cmap_02.h	2717	si	2004-10-05 10:39:52	2026-08-12 20:59:33	2004-10-05 07:39:52			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_ext_sis/cmap_03.h	2591	si	2004-10-09 22:15:28	2026-08-12 20:59:33	2004-10-09 19:15:28			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_ext_sis/cmap_04.h	2591	si	2004-10-10 02:55:44	2026-08-12 20:59:33	2004-10-09 23:55:44			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_ext_sis/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:33	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_ext_sis/p_ap4_01.c	11628	si	2004-10-25 02:24:04	2026-08-12 20:59:33	2004-10-24 23:24:04			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_ext_sis/p_ap4_02.c	12046	si	2004-11-03 10:33:54	2026-08-12 20:59:33	2004-11-03 07:33:54			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_ext_sis/p_ap4_03.c	12248	si	2004-12-06 02:33:02	2026-08-12 20:59:33	2004-12-05 23:33:02			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_ext_sis/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:33	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/Leer.txt	285	si	2004-12-22 08:27:12	2026-08-12 20:59:33	2004-12-22 05:27:12			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/cmap_01.h	1517	si	2004-09-21 00:23:56	2026-08-12 20:59:33	2004-09-20 21:23:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/cmap_02.h	2717	si	2004-12-16 04:57:24	2026-08-12 20:59:33	2004-12-16 01:57:24			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/cmap_03.h	2717	si	2005-01-20 09:43:54	2026-08-12 20:59:33	2005-01-20 06:43:54			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/f_impov.c	10710	si	2005-01-17 22:25:20	2026-08-12 20:59:33	2005-01-17 19:25:20			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:33	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/p_ap17_1.c	53877	si	2004-12-26 01:20:46	2026-08-12 20:59:33	2004-12-25 22:20:46			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/p_ap17_2.c	72909	si	2004-12-28 23:22:38	2026-08-12 20:59:33	2004-12-28 20:22:38			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/p_ap17_3.c	79724	si	2005-01-04 03:15:04	2026-08-12 20:59:33	2005-01-04 00:15:04			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/p_ap17_4.c	112280	si	2005-01-10 10:34:40	2026-08-12 20:59:33	2005-01-10 07:34:40			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/p_ap17_5.c	140256	si	2005-01-16 22:27:28	2026-08-12 20:59:33	2005-01-16 19:27:28			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/p_ap17_6.c	134138	si	2005-01-20 10:15:08	2026-08-12 20:59:33	2005-01-20 07:15:08			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/p_ap17_7.c	260298	si	2005-01-28 15:49:52	2026-08-12 20:59:33	2005-01-28 12:49:52			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/p_ap17_8.c	319947	si	2005-03-01 10:55:06	2026-08-12 20:59:33	2005-03-01 07:55:06			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:33	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/Leer.txt	285	si	2004-12-06 10:42:22	2026-08-12 20:59:34	2004-12-06 07:42:22			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/cmap_01.h	1517	si	2004-09-21 00:23:56	2026-08-12 20:59:34	2004-09-20 21:23:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/cmap_02.h	2717	si	2004-12-16 04:57:24	2026-08-12 20:59:34	2004-12-16 01:57:24			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/f_impov.c	10710	si	2005-01-17 22:25:20	2026-08-12 20:59:34	2005-01-17 19:25:20			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:34	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/p_ap16_1.c	95860	si	2004-12-15 04:59:30	2026-08-12 20:59:34	2004-12-15 01:59:30			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/p_ap16_2.c	107721	si	2004-12-16 13:28:02	2026-08-12 20:59:34	2004-12-16 10:28:02			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/p_ap16_3.c	111612	si	2004-12-17 23:25:02	2026-08-12 20:59:34	2004-12-17 20:25:02			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/p_ap16_4.c	114423	si	2004-12-18 10:57:56	2026-08-12 20:59:34	2004-12-18 07:57:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/p_ap16_5.c	134585	si	2004-12-22 03:56:54	2026-08-12 20:59:34	2004-12-22 00:56:54			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/p_ap16_6.c	143120	si	2004-12-26 11:43:30	2026-08-12 20:59:34	2004-12-26 08:43:30			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/p_ap16_7.c	155615	si	2005-02-23 23:36:56	2026-08-12 20:59:34	2005-02-23 20:36:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/p_ap16_8.c	157526	si	2005-02-24 04:45:04	2026-08-12 20:59:34	2005-02-24 01:45:04			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:34	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/Leer.txt	285	si	2004-12-06 10:42:22	2026-08-12 20:59:34	2004-12-06 07:42:22			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/_mapsfap.c	298	si	2004-12-06 10:46:38	2026-08-12 20:59:34	2004-12-06 07:46:38			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/_p_ap16_1.c	22752	si	2004-12-07 21:14:26	2026-08-12 20:59:34	2004-12-07 18:14:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/_p_ap16_2.c	29147	si	2004-12-10 07:42:20	2026-08-12 20:59:34	2004-12-10 04:42:20			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/_p_ap16_3.c	57560	si	2004-12-13 12:43:36	2026-08-12 20:59:34	2004-12-13 09:43:36			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/_p_ap16_4.c	95860	si	2004-12-15 04:59:30	2026-08-12 20:59:34	2004-12-15 01:59:30			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/_p_ap16_5.c	107721	si	2004-12-16 13:28:02	2026-08-12 20:59:34	2004-12-16 10:28:02			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/_p_ap16_6.c	136515	si	2004-12-22 07:50:06	2026-08-12 20:59:34	2004-12-22 04:50:06			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/cmap_01.h	1517	si	2004-09-21 00:23:56	2026-08-12 20:59:34	2004-09-20 21:23:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/cmap_02.h	2717	si	2004-12-16 04:57:24	2026-08-12 20:59:34	2004-12-16 01:57:24			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:34	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/mapsfap.c	298	si	2004-12-06 10:46:38	2026-08-12 20:59:34	2004-12-06 07:46:38			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/simplificado.doc	22016	si	2004-12-07 02:56:24	2026-08-12 20:59:34	2004-12-06 23:56:24	2004-12-06 17:09	2004-12-07 08:56	PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:34	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/simplificado.doc	22016	si	2004-12-07 02:56:24	2026-08-12 20:59:33	2004-12-06 23:56:24	2004-12-06 17:09	2004-12-07 08:56	PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_tabla/archivos anteriores/maptabla.c	3360	si	2004-12-01 01:03:18	2026-08-12 20:59:34	2004-11-30 22:03:18			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_tabla/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:34	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_tabla/maptabla.c	4751	si	2004-12-04 09:12:18	2026-08-12 20:59:34	2004-12-04 06:12:18			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_configuracion/Leer.txt	254	si	2004-12-04 02:44:52	2026-08-12 20:59:34	2004-12-03 23:44:52			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_configuracion/cmap_01.h	1517	si	2004-09-21 00:23:56	2026-08-12 20:59:34	2004-09-20 21:23:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_configuracion/cmap_02.h	2717	si	2004-10-23 04:53:18	2026-08-12 20:59:34	2004-10-23 01:53:18			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_configuracion/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:34	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_configuracion/p_ut_c01.c	8889	si	2004-12-06 11:36:20	2026-08-12 20:59:34	2004-12-06 08:36:20			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_configuracion/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:34	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_numeros/Leer.txt	274	si	2004-12-04 02:46:38	2026-08-12 20:59:34	2004-12-03 23:46:38			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_numeros/cmap_01.h	1517	si	2004-09-21 00:23:56	2026-08-12 20:59:34	2004-09-20 21:23:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_numeros/cmap_02.h	2717	si	2004-10-23 04:53:18	2026-08-12 20:59:34	2004-10-23 01:53:18			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_numeros/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:34	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_numeros/p_ut_b01.c	22511	si	2004-12-05 12:15:16	2026-08-12 20:59:34	2004-12-05 09:15:16			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_numeros/p_ut_b02.c	19244	si	2004-12-06 01:59:52	2026-08-12 20:59:34	2004-12-05 22:59:52			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_numeros/p_ut_b03.c	12274	si	2004-12-06 02:07:52	2026-08-12 20:59:35	2004-12-05 23:07:52			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_numeros/p_ut_b04.c	12468	si	2005-02-09 10:30:42	2026-08-12 20:59:35	2005-02-09 07:30:42			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_numeros/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:35	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_serie/Leer.txt	260	si	2004-12-04 02:45:36	2026-08-12 20:59:35	2004-12-03 23:45:36			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_serie/cmap_01.h	1517	si	2004-09-21 00:23:56	2026-08-12 20:59:35	2004-09-20 21:23:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_serie/cmap_02.h	2717	si	2004-10-23 04:53:18	2026-08-12 20:59:35	2004-10-23 01:53:18			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_serie/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:35	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_serie/p_ut_a01.c	13531	si	2004-12-06 02:31:18	2026-08-12 20:59:35	2004-12-05 23:31:18			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_serie/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:35	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/archivos anteriores/maputil.c	14725	si	2004-12-03 09:50:14	2026-08-12 20:59:35	2004-12-03 06:50:14			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/archivos anteriores/maputil.h	1854	si	2004-07-28 04:03:32	2026-08-12 20:59:35	2004-07-28 01:03:32			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/archivos anteriores/p_util01.c	3849	si	2004-07-27 09:06:02	2026-08-12 20:59:35	2004-07-27 06:06:02			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/archivos anteriores/p_util02.c	3938	si	2004-07-27 20:43:18	2026-08-12 20:59:35	2004-07-27 17:43:18			PFSV.zip
+PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/archivos anteriores/p_util03.c	5079	si	2004-07-28 04:59:20	2026-08-12 20:59:35	2004-07-28 01:59:20			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_division/Leer.txt	214	si	2004-11-21 21:55:34	2026-08-12 20:59:30	2004-11-21 18:55:34			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_division/cmap_01.h	1517	si	2004-11-10 06:54:14	2026-08-12 20:59:30	2004-11-10 03:54:14			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_division/cmap_02.h	2591	si	2004-11-10 06:54:48	2026-08-12 20:59:30	2004-11-10 03:54:48			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_division/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:30	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_division/p_ap12_1.c	64668	si	2004-11-24 07:13:22	2026-08-12 20:59:30	2004-11-24 04:13:22			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_division/p_ap12_2.c	65640	si	2004-11-25 05:59:20	2026-08-12 20:59:30	2004-11-25 02:59:20			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_division/p_ap12_3.c	63636	si	2004-12-06 03:12:08	2026-08-12 20:59:30	2004-12-06 00:12:08			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_division/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:30	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/Leer.txt	220	si	2004-11-16 03:29:48	2026-08-12 20:59:30	2004-11-16 00:29:48			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/cmap_01.h	1517	si	2004-11-10 06:54:14	2026-08-12 20:59:30	2004-11-10 03:54:14			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/cmap_02.h	2591	si	2004-11-10 06:54:48	2026-08-12 20:59:30	2004-11-10 03:54:48			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:30	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/macros de la multiplicacion a1.txt	13882	si	2004-05-16 11:57:46	2026-08-12 20:59:30	2004-05-16 08:57:46			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/multiplicación a1.txt	4525	si	2004-05-13 12:31:08	2026-08-12 20:59:30	2004-05-13 09:31:08			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/p_ap11_1.c	35852	si	2004-11-18 12:35:18	2026-08-12 20:59:30	2004-11-18 09:35:18			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/p_ap11_2.c	44200	si	2004-11-19 22:41:14	2026-08-12 20:59:30	2004-11-19 19:41:14			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/p_ap11_3.c	75359	si	2004-11-21 19:42:44	2026-08-12 20:59:30	2004-11-21 16:42:44			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/p_ap11_4.c	73157	si	2004-11-25 07:58:34	2026-08-12 20:59:30	2004-11-25 04:58:34			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/p_ap11_5.c	73113	si	2004-11-27 08:10:22	2026-08-12 20:59:30	2004-11-27 05:10:22			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/p_ap11_6.c	70818	si	2004-12-06 03:13:18	2026-08-12 20:59:30	2004-12-06 00:13:18			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:30	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_resta/Leer.txt	212	si	2004-11-14 06:10:44	2026-08-12 20:59:30	2004-11-14 03:10:44			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_resta/cmap_01.h	1517	si	2004-11-10 06:54:14	2026-08-12 20:59:30	2004-11-10 03:54:14			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_resta/cmap_02.h	2591	si	2004-11-10 06:54:48	2026-08-12 20:59:30	2004-11-10 03:54:48			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_resta/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:30	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_resta/p_ap10_01.c	19791	si	2004-12-06 03:15:48	2026-08-12 20:59:30	2004-12-06 00:15:48			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_resta/p_ap10~1.exe	324061	si	2004-12-06 03:33:02	2026-08-12 20:59:30	2004-12-06 00:33:02			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_resta/p_ap10~1.o	248005	si	2004-12-06 03:32:58	2026-08-12 20:59:30	2004-12-06 00:32:58			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_resta/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:30	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/Leer.txt	210	si	2004-11-09 21:10:18	2026-08-12 20:59:30	2004-11-09 18:10:18			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/Suma de 8 bit.txt	2340	si	2004-03-22 00:37:46	2026-08-12 20:59:31	2004-03-21 21:37:46			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/cmap_01.h	1517	si	2004-11-10 06:54:14	2026-08-12 20:59:30	2004-11-10 03:54:14			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/cmap_02.h	2591	si	2004-11-10 06:54:48	2026-08-12 20:59:30	2004-11-10 03:54:48			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:30	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_01.c	25001	si	2004-11-11 08:00:04	2026-08-12 20:59:30	2004-11-11 05:00:04			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_01.exe	225688	si	2004-11-11 08:00:18	2026-08-12 20:59:31	2004-11-11 05:00:18			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_01.o	143402	si	2004-11-11 08:00:14	2026-08-12 20:59:31	2004-11-11 05:00:14			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_02.c	28724	si	2004-11-12 04:56:30	2026-08-12 20:59:31	2004-11-12 01:56:30			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_02.exe	228115	si	2004-11-12 04:42:46	2026-08-12 20:59:31	2004-11-12 01:42:46			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_02.o	146367	si	2004-11-12 04:42:44	2026-08-12 20:59:31	2004-11-12 01:42:44			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_03.c	48662	si	2004-11-27 07:55:20	2026-08-12 20:59:31	2004-11-27 04:55:20			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_03.exe	238386	si	2004-11-18 01:05:46	2026-08-12 20:59:31	2004-11-17 22:05:46			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_03.o	237036	si	2004-11-27 07:54:56	2026-08-12 20:59:31	2004-11-27 04:54:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_04.c	52244	si	2005-01-18 04:27:00	2026-08-12 20:59:31	2005-01-18 01:27:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_04.exe	334219	si	2004-12-28 06:17:02	2026-08-12 20:59:31	2004-12-28 03:17:02			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_04.o	259213	si	2004-12-28 06:16:58	2026-08-12 20:59:31	2004-12-28 03:16:58			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:31	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_booleanas/Leer.txt	210	si	2004-10-19 06:23:28	2026-08-12 20:59:31	2004-10-19 03:23:28			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_booleanas/cmap_01.h	1517	si	2004-09-21 00:23:56	2026-08-12 20:59:31	2004-09-20 21:23:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_booleanas/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:31	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_booleanas/p_ap05.c	18145	si	2004-10-19 22:13:00	2026-08-12 20:59:31	2004-10-19 19:13:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_booleanas/p_ap06.c	21143	si	2004-11-17 13:39:44	2026-08-12 20:59:31	2004-11-17 10:39:44			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_booleanas/p_ap07.c	21467	si	2004-12-06 02:57:54	2026-08-12 20:59:31	2004-12-05 23:57:54			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_booleanas/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:31	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_comparacion/Leer.txt	217	si	2004-10-27 21:27:34	2026-08-12 20:59:31	2004-10-27 18:27:34			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_comparacion/_mapext.c	11546	si	2004-11-03 10:30:54	2026-08-12 20:59:31	2004-11-03 07:30:54			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_comparacion/cmap_01.h	1517	si	2004-09-21 00:23:56	2026-08-12 20:59:31	2004-09-20 21:23:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_comparacion/cmap_02.h	2591	si	2004-10-10 02:55:44	2026-08-12 20:59:31	2004-10-09 23:55:44			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_comparacion/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:31	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_comparacion/p_ap7_01.c	26780	si	2004-10-29 07:08:46	2026-08-12 20:59:31	2004-10-29 04:08:46			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_comparacion/p_ap7_02.c	40296	si	2004-11-02 03:59:42	2026-08-12 20:59:31	2004-11-02 00:59:42			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_comparacion/p_ap7_03.c	72734	si	2004-12-06 02:57:38	2026-08-12 20:59:31	2004-12-05 23:57:38			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_comparacion/p_ap7_04.c	72766	si	2005-01-28 15:14:22	2026-08-12 20:59:31	2005-01-28 12:14:22			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_comparacion/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:31	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_complemento/Leer.txt	217	si	2004-10-27 08:59:02	2026-08-12 20:59:31	2004-10-27 05:59:02			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_complemento/cmap_01.h	1517	si	2004-09-21 00:23:56	2026-08-12 20:59:31	2004-09-20 21:23:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_complemento/cmap_02.h	2591	si	2004-10-10 02:55:44	2026-08-12 20:59:31	2004-10-09 23:55:44			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_complemento/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:31	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_complemento/p_ap6_01.c	15435	si	2004-10-27 12:12:16	2026-08-12 20:59:31	2004-10-27 09:12:16			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_complemento/p_ap6_02.c	15581	si	2004-11-07 22:14:06	2026-08-12 20:59:31	2004-11-07 19:14:06			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_complemento/p_ap6_03.c	19038	si	2005-02-04 10:13:46	2026-08-12 20:59:31	2005-02-04 07:13:46			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_complemento/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:31	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_conversion/Leer.txt	216	si	2004-10-23 22:06:06	2026-08-12 20:59:31	2004-10-23 19:06:06			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_conversion/cmap_01.h	1517	si	2004-10-27 09:50:16	2026-08-12 20:59:31	2004-10-27 06:50:16			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_conversion/cmap_02.h	2591	si	2004-10-10 02:55:44	2026-08-12 20:59:31	2004-10-09 23:55:44			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_conversion/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:31	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_conversion/p_ap5_01.c	21808	si	2004-11-17 12:13:04	2026-08-12 20:59:31	2004-11-17 09:13:04			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_conversion/p_ap5_02.c	30172	si	2005-02-07 11:19:12	2026-08-12 20:59:31	2005-02-07 08:19:12			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_conversion/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:31	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_desplazamiento/Leer.txt	220	si	2004-11-03 05:05:48	2026-08-12 20:59:31	2004-11-03 02:05:48			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_desplazamiento/cmap_01.h	1517	si	2004-09-21 00:23:56	2026-08-12 20:59:31	2004-09-20 21:23:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_desplazamiento/cmap_02.h	2591	si	2004-10-10 02:55:44	2026-08-12 20:59:31	2004-10-09 23:55:44			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_desplazamiento/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:31	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_desplazamiento/p_ap2_10.PIF	967	si	2004-12-23 12:51:06	2026-08-12 20:59:31	2004-12-23 09:51:06			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_desplazamiento/p_ap8_01.c	22389	si	2004-11-06 01:31:36	2026-08-12 20:59:31	2004-11-05 22:31:36			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_desplazamiento/p_ap8_02.c	22487	si	2004-11-07 01:32:14	2026-08-12 20:59:31	2004-11-06 22:32:14			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_desplazamiento/p_ap8_03.c	26825	si	2004-11-09 04:38:40	2026-08-12 20:59:31	2004-11-09 01:38:40			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_desplazamiento/p_ap8_04.c	39850	si	2004-11-17 12:28:02	2026-08-12 20:59:31	2004-11-17 09:28:02			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_desplazamiento/p_ap8_05.c	65136	si	2004-11-25 08:16:28	2026-08-12 20:59:31	2004-11-25 05:16:28			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_desplazamiento/p_ap8_06.c	81453	si	2005-01-27 21:44:26	2026-08-12 20:59:31	2005-01-27 18:44:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_desplazamiento/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:31	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza/Leer.txt	219	si	2005-02-16 01:32:56	2026-08-12 20:59:31	2005-02-15 22:32:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza/cmap_01.h	1517	si	2004-09-21 00:23:56	2026-08-12 20:59:31	2004-09-20 21:23:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza/cmap_02.h	2717	si	2004-10-23 04:53:18	2026-08-12 20:59:31	2004-10-23 01:53:18			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza/cmap_03.h	2717	si	2005-02-16 01:07:04	2026-08-12 20:59:31	2005-02-15 22:07:04			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:31	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza/p_ap18_1.c	26871	si	2005-02-15 10:49:58	2026-08-12 20:59:31	2005-02-15 07:49:58			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza/p_ap18_2.PIF	967	si	2005-02-16 04:34:26	2026-08-12 20:59:32	2005-02-16 01:34:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza/p_ap18_2.c	29265	si	2005-02-25 19:54:00	2026-08-12 20:59:32	2005-02-25 16:54:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:32	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza_derecha/Leer.txt	229	si	2005-02-16 01:31:54	2026-08-12 20:59:32	2005-02-15 22:31:54			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza_derecha/cmap_01.h	1517	si	2004-09-21 00:23:56	2026-08-12 20:59:32	2004-09-20 21:23:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza_derecha/cmap_02.h	2717	si	2004-10-23 04:53:18	2026-08-12 20:59:32	2004-10-23 01:53:18			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza_derecha/cmap_03.h	2717	si	2005-02-16 01:07:04	2026-08-12 20:59:32	2005-02-15 22:07:04			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza_derecha/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:32	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza_derecha/p_ap19_1.c	27299	si	2005-02-25 19:54:30	2026-08-12 20:59:32	2005-02-25 16:54:30			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza_derecha/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:32	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_ordena_coma/Leer.txt	223	si	2005-02-16 01:32:28	2026-08-12 20:59:32	2005-02-15 22:32:28			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_ordena_coma/cmap_01.h	1517	si	2004-09-21 00:23:56	2026-08-12 20:59:32	2004-09-20 21:23:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_ordena_coma/cmap_02.h	2717	si	2004-10-23 04:53:18	2026-08-12 20:59:32	2004-10-23 01:53:18			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_ordena_coma/cmap_03.h	2717	si	2005-02-16 01:07:04	2026-08-12 20:59:32	2005-02-15 22:07:04			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_ordena_coma/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:32	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_ordena_coma/p_ap20_1.c	30566	si	2005-02-17 10:54:58	2026-08-12 20:59:32	2005-02-17 07:54:58			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_ordena_coma/p_ap20_2.c	29791	si	2005-02-25 19:55:02	2026-08-12 20:59:32	2005-02-25 16:55:02			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_flotante/ap_ordena_coma/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:32	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/Leer.txt	229	si	2004-09-21 20:37:18	2026-08-12 20:59:32	2004-09-21 17:37:18			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/archivos anteriores/mapadm.c	5043	si	2004-07-29 07:05:30	2026-08-12 20:59:32	2004-07-29 04:05:30			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/archivos anteriores/mapadm.h	5086	si	2004-07-29 07:04:20	2026-08-12 20:59:32	2004-07-29 04:04:20			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/archivos anteriores/mapext.c	7697	si	2004-10-19 10:39:16	2026-08-12 20:59:32	2004-10-19 07:39:16			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/archivos anteriores/mapfap.c	59798	si	2004-10-19 21:48:44	2026-08-12 20:59:32	2004-10-19 18:48:44			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/archivos anteriores/mapfap.h	27689	si	2004-10-19 06:26:40	2026-08-12 20:59:32	2004-10-19 03:26:40			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/archivos anteriores/maptabla.c	3360	si	2004-10-14 08:57:24	2026-08-12 20:59:32	2004-10-14 05:57:24			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/archivos anteriores/maputil.c	14460	si	2004-10-19 21:59:48	2026-08-12 20:59:32	2004-10-19 18:59:48			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/archivos anteriores/maputil.h	1854	si	2004-07-28 04:03:32	2026-08-12 20:59:32	2004-07-28 01:03:32			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/cmap_01.h	1517	si	2004-09-21 00:23:56	2026-08-12 20:59:32	2004-09-20 21:23:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/cmap_02.h	2717	si	2004-10-05 10:39:52	2026-08-12 20:59:32	2004-10-05 07:39:52			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/cmap_03.h	2591	si	2004-10-09 22:15:28	2026-08-12 20:59:32	2004-10-09 19:15:28			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/cmap_04.h	2591	si	2004-10-10 02:55:44	2026-08-12 20:59:32	2004-10-09 23:55:44			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:32	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/maptabla.o	17318	si	2004-10-12 21:33:02	2026-08-12 20:59:32	2004-10-12 18:33:02			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/p_ap2_01.c	19691	si	2004-10-04 12:33:06	2026-08-12 20:59:32	2004-10-04 09:33:06			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/p_ap2_02.c	24358	si	2004-10-06 21:23:10	2026-08-12 20:59:32	2004-10-06 18:23:10			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/p_ap2_03.c	37148	si	2004-10-10 01:30:52	2026-08-12 20:59:32	2004-10-09 22:30:52			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/p_ap2_04.c	50110	si	2004-10-19 22:11:20	2026-08-12 20:59:32	2004-10-19 19:11:20			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/p_ap2_05.c	43304	si	2004-10-19 22:10:38	2026-08-12 20:59:32	2004-10-19 19:10:38			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/p_ap2_06.c	41596	si	2004-10-23 22:26:52	2026-08-12 20:59:32	2004-10-23 19:26:52			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/p_ap2_07.c	41862	si	2004-10-25 05:51:52	2026-08-12 20:59:32	2004-10-25 02:51:52			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/p_ap2_08.c	49831	si	2004-11-11 02:46:18	2026-08-12 20:59:32	2004-11-10 23:46:18			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/p_ap2_09.c	54724	si	2004-11-17 12:50:40	2026-08-12 20:59:32	2004-11-17 09:50:40			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/p_ap2_10.PIF	967	si	2004-12-23 11:02:00	2026-08-12 20:59:32	2004-12-23 08:02:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/p_ap2_10.c	55157	si	2004-12-23 08:25:38	2026-08-12 20:59:32	2004-12-23 05:25:38			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_incremento/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:32	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_m_de_bits/Leer.txt	226	si	2004-10-19 10:46:42	2026-08-12 20:59:32	2004-10-19 07:46:42			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_m_de_bits/cmap_01.h	1517	si	2004-09-21 00:23:56	2026-08-12 20:59:32	2004-09-20 21:23:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_m_de_bits/cmap_02.h	2717	si	2004-10-23 04:53:18	2026-08-12 20:59:32	2004-10-23 01:53:18			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_m_de_bits/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:32	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_m_de_bits/mapfap.o	191813	si	2004-11-29 11:46:44	2026-08-12 20:59:32	2004-11-29 08:46:44			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_m_de_bits/p_ap3_01.c	18948	si	2004-10-22 22:32:52	2026-08-12 20:59:32	2004-10-22 19:32:52			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_m_de_bits/p_ap3_02.c	28204	si	2004-11-17 13:02:38	2026-08-12 20:59:32	2004-11-17 10:02:38			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_m_de_bits/p_ap3_03.c	28438	si	2004-11-28 11:01:08	2026-08-12 20:59:32	2004-11-28 08:01:08			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_m_de_bits/p_ap3_04.c	38771	si	2005-01-26 12:16:56	2026-08-12 20:59:32	2005-01-26 09:16:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_m_de_bits/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:32	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_matematica/ap_raiz_cuadrada/Leer.txt	219	si	2004-11-25 20:03:30	2026-08-12 20:59:32	2004-11-25 17:03:30			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_matematica/ap_raiz_cuadrada/cmap_01.h	1517	si	2004-11-10 06:54:14	2026-08-12 20:59:32	2004-11-10 03:54:14			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_matematica/ap_raiz_cuadrada/cmap_02.h	2591	si	2004-11-10 06:54:48	2026-08-12 20:59:32	2004-11-10 03:54:48			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_matematica/ap_raiz_cuadrada/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:32	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_matematica/ap_raiz_cuadrada/p_ap13_1.c	31250	si	2005-01-24 22:02:12	2026-08-12 20:59:32	2005-01-24 19:02:12			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_matematica/ap_raiz_cuadrada/p_ap13_2.c	31443	si	2005-01-26 12:22:00	2026-08-12 20:59:32	2005-01-26 09:22:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_matematica/ap_raiz_cuadrada/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:32	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_proceso/Leer.txt	232	si	2004-11-29 13:14:00	2026-08-12 20:59:32	2004-11-29 10:14:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_proceso/cmap_01.h	1517	si	2004-09-21 00:23:56	2026-08-12 20:59:32	2004-09-20 21:23:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_proceso/cmap_02.h	2717	si	2004-10-23 04:53:18	2026-08-12 20:59:32	2004-10-23 01:53:18			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_proceso/cmap_03.h	2717	si	2004-12-01 11:17:08	2026-08-12 20:59:32	2004-12-01 08:17:08			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_proceso/f_pfsv.c	20796	si	2004-12-06 00:00:26	2026-08-12 20:59:32	2004-12-05 21:00:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_proceso/p_ap14_1.c	43595	si	2004-12-01 07:31:38	2026-08-12 20:59:32	2004-12-01 04:31:38			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_proceso/p_ap14_2.c	61720	si	2005-01-18 07:57:58	2026-08-12 20:59:32	2005-01-18 04:57:58			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_proceso/p_ap14_3.c	62030	si	2005-01-23 12:01:40	2026-08-12 20:59:32	2005-01-23 09:01:40			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_proceso/p_ap14_4.c	62022	si	2005-02-08 03:50:06	2026-08-12 20:59:32	2005-02-08 00:50:06			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_proceso/p_ap3_04.o	233295	si	2004-12-01 10:20:54	2026-08-12 20:59:32	2004-12-01 07:20:54			PFSV.zip
+PFSV/Libreria_en_C/Ap/ap_proceso/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:32	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/Leer.txt	210	si	2004-09-21 19:50:30	2026-08-12 20:59:32	2004-09-21 16:50:30			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/PFSV_3.c	132907	si	2004-03-22 00:27:16	2026-08-12 20:59:32	2004-03-21 21:27:16			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/cmap_01.h	1517	si	2004-09-21 00:23:56	2026-08-12 20:59:32	2004-09-20 21:23:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/f_pfsv.c	20667	si	2004-10-19 23:27:34	2026-08-12 20:59:32	2004-10-19 20:27:34			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/main_01.c	1364	si	2004-07-13 23:11:58	2026-08-12 20:59:32	2004-07-13 20:11:58			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/main_02.c	2012	si	2004-07-23 06:40:46	2026-08-12 20:59:32	2004-07-23 03:40:46			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/mapadm.c	5043	si	2004-07-29 07:05:30	2026-08-12 20:59:32	2004-07-29 04:05:30			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/mapadm.h	5086	si	2004-07-29 07:04:20	2026-08-12 20:59:32	2004-07-29 04:04:20			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/mapext.c	7697	si	2004-10-19 10:39:16	2026-08-12 20:59:32	2004-10-19 07:39:16			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/mapfap.c	62990	si	2004-10-18 23:43:00	2026-08-12 20:59:32	2004-10-18 20:43:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/mapfap.h	18132	si	2004-07-04 06:26:22	2026-08-12 20:59:32	2004-07-04 03:26:22			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/maputil.c	9695	si	2004-09-30 13:14:32	2026-08-12 20:59:32	2004-09-30 10:14:32			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/maputil.h	1854	si	2004-07-28 04:03:32	2026-08-12 20:59:32	2004-07-28 01:03:32			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/p_adm01.c	9994	si	2004-07-29 06:32:00	2026-08-12 20:59:32	2004-07-29 03:32:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/p_adm02.c	5858	si	2004-07-29 07:20:02	2026-08-12 20:59:32	2004-07-29 04:20:02			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/p_ap01.c	6005	si	2004-09-15 09:46:56	2026-08-12 20:59:32	2004-09-15 06:46:56			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/p_ap02.c	4659	si	2004-09-15 21:25:08	2026-08-12 20:59:32	2004-09-15 18:25:08			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/p_ap03.c	13969	si	2004-09-18 23:51:26	2026-08-12 20:59:32	2004-09-18 20:51:26			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/p_ap04.c	16750	si	2004-09-20 13:08:54	2026-08-12 20:59:33	2004-09-20 10:08:54			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/p_ap05.c	17604	si	2004-09-22 22:59:10	2026-08-12 20:59:33	2004-09-22 19:59:10			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/p_util01.c	3849	si	2004-07-27 09:06:02	2026-08-12 20:59:33	2004-07-27 06:06:02			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/p_util02.c	3938	si	2004-07-27 20:43:18	2026-08-12 20:59:33	2004-07-27 17:43:18			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/p_util03.c	5079	si	2004-07-28 04:59:20	2026-08-12 20:59:33	2004-07-28 01:59:20			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/r1_f_pfsv.c	22779	si	2004-07-13 22:12:00	2026-08-12 20:59:33	2004-07-13 19:12:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/r2_f_pfsv.c	20439	si	2004-07-13 23:55:42	2026-08-12 20:59:33	2004-07-13 20:55:42			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/r3_f_pfsv.c	21327	si	2004-07-14 20:40:34	2026-08-12 20:59:33	2004-07-14 17:40:34			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/r4_f_pfsv.c	21914	si	2004-07-14 22:19:32	2026-08-12 20:59:33	2004-07-14 19:19:32			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/r5_f_pfsv.c	21820	si	2004-07-14 22:58:50	2026-08-12 20:59:33	2004-07-14 19:58:50			PFSV.zip
+PFSV/Libreria_en_C/Ap/archivos anteriores/vcmap_01.h	998	si	2004-03-18 17:41:00	2026-08-12 20:59:33	2004-03-18 14:41:00			PFSV.zip
+PFSV/Libreria_en_C/Ap/constantes y funciones.c	12922	si	2004-09-26 01:48:14	2026-08-12 20:59:30	2004-09-25 22:48:14			PFSV.zip
+PFSV/Libreria_en_C/DISEÑO/Constantes.doc	20480	si	2004-06-29 02:02:20	2026-08-12 20:59:35	2004-06-28 23:02:20	2004-06-12 22:13	2004-06-29 07:02	PFSV.zip
+PFSV/Libreria_en_C/DISEÑO/Diseño de la Librería en C.doc	19456	si	2004-06-04 08:53:28	2026-08-12 20:59:35	2004-06-04 05:53:28	2004-06-03 18:10	2004-06-04 11:53	PFSV.zip
+PFSV/Libreria_en_C/DISEÑO/Distribución de la memoria.doc	38400	si	2004-06-28 06:24:24	2026-08-12 20:59:35	2004-06-28 03:24:24	2004-06-28 11:08	2004-06-28 11:24	PFSV.zip
+PFSV/Libreria_en_C/DISEÑO/Estructuras.doc	29696	si	2004-07-02 09:31:56	2026-08-12 20:59:35	2004-07-02 06:31:56	2004-06-11 21:58	2004-07-02 14:31	PFSV.zip
+PFSV/Libreria_en_C/DISEÑO/Funciones.doc	48640	si	2004-06-30 06:59:52	2026-08-12 20:59:35	2004-06-30 03:59:52	2004-06-11 22:47	2004-06-30 11:59	PFSV.zip
+PFSV/Libreria_en_C/DISEÑO/Sistemas.doc	19456	si	2004-09-13 04:05:20	2026-08-12 20:59:35	2004-09-13 01:05:20	2004-06-11 22:21	2004-09-13 09:05	PFSV.zip
+PFSV/Libreria_en_C/DISEÑO/Tipos de datos.doc	10752	si	1997-08-01 07:37:00	2026-08-12 20:59:35	1997-08-01 04:37:00			PFSV.zip
+PFSV/Libreria_en_C/DISEÑO/Variables.doc	19456	si	2004-06-28 07:12:06	2026-08-12 20:59:35	2004-06-28 04:12:06	2004-06-12 22:25	2004-06-28 12:12	PFSV.zip
+PFSV/Libreria_en_C/Ejemplos/pfsv_ver/Nand.txt	2052	si	2004-03-20 17:00:58	2026-08-12 20:59:35	2004-03-20 14:00:58			PFSV.zip
+PFSV/Libreria_en_C/Ejemplos/pfsv_ver/PFSV_3.c	132907	si	2004-03-22 00:27:16	2026-08-12 20:59:35	2004-03-21 21:27:16			PFSV.zip
+PFSV/Libreria_en_C/Ejemplos/pfsv_ver/PFSV_4.c	132943	si	2004-05-12 15:37:16	2026-08-12 20:59:35	2004-05-12 12:37:16			PFSV.zip
+PFSV/Libreria_en_C/Ejemplos/pfsv_ver/PFbusca.c	41105	si	2004-05-12 15:36:50	2026-08-12 20:59:35	2004-05-12 12:36:50			PFSV.zip
+PFSV/Libreria_en_C/Ejemplos/pfsv_ver/PFcad.c	2146	si	2004-02-28 06:53:52	2026-08-12 20:59:35	2004-02-28 03:53:52			PFSV.zip
+PFSV/Libreria_en_C/Ejemplos/pfsv_ver/PFdato.c	13058	si	2004-04-16 12:17:46	2026-08-12 20:59:35	2004-04-16 09:17:46			PFSV.zip
+PFSV/Libreria_en_C/Ejemplos/pfsv_ver/PFdato.h	2325	si	2004-03-04 22:43:48	2026-08-12 20:59:35	2004-03-04 19:43:48			PFSV.zip
+PFSV/Libreria_en_C/Ejemplos/pfsv_ver/PFvisual.c	2064	si	2004-03-01 19:11:20	2026-08-12 20:59:35	2004-03-01 16:11:20			PFSV.zip
+PFSV/Libreria_en_C/Ejemplos/pfsv_ver/ayuda.c	61236	si	2004-05-12 15:39:34	2026-08-12 20:59:35	2004-05-12 12:39:34			PFSV.zip
+PFSV/Libreria_en_C/Ejemplos/pfsv_ver/b_e_m.c	3470	si	2004-02-28 07:14:04	2026-08-12 20:59:35	2004-02-28 04:14:04			PFSV.zip
+PFSV/Libreria_en_C/Ejemplos/pfsv_ver/pf.h	3355	si	2004-03-13 06:50:18	2026-08-12 20:59:35	2004-03-13 03:50:18			PFSV.zip
+PFSV/Libreria_en_C/Ejemplos/pfsv_ver/prueba.c	2762	si	2004-04-28 16:14:56	2026-08-12 20:59:35	2004-04-28 13:14:56			PFSV.zip
+PFSV/Libreria_en_C/Ejemplos/pfsv_ver/prueba_pfsv.c	132833	si	2004-04-29 07:30:22	2026-08-12 20:59:35	2004-04-29 04:30:22			PFSV.zip
+PFSV/Libreria_en_C/Ejemplos/pfsv_ver/punto_fijo.txt	2313	si	2004-03-16 16:27:30	2026-08-12 20:59:35	2004-03-16 13:27:30			PFSV.zip
+PFSV/Libreria_en_C/Ejemplos/pfsv_ver/rh_opt.gdt	1355	si	2004-07-13 00:50:42	2026-08-12 20:59:35	2004-07-12 21:50:42			PFSV.zip
+PFSV/Libreria_en_C/Ejemplos/pfsv_ver/rh_opt.gpr	12821	si	2004-07-13 00:50:42	2026-08-12 20:59:35	2004-07-12 21:50:42			PFSV.zip
+PFSV/Libreria_en_C/Ejemplos/pfsv_ver/sis_map2.c	4578	si	2004-03-18 16:45:32	2026-08-12 20:59:35	2004-03-18 13:45:32			PFSV.zip
+PFSV/Libreria_en_C/Ejemplos/pfsv_ver/v_c8map.h	1515	si	2004-03-18 16:44:40	2026-08-12 20:59:35	2004-03-18 13:44:40			PFSV.zip
+PFSV/Libreria_en_C/Ejemplos/pfsv_ver/v_map2.c	714	si	2004-03-05 09:56:32	2026-08-12 20:59:35	2004-03-05 06:56:32			PFSV.zip
+PFSV/Libreria_en_C/Ejemplos/pfsv_ver/v_map2_d.c	30660	si	2004-03-18 16:47:06	2026-08-12 20:59:35	2004-03-18 13:47:06			PFSV.zip
+PFSV/Libreria_en_C/Ejemplos/pfsv_ver/v_ncmap.h	1316	si	2004-03-18 09:12:26	2026-08-12 20:59:35	2004-03-18 06:12:26			PFSV.zip
+PFSV/Libreria_en_C/Ejemplos/pfsv_ver/vc8map.h	878	si	2004-03-10 17:47:54	2026-08-12 20:59:35	2004-03-10 14:47:54			PFSV.zip
+PFSV/Proyectos/Aritmética/División/Archivos para la división a1/conversión a1 de complemento a uno.txt	4477	si	2004-05-20 09:33:30	2026-08-12 20:59:35	2004-05-20 06:33:30			PFSV.zip
+PFSV/Proyectos/Aritmética/División/Archivos para la división a1/conversión a1.txt	4363	si	2004-05-19 21:30:46	2026-08-12 20:59:35	2004-05-19 18:30:46			PFSV.zip
+PFSV/Proyectos/Aritmética/División/Archivos para la división a1/conversión a2 a complemento a uno.txt	3441	si	2004-05-20 07:57:18	2026-08-12 20:59:35	2004-05-20 04:57:18			PFSV.zip
+PFSV/Proyectos/Aritmética/División/Archivos para la división a1/conversión a2.txt	4646	si	2004-05-20 07:54:24	2026-08-12 20:59:35	2004-05-20 04:54:24			PFSV.zip
+PFSV/Proyectos/Aritmética/División/Archivos para la división a1/desplazamiento a1.txt	2857	si	2004-05-31 15:26:32	2026-08-12 20:59:35	2004-05-31 12:26:32			PFSV.zip
+PFSV/Proyectos/Aritmética/División/Archivos para la división a1/expansión a1.txt	2272	si	2004-05-19 23:55:10	2026-08-12 20:59:35	2004-05-19 20:55:10			PFSV.zip
+PFSV/Proyectos/Aritmética/División/Archivos para la división a1/suma a1 de 16 bits.txt	5549	si	2004-05-19 22:17:54	2026-08-12 20:59:35	2004-05-19 19:17:54			PFSV.zip
+PFSV/Proyectos/Aritmética/División/División.doc	48640	si	2004-05-21 10:14:24	2026-08-12 20:59:35	2004-05-21 07:14:24	2004-05-14 19:59	2004-05-21 13:14	PFSV.zip
+PFSV/Proyectos/Aritmética/División/división a1 en complemento a uno.txt	6663	si	2004-05-20 09:26:16	2026-08-12 20:59:35	2004-05-20 06:26:16			PFSV.zip
+PFSV/Proyectos/Aritmética/División/división a1.txt	6660	si	2004-05-20 08:08:38	2026-08-12 20:59:35	2004-05-20 05:08:38			PFSV.zip
+PFSV/Proyectos/Aritmética/División/macros de la division a1.txt	12155	si	2004-05-31 15:27:42	2026-08-12 20:59:35	2004-05-31 12:27:42			PFSV.zip
+PFSV/Proyectos/Aritmética/División/pr_div.PIF	967	si	2004-05-31 15:21:34	2026-08-12 20:59:35	2004-05-31 12:21:34			PFSV.zip
+PFSV/Proyectos/Aritmética/División/pr_div.c	3708	si	2004-05-20 09:18:06	2026-08-12 20:59:35	2004-05-20 06:18:06			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación a1/conversión a1 de complemento a uno.txt	3349	si	2004-05-13 19:30:50	2026-08-12 20:59:35	2004-05-13 16:30:50			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación a1/conversión a1_1.txt	4261	si	2004-05-10 17:34:00	2026-08-12 20:59:35	2004-05-10 14:34:00			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación a1/conversión a2 a complemento a uno.txt	3276	si	2004-05-13 19:44:22	2026-08-12 20:59:35	2004-05-13 16:44:22			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación a1/conversión a2.txt	4538	si	2004-05-11 19:43:12	2026-08-12 20:59:35	2004-05-11 16:43:12			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación a1/desplazamiento a1.txt	2847	si	2004-05-11 14:51:56	2026-08-12 20:59:35	2004-05-11 11:51:56			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación a1/expansión a1.txt	2392	si	2004-05-11 14:23:32	2026-08-12 20:59:35	2004-05-11 11:23:32			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación a1/suma a1.txt	3698	si	2004-05-11 08:16:42	2026-08-12 20:59:35	2004-05-11 05:16:42			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación a1/suma a2.txt	4528	si	2004-05-11 08:30:06	2026-08-12 20:59:35	2004-05-11 05:30:06			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación a1/suma a3.txt	4528	si	2004-05-11 20:01:12	2026-08-12 20:59:35	2004-05-11 17:01:12			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/conversión b1 de complemento a uno.txt	2978	si	2004-05-20 17:50:48	2026-08-12 20:59:35	2004-05-20 14:50:48			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/conversión b1 final a complemento a uno.txt	3341	si	2004-05-20 17:59:24	2026-08-12 20:59:35	2004-05-20 14:59:24			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/conversión b1 final.txt	4595	si	2004-05-18 17:58:40	2026-08-12 20:59:35	2004-05-18 14:58:40			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/conversión b1.txt	3947	si	2004-05-17 20:11:30	2026-08-12 20:59:35	2004-05-17 17:11:30			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/copia_a_convertido en x3.txt	2440	si	2004-05-18 07:53:36	2026-08-12 20:59:35	2004-05-18 04:53:36			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/desplazamiento del multiplicador.txt	2345	si	2004-05-18 10:42:18	2026-08-12 20:59:35	2004-05-18 07:42:18			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/desplazamiento del multiplicando.txt	2460	si	2004-05-18 10:56:10	2026-08-12 20:59:35	2004-05-18 07:56:10			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/expansión para la multiplicación b1_1.txt	2394	si	2004-05-18 10:44:08	2026-08-12 20:59:35	2004-05-18 07:44:08			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/expansión para la multiplicación b1_2.txt	2394	si	2004-05-18 10:44:22	2026-08-12 20:59:35	2004-05-18 07:44:22			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/suma para la multiplicación b1_1.txt	2629	si	2004-05-19 18:51:56	2026-08-12 20:59:35	2004-05-19 15:51:56			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/suma para la multiplicación b1_1_2.txt	2971	si	2004-05-19 18:34:12	2026-08-12 20:59:35	2004-05-19 15:34:12			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/suma para la multiplicación b1_2.txt	2629	si	2004-05-18 12:52:30	2026-08-12 20:59:35	2004-05-18 09:52:30			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/suma para la multiplicación b1_final.txt	5704	si	2004-05-19 16:03:42	2026-08-12 20:59:35	2004-05-19 13:03:42			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/varios/incremento b1 final.txt	3542	si	2004-05-19 14:10:16	2026-08-12 20:59:35	2004-05-19 11:10:16			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Multiplicación Simple/ejemplo de multiplicacion 1.txt	2552	si	2004-04-28 16:12:42	2026-08-12 20:59:35	2004-04-28 13:12:42			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Multiplicación Simple/ejemplo de multiplicacion 2.txt	4608	si	2004-05-04 13:50:18	2026-08-12 20:59:35	2004-05-04 10:50:18			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Multiplicación Simple/macros de la multiplicacion 1.txt	4727	si	2004-04-16 14:57:02	2026-08-12 20:59:35	2004-04-16 11:57:02			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Multiplicación Simple/macros de la multiplicacion 2.txt	8915	si	2004-04-16 19:39:54	2026-08-12 20:59:35	2004-04-16 16:39:54			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/Multiplicación.doc	91648	si	2004-05-21 10:07:20	2026-08-12 20:59:35	2004-05-21 07:07:20	2004-04-13 16:14	2004-05-21 13:07	PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/macros de la multiplicacion a1.txt	13882	si	2004-05-16 11:57:46	2026-08-12 20:59:35	2004-05-16 08:57:46			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/macros de la multiplicacion b1.txt	13135	si	2004-05-20 18:02:54	2026-08-12 20:59:35	2004-05-20 15:02:54			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/multiplicación a1 en complemento a uno.txt	4548	si	2004-05-13 19:50:08	2026-08-12 20:59:35	2004-05-13 16:50:08			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/multiplicación a1.txt	4525	si	2004-05-13 12:31:08	2026-08-12 20:59:35	2004-05-13 09:31:08			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/multiplicación a1_2.txt	3382	si	2004-05-11 20:11:16	2026-08-12 20:59:35	2004-05-11 17:11:16			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/multiplicación b1 en complemento a uno.txt	8921	si	2004-05-20 18:06:50	2026-08-12 20:59:35	2004-05-20 15:06:50			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/multiplicación b1.txt	8901	si	2004-05-19 19:10:42	2026-08-12 20:59:35	2004-05-19 16:10:42			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/pr_mult.c	3682	si	2004-05-09 18:24:34	2026-08-12 20:59:35	2004-05-09 15:24:34			PFSV.zip
+PFSV/Proyectos/Aritmética/Multiplicación/varios/multiplicación b1_2.txt	8901	si	2004-05-19 19:00:18	2026-08-12 20:59:35	2004-05-19 16:00:18			PFSV.zip
+PFSV/Proyectos/Aritmética/Resta/Resta.doc	20992	si	2004-04-13 13:13:34	2026-08-12 20:59:36	2004-04-13 10:13:34	2004-04-13 11:18	2004-04-13 16:13	PFSV.zip
+PFSV/Proyectos/Aritmética/Resta/macros de la resta 1.txt	5928	si	2004-05-08 17:54:24	2026-08-12 20:59:35	2004-05-08 14:54:24			PFSV.zip
+PFSV/Proyectos/Aritmética/Resta/pr_resta.c	4739	si	2004-05-09 08:13:28	2026-08-12 20:59:35	2004-05-09 05:13:28			PFSV.zip
+PFSV/Proyectos/Aritmética/Resta/resta en  compl a dos.txt	3444	si	2004-05-07 19:22:14	2026-08-12 20:59:35	2004-05-07 16:22:14			PFSV.zip
+PFSV/Proyectos/Aritmética/Resta/resta en  compl a uno.txt	2533	si	2004-05-07 19:12:58	2026-08-12 20:59:36	2004-05-07 16:12:58			PFSV.zip
+PFSV/Proyectos/Aritmética/Suma/Suma.doc	81408	si	2004-04-17 18:59:32	2026-08-12 20:59:36	2004-04-17 15:59:32	2004-04-08 18:58	2004-04-17 21:59	PFSV.zip
+PFSV/Proyectos/Aritmética/Suma/pr_suma.c	3657	si	2004-05-06 23:45:56	2026-08-12 20:59:36	2004-05-06 20:45:56			PFSV.zip
+PFSV/Proyectos/Aritmética/Suma/suma a1.txt	3698	si	2004-05-11 08:16:42	2026-08-12 20:59:36	2004-05-11 05:16:42			PFSV.zip
+PFSV/Proyectos/Aritmética/Suma/suma a2.txt	4528	si	2004-05-11 08:30:06	2026-08-12 20:59:36	2004-05-11 05:30:06			PFSV.zip
+PFSV/Proyectos/Aritmética/Suma/suma a3.txt	4528	si	2004-05-11 20:01:12	2026-08-12 20:59:36	2004-05-11 17:01:12			PFSV.zip
+PFSV/Proyectos/Aritmética/Suma/suma b1 final.txt	4528	si	2004-05-18 19:07:14	2026-08-12 20:59:36	2004-05-18 16:07:14			PFSV.zip
+PFSV/Proyectos/Aritmética/Suma/suma en  compl a dos.txt	4046	si	2004-05-06 23:40:44	2026-08-12 20:59:36	2004-05-06 20:40:44			PFSV.zip
+PFSV/Proyectos/Aritmética/Suma/suma en  compl a uno.txt	5531	si	2004-05-06 23:39:34	2026-08-12 20:59:36	2004-05-06 20:39:34			PFSV.zip
+PFSV/Proyectos/Aritmética/Suma/suma en módulo.txt	4034	si	2004-05-06 23:40:26	2026-08-12 20:59:36	2004-05-06 20:40:26			PFSV.zip
+PFSV/Proyectos/Aritmética/Suma/varios/suma a1.txt	4471	si	2004-05-10 17:58:48	2026-08-12 20:59:36	2004-05-10 14:58:48			PFSV.zip
+PFSV/Proyectos/Aritmética/Suma/varios/suma en  compl a dos 2.txt	4046	si	2004-05-07 09:24:14	2026-08-12 20:59:36	2004-05-07 06:24:14			PFSV.zip
+PFSV/Proyectos/Aritmética/Suma/varios/suma en  compl a dos t2.txt	3897	si	2004-05-07 10:00:20	2026-08-12 20:59:36	2004-05-07 07:00:20			PFSV.zip
+PFSV/Proyectos/Aritmética/Suma/varios/suma en  compl a uno t2.txt	5553	si	2004-05-07 08:40:52	2026-08-12 20:59:36	2004-05-07 05:40:52			PFSV.zip
+PFSV/Proyectos/Comparación/comparación de números sin signo.doc	110592	si	2004-10-28 01:06:42	2026-08-12 20:59:36	2004-10-27 22:06:42	2004-10-28 06:06	2004-10-28 06:06	PFSV.zip
+PFSV/Proyectos/Comparación/comparación en complemento a dos.doc	36352	si	2004-05-02 09:13:22	2026-08-12 20:59:36	2004-05-02 06:13:22	2004-05-02 10:02	2004-05-02 12:13	PFSV.zip
+PFSV/Proyectos/Comparación/comparación en complemento a uno.doc	44032	si	2004-05-02 10:13:36	2026-08-12 20:59:36	2004-05-02 07:13:36	2004-05-02 11:56	2004-05-02 13:13	PFSV.zip
+PFSV/Proyectos/Comparación/comparación en signo y módulo.doc	42496	si	2004-05-02 09:10:32	2026-08-12 20:59:36	2004-05-02 06:10:32	2004-05-01 00:38	2004-05-02 12:10	PFSV.zip
+PFSV/Proyectos/Comparación/igual en complemento a dos.txt	2905	si	2004-05-02 06:46:06	2026-08-12 20:59:36	2004-05-02 03:46:06			PFSV.zip
+PFSV/Proyectos/Comparación/igual en complemento a uno.txt	3951	si	2004-05-02 09:49:58	2026-08-12 20:59:36	2004-05-02 06:49:58			PFSV.zip
+PFSV/Proyectos/Comparación/igual en signo y modulo.txt	3192	si	2004-05-01 20:15:42	2026-08-12 20:59:36	2004-05-01 17:15:42			PFSV.zip
+PFSV/Proyectos/Comparación/igual sin signo.txt	2894	si	2004-04-30 20:53:22	2026-08-12 20:59:36	2004-04-30 17:53:22			PFSV.zip
+PFSV/Proyectos/Comparación/macros de la comparacion.txt	8252	si	2004-05-02 07:14:22	2026-08-12 20:59:36	2004-05-02 04:14:22			PFSV.zip
+PFSV/Proyectos/Comparación/mayor o igual en complemento a dos.txt	4216	si	2004-05-22 09:29:02	2026-08-12 20:59:36	2004-05-22 06:29:02			PFSV.zip
+PFSV/Proyectos/Comparación/mayor o igual en complemento a uno.txt	4322	si	2004-05-22 09:28:52	2026-08-12 20:59:36	2004-05-22 06:28:52			PFSV.zip
+PFSV/Proyectos/Comparación/mayor o igual en signo y modulo.txt	4217	si	2004-05-22 09:27:36	2026-08-12 20:59:36	2004-05-22 06:27:36			PFSV.zip
+PFSV/Proyectos/Comparación/mayor o igual sin signo.txt	4176	si	2004-05-22 09:26:58	2026-08-12 20:59:36	2004-05-22 06:26:58			PFSV.zip
+PFSV/Proyectos/Comparación/menor o igual en complemento a dos.txt	4177	si	2004-05-02 06:59:08	2026-08-12 20:59:36	2004-05-02 03:59:08			PFSV.zip
+PFSV/Proyectos/Comparación/menor o igual en complemento a uno.txt	4322	si	2004-05-22 09:28:24	2026-08-12 20:59:36	2004-05-22 06:28:24			PFSV.zip
+PFSV/Proyectos/Comparación/menor o igual en signo y modulo.txt	4217	si	2004-05-22 09:28:08	2026-08-12 20:59:36	2004-05-22 06:28:08			PFSV.zip
+PFSV/Proyectos/Comparación/menor o igual sin signo.txt	4204	si	2004-05-02 06:59:46	2026-08-12 20:59:36	2004-05-02 03:59:46			PFSV.zip
+PFSV/Proyectos/Comparación/pr_igual.c	3546	si	2004-04-29 07:36:40	2026-08-12 20:59:36	2004-04-29 04:36:40			PFSV.zip
+PFSV/Proyectos/Comparación/pr_mayor.c	3709	si	2004-04-30 08:23:34	2026-08-12 20:59:36	2004-04-30 05:23:34			PFSV.zip
+PFSV/Proyectos/Comparación/pr_menor.c	3709	si	2004-04-29 22:15:56	2026-08-12 20:59:36	2004-04-29 19:15:56			PFSV.zip
+PFSV/Proyectos/Comparación/prueba igual c1.txt	4008	si	2004-10-31 23:09:20	2026-08-12 20:59:36	2004-10-31 20:09:20			PFSV.zip
+PFSV/Proyectos/Comparación/prueba.txt	4216	si	2004-10-29 07:38:26	2026-08-12 20:59:36	2004-10-29 04:38:26			PFSV.zip
+PFSV/Proyectos/Comparación/varios/igualdad con saltos potencia de dos.txt	2976	si	2004-04-29 07:26:28	2026-08-12 20:59:36	2004-04-29 04:26:28			PFSV.zip
+PFSV/Proyectos/Comparación/varios/menor o igual.txt	4596	si	2004-04-29 22:11:02	2026-08-12 20:59:36	2004-04-29 19:11:02			PFSV.zip
+PFSV/Proyectos/Complemento/Complemento.doc	19456	si	2004-05-05 19:23:42	2026-08-12 20:59:36	2004-05-05 16:23:42	2004-05-05 22:16	2004-05-05 22:23	PFSV.zip
+PFSV/Proyectos/Complemento/en complemento a 1.txt	2276	si	2004-05-05 19:38:52	2026-08-12 20:59:36	2004-05-05 16:38:52			PFSV.zip
+PFSV/Proyectos/Complemento/en complemento a 2.txt	3187	si	2004-05-05 20:01:20	2026-08-12 20:59:36	2004-05-05 17:01:20			PFSV.zip
+PFSV/Proyectos/Complemento/en signo y módulo.txt	2330	si	2004-05-05 19:43:42	2026-08-12 20:59:36	2004-05-05 16:43:42			PFSV.zip
+PFSV/Proyectos/Complemento/pr_compl.c	3272	si	2004-05-05 19:36:36	2026-08-12 20:59:36	2004-05-05 16:36:36			PFSV.zip
+PFSV/Proyectos/Conversión/Conversión.doc	60928	si	2004-04-21 13:30:34	2026-08-12 20:59:36	2004-04-21 10:30:34	2004-04-06 17:24	2004-04-21 16:30	PFSV.zip
+PFSV/Proyectos/Conversión/conversión a1.txt	4261	si	2004-05-10 10:09:28	2026-08-12 20:59:36	2004-05-10 07:09:28			PFSV.zip
+PFSV/Proyectos/Conversión/conversión a1_1.txt	4261	si	2004-05-10 17:34:00	2026-08-12 20:59:36	2004-05-10 14:34:00			PFSV.zip
+PFSV/Proyectos/Conversión/conversión a2.txt	4540	si	2004-05-11 19:18:18	2026-08-12 20:59:36	2004-05-11 16:18:18			PFSV.zip
+PFSV/Proyectos/Conversión/conversión b1.txt	3947	si	2004-05-17 20:11:30	2026-08-12 20:59:36	2004-05-17 17:11:30			PFSV.zip
+PFSV/Proyectos/Conversión/de c_a_1 a c_a_2.txt	3492	si	2004-05-03 10:35:24	2026-08-12 20:59:36	2004-05-03 07:35:24			PFSV.zip
+PFSV/Proyectos/Conversión/de c_a_1 a s_y_m.txt	2747	si	2004-05-02 23:13:00	2026-08-12 20:59:36	2004-05-02 20:13:00			PFSV.zip
+PFSV/Proyectos/Conversión/de c_a_2 a c_a_1.txt	3492	si	2004-05-03 10:44:08	2026-08-12 20:59:36	2004-05-03 07:44:08			PFSV.zip
+PFSV/Proyectos/Conversión/de c_a_2 a s_y_m.txt	3660	si	2004-05-03 10:27:28	2026-08-12 20:59:36	2004-05-03 07:27:28			PFSV.zip
+PFSV/Proyectos/Conversión/de mod a s_y_m.txt	2280	si	2004-05-02 22:58:26	2026-08-12 20:59:36	2004-05-02 19:58:26			PFSV.zip
+PFSV/Proyectos/Conversión/de s_y_m a c_a_1.txt	2747	si	2004-05-02 23:06:10	2026-08-12 20:59:36	2004-05-02 20:06:10			PFSV.zip
+PFSV/Proyectos/Conversión/de s_y_m a c_a_2.txt	3660	si	2004-05-03 10:25:30	2026-08-12 20:59:36	2004-05-03 07:25:30			PFSV.zip
+PFSV/Proyectos/Conversión/pr_c_a1.c	3465	si	2004-05-11 19:39:48	2026-08-12 20:59:36	2004-05-11 16:39:48			PFSV.zip
+PFSV/Proyectos/Conversión/pr_conv.c	3397	si	2004-05-02 22:38:06	2026-08-12 20:59:36	2004-05-02 19:38:06			PFSV.zip
+PFSV/Proyectos/Desplazamiento/Desplazamiento.doc	46592	si	2004-04-08 15:58:14	2026-08-12 20:59:36	2004-04-08 12:58:14	2004-04-04 11:36	2004-04-08 18:58	PFSV.zip
+PFSV/Proyectos/Desplazamiento/d_1b_der.c	3397	si	2004-05-05 18:28:26	2026-08-12 20:59:36	2004-05-05 15:28:26			PFSV.zip
+PFSV/Proyectos/Desplazamiento/d_1b_iz.c	3397	si	2004-05-05 18:25:12	2026-08-12 20:59:36	2004-05-05 15:25:12			PFSV.zip
+PFSV/Proyectos/Desplazamiento/desp a la derecha 1 bit.txt	2602	si	2004-05-05 18:29:52	2026-08-12 20:59:36	2004-05-05 15:29:52			PFSV.zip
+PFSV/Proyectos/Desplazamiento/desp a la derecha 2 bits 1 aux pot 2.txt	2802	si	2004-05-04 18:04:56	2026-08-12 20:59:36	2004-05-04 15:04:56			PFSV.zip
+PFSV/Proyectos/Desplazamiento/desp a la derecha 2 bits con aux.txt	2591	si	2004-05-04 08:00:40	2026-08-12 20:59:36	2004-05-04 05:00:40			PFSV.zip
+PFSV/Proyectos/Desplazamiento/desp a la derecha 2 bits sin aux.txt	2599	si	2004-05-04 14:20:16	2026-08-12 20:59:36	2004-05-04 11:20:16			PFSV.zip
+PFSV/Proyectos/Desplazamiento/desp a la izquierda 1 bit.txt	2603	si	2004-05-05 18:27:16	2026-08-12 20:59:36	2004-05-05 15:27:16			PFSV.zip
+PFSV/Proyectos/Desplazamiento/desp para la multiplicación.txt	2918	si	2004-05-04 18:42:44	2026-08-12 20:59:36	2004-05-04 15:42:44			PFSV.zip
+PFSV/Proyectos/Desplazamiento/desplazamiento a1.txt	2847	si	2004-05-11 14:51:56	2026-08-12 20:59:36	2004-05-11 11:51:56			PFSV.zip
+PFSV/Proyectos/Desplazamiento/varios/despl a la derecha 1 bit.txt	2773	si	2004-05-03 17:08:34	2026-08-12 20:59:36	2004-05-03 14:08:34			PFSV.zip
+PFSV/Proyectos/Distribución/Distribución.doc	47616	si	2004-04-11 08:50:16	2026-08-12 20:59:36	2004-04-11 05:50:16	2004-04-04 14:51	2004-04-11 11:50	PFSV.zip
+PFSV/Proyectos/Distribución/distribución de 8 bits.txt	3485	si	2004-05-04 19:15:20	2026-08-12 20:59:36	2004-05-04 16:15:20			PFSV.zip
+PFSV/Proyectos/Expansión/Expansión.doc	69120	si	2004-04-11 08:56:02	2026-08-12 20:59:36	2004-04-11 05:56:02	2004-04-07 20:25	2004-04-11 11:56	PFSV.zip
+PFSV/Proyectos/Expansión/expansión a1.txt	2392	si	2004-05-11 14:23:32	2026-08-12 20:59:36	2004-05-11 11:23:32			PFSV.zip
+PFSV/Proyectos/Expansión/expansión potencia de 2.txt	2451	si	2004-05-13 17:20:34	2026-08-12 20:59:36	2004-05-13 14:20:34			PFSV.zip
+PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/RaÍz Cuadrada.doc	90112	si	2004-05-23 14:18:30	2026-08-12 20:59:36	2004-05-23 11:18:30	2004-04-13 16:14	2004-05-23 17:18	PFSV.zip
+PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/archivos para la radicación/desplazamiento 1.txt	2417	si	2004-05-22 08:49:06	2026-08-12 20:59:36	2004-05-22 05:49:06			PFSV.zip
+PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/archivos para la radicación/desplazamiento 2.txt	2417	si	2004-05-22 19:40:10	2026-08-12 20:59:36	2004-05-22 16:40:10			PFSV.zip
+PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/archivos para la radicación/escribe cero.txt	2162	si	2004-05-22 10:01:12	2026-08-12 20:59:36	2004-05-22 07:01:12			PFSV.zip
+PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/archivos para la radicación/escribe uno condicional.txt	2230	si	2004-05-22 20:06:32	2026-08-12 20:59:36	2004-05-22 17:06:32			PFSV.zip
+PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/archivos para la radicación/escribe uno.txt	2161	si	2004-05-22 08:27:46	2026-08-12 20:59:36	2004-05-22 05:27:46			PFSV.zip
+PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/archivos para la radicación/expansión.txt	2385	si	2004-05-22 12:14:30	2026-08-12 20:59:36	2004-05-22 09:14:30			PFSV.zip
+PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/archivos para la radicación/menor o igual sin signo.txt	4659	si	2004-05-22 11:58:04	2026-08-12 20:59:36	2004-05-22 08:58:04			PFSV.zip
+PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/archivos para la radicación/suma de 16 bits.txt	5530	si	2004-05-22 09:19:06	2026-08-12 20:59:36	2004-05-22 06:19:06			PFSV.zip
+PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/macros de la raiz cuadrada.txt	8101	si	2004-05-22 20:07:42	2026-08-12 20:59:36	2004-05-22 17:07:42			PFSV.zip
+PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/pr_raiz.c	3421	si	2004-05-23 14:39:56	2026-08-12 20:59:36	2004-05-23 11:39:56			PFSV.zip
+PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/raíz cuadrada.txt	7219	si	2004-05-22 20:31:44	2026-08-12 20:59:36	2004-05-22 17:31:44			PFSV.zip
+PFSV/Proyectos/Incremento/Incremento  eficiencia.doc	31232	si	2004-05-06 20:43:20	2026-08-12 20:59:36	2004-05-06 17:43:20	2004-04-23 21:56	2004-05-06 23:43	PFSV.zip
+PFSV/Proyectos/Incremento/Incremento.doc	43520	si	2004-09-24 09:03:56	2026-08-12 20:59:36	2004-09-24 06:03:56	2004-04-18 00:02	2004-09-24 14:03	PFSV.zip
+PFSV/Proyectos/Incremento/VARIOS/__incremento 7.txt	4607	si	2004-04-22 11:31:42	2026-08-12 20:59:37	2004-04-22 08:31:42			PFSV.zip
+PFSV/Proyectos/Incremento/VARIOS/incremento 2.txt	2983	si	2004-04-18 14:43:06	2026-08-12 20:59:37	2004-04-18 11:43:06			PFSV.zip
+PFSV/Proyectos/Incremento/VARIOS/incremento 3.txt	2918	si	2004-04-18 20:12:40	2026-08-12 20:59:37	2004-04-18 17:12:40			PFSV.zip
+PFSV/Proyectos/Incremento/VARIOS/incremento 4.txt	3223	si	2004-04-18 20:26:36	2026-08-12 20:59:37	2004-04-18 17:26:36			PFSV.zip
+PFSV/Proyectos/Incremento/VARIOS/incremento 5.txt	2881	si	2004-04-18 20:35:22	2026-08-12 20:59:37	2004-04-18 17:35:22			PFSV.zip
+PFSV/Proyectos/Incremento/VARIOS/incremento 6.txt	3862	si	2004-04-19 18:51:20	2026-08-12 20:59:37	2004-04-19 15:51:20			PFSV.zip
+PFSV/Proyectos/Incremento/VARIOS/incremento 7.txt	3695	si	2004-04-20 08:44:12	2026-08-12 20:59:37	2004-04-20 05:44:12			PFSV.zip
+PFSV/Proyectos/Incremento/VARIOS/incremento 8.txt	5237	si	2004-04-20 13:25:20	2026-08-12 20:59:37	2004-04-20 10:25:20			PFSV.zip
+PFSV/Proyectos/Incremento/decremento con saltos potencia de dos 2.txt	3389	si	2004-04-26 17:23:58	2026-08-12 20:59:36	2004-04-26 14:23:58			PFSV.zip
+PFSV/Proyectos/Incremento/decremento con saltos potencia de dos.txt	3617	si	2004-04-26 17:24:20	2026-08-12 20:59:36	2004-04-26 14:24:20			PFSV.zip
+PFSV/Proyectos/Incremento/decremento de dos bits.txt	2555	si	2004-10-14 02:42:26	2026-08-12 20:59:36	2004-10-13 23:42:26			PFSV.zip
+PFSV/Proyectos/Incremento/decremento de dos instrucciones.txt	3018	si	2004-10-02 12:06:20	2026-08-12 20:59:36	2004-10-02 09:06:20			PFSV.zip
+PFSV/Proyectos/Incremento/decremento de una instruccion.txt	3210	si	2004-05-19 15:21:38	2026-08-12 20:59:36	2004-05-19 12:21:38			PFSV.zip
+PFSV/Proyectos/Incremento/incremento con saltos potencia de dos.txt	3617	si	2004-04-26 17:24:36	2026-08-12 20:59:36	2004-04-26 14:24:36			PFSV.zip
+PFSV/Proyectos/Incremento/incremento de dos bits.txt	2562	si	2004-05-06 18:51:06	2026-08-12 20:59:36	2004-05-06 15:51:06			PFSV.zip
+PFSV/Proyectos/Incremento/incremento de dos instrucciones.txt	3018	si	2004-09-30 14:03:48	2026-08-12 20:59:36	2004-09-30 11:03:48			PFSV.zip
+PFSV/Proyectos/Incremento/incremento de una instruccion.txt	3210	si	2004-05-19 15:25:46	2026-08-12 20:59:36	2004-05-19 12:25:46			PFSV.zip
+PFSV/Proyectos/Operaciones Simples/And.doc	25088	si	2004-04-02 17:44:36	2026-08-12 20:59:37	2004-04-02 14:44:36	2004-04-02 20:26	2004-04-02 20:44	PFSV.zip
+PFSV/Proyectos/Operaciones Simples/Borrar.doc	19968	si	2004-04-02 17:08:00	2026-08-12 20:59:37	2004-04-02 14:08:00	2004-04-02 19:57	2004-04-02 20:07	PFSV.zip
+PFSV/Proyectos/Operaciones Simples/Copiar.doc	24576	si	2004-04-02 17:20:04	2026-08-12 20:59:37	2004-04-02 14:20:04	2004-04-02 20:17	2004-04-02 20:20	PFSV.zip
+PFSV/Proyectos/Operaciones Simples/Escribir.doc	19968	si	2004-04-02 17:12:24	2026-08-12 20:59:37	2004-04-02 14:12:24	2004-04-02 20:09	2004-04-02 20:12	PFSV.zip
+PFSV/Proyectos/Operaciones Simples/Nand.doc	24576	si	2004-04-02 18:09:22	2026-08-12 20:59:37	2004-04-02 15:09:22	2004-04-02 21:06	2004-04-02 21:09	PFSV.zip
+PFSV/Proyectos/Operaciones Simples/Nor.doc	24576	si	2004-04-02 18:11:44	2026-08-12 20:59:37	2004-04-02 15:11:44	2004-04-02 21:09	2004-04-02 21:11	PFSV.zip
+PFSV/Proyectos/Operaciones Simples/Not.doc	25600	si	2004-04-02 10:57:10	2026-08-12 20:59:37	2004-04-02 07:57:10	2004-04-02 11:22	2004-04-02 13:57	PFSV.zip
+PFSV/Proyectos/Operaciones Simples/Or.doc	24576	si	2004-04-02 17:56:40	2026-08-12 20:59:37	2004-04-02 14:56:40	2004-04-02 20:45	2004-04-02 20:56	PFSV.zip
+PFSV/Proyectos/Operaciones Simples/Suma de un bit.doc	31232	si	2004-04-17 09:27:18	2026-08-12 20:59:37	2004-04-17 06:27:18	2004-04-02 21:11	2004-04-17 12:27	PFSV.zip
+PFSV/Proyectos/Operaciones Simples/Xnor.doc	25600	si	2004-04-02 18:06:28	2026-08-12 20:59:37	2004-04-02 15:06:28	2004-04-02 21:04	2004-04-02 21:06	PFSV.zip
+PFSV/Proyectos/Operaciones Simples/Xor.doc	25600	si	2004-04-02 18:03:16	2026-08-12 20:59:37	2004-04-02 15:03:16	2004-04-02 20:57	2004-04-02 21:03	PFSV.zip
+PFSV/Proyectos/Operaciones Simples/and.txt	2167	si	2004-04-03 09:07:40	2026-08-12 20:59:37	2004-04-03 06:07:40			PFSV.zip
+PFSV/Proyectos/Operaciones Simples/borrar.txt	2132	si	2004-04-03 08:46:48	2026-08-12 20:59:37	2004-04-03 05:46:48			PFSV.zip
+PFSV/Proyectos/Operaciones Simples/copiar.txt	2138	si	2004-04-03 08:58:10	2026-08-12 20:59:37	2004-04-03 05:58:10			PFSV.zip
+PFSV/Proyectos/Operaciones Simples/escribir.txt	1998	si	2004-04-03 08:49:46	2026-08-12 20:59:37	2004-04-03 05:49:46			PFSV.zip
+PFSV/Proyectos/Operaciones Simples/nand.txt	2168	si	2004-04-03 09:16:24	2026-08-12 20:59:37	2004-04-03 06:16:24			PFSV.zip
+PFSV/Proyectos/Operaciones Simples/nor.txt	2167	si	2004-04-03 09:18:04	2026-08-12 20:59:37	2004-04-03 06:18:04			PFSV.zip
+PFSV/Proyectos/Operaciones Simples/not.txt	2145	si	2004-04-03 09:20:24	2026-08-12 20:59:37	2004-04-03 06:20:24			PFSV.zip
+PFSV/Proyectos/Operaciones Simples/or.txt	2166	si	2004-04-03 09:09:12	2026-08-12 20:59:37	2004-04-03 06:09:12			PFSV.zip
+PFSV/Proyectos/Operaciones Simples/suma de un bit.txt	2417	si	2004-04-03 09:24:28	2026-08-12 20:59:37	2004-04-03 06:24:28			PFSV.zip
+PFSV/Proyectos/Operaciones Simples/xnor.txt	2282	si	2004-04-03 09:14:04	2026-08-12 20:59:37	2004-04-03 06:14:04			PFSV.zip
+PFSV/Proyectos/Operaciones Simples/xor.txt	2281	si	2004-04-03 09:11:30	2026-08-12 20:59:37	2004-04-03 06:11:30			PFSV.zip
+PFSV/Proyectos/entrada_y_salida/entrada y salida.doc	23552	si	2008-08-28 17:59:22	2026-08-12 20:59:36	2008-08-28 14:59:22	2008-08-28 17:34	2008-08-28 17:59	PFSV.zip
+PFSV/Proyectos/entrada_y_salida/entrada.txt	4214	si	2008-08-28 13:35:16	2026-08-12 20:59:36	2008-08-28 10:35:16			PFSV.zip
+PFSV/Proyectos/entrada_y_salida/salida.txt	2167	si	2004-04-03 09:07:40	2026-08-12 20:59:36	2004-04-03 06:07:40			PFSV.zip
+PFSV/punto_fijo.txt	2321	si	2004-02-19 08:36:42	2026-08-12 20:59:29	2004-02-19 05:36:42			PFSV.zip
+sis_con_obj/CreaSistema/Correccion_01.cpp	27663	si	2008-10-13 22:48:38	2026-08-12 20:59:39	2008-10-13 19:48:38			sis_con_obj.zip
+sis_con_obj/CreaSistema/Pruebas/objetoVar/main_maps.cpp	2535	si	2008-09-14 10:24:40	2026-08-12 20:59:39	2008-09-14 07:24:40			sis_con_obj.zip
+sis_con_obj/CreaSistema/Pruebas/pi/main_calcula_el_pi.cpp	1531	si	2008-10-15 17:40:02	2026-08-12 20:59:39	2008-10-15 14:40:02			sis_con_obj.zip
+sis_con_obj/CreaSistema/Pruebas/pi2/Calcula_el_PI_private.h	596	si	2008-11-29 12:13:38	2026-08-12 20:59:39	2008-11-29 10:13:38			sis_con_obj.zip
+sis_con_obj/CreaSistema/Pruebas/pi2/_spampa.h	28994	si	2008-11-29 12:52:14	2026-08-12 20:59:39	2008-11-29 10:52:14			sis_con_obj.zip
+sis_con_obj/CreaSistema/Pruebas/pi2/_spampa_def.h	12220	si	2008-11-28 22:03:54	2026-08-12 20:59:39	2008-11-28 20:03:54			sis_con_obj.zip
+sis_con_obj/CreaSistema/Pruebas/pi2/_spampap.h	1975	si	2008-11-22 19:06:34	2026-08-12 20:59:39	2008-11-22 17:06:34			sis_con_obj.zip
+sis_con_obj/CreaSistema/Pruebas/pi2/main_calcula_el_pi.cpp	1558	si	2008-11-28 22:05:18	2026-08-12 20:59:39	2008-11-28 20:05:18			sis_con_obj.zip
+sis_con_obj/CreaSistema/Pruebas/pi2/spampa_def.h	672	si	2008-11-29 12:41:32	2026-08-12 20:59:39	2008-11-29 10:41:32			sis_con_obj.zip
+sis_con_obj/CreaSistema/creaCambios/Cambios propuestos.txt	80	si	2008-08-27 14:03:50	2026-08-12 20:59:39	2008-08-27 11:03:50			sis_con_obj.zip
+sis_con_obj/CreaSistema/creaCambios/main_maps.cpp	5279	si	2008-09-14 22:57:42	2026-08-12 20:59:39	2008-09-14 19:57:42			sis_con_obj.zip
+sis_con_obj/CreaSistema/main_maps.cpp	9264	si	2008-10-10 12:59:14	2026-08-12 20:59:39	2008-10-10 09:59:14			sis_con_obj.zip
+sis_con_obj/CreaSistema/main_maps01.cpp	196091	si	2008-10-07 17:10:28	2026-08-12 20:59:39	2008-10-07 14:10:28			sis_con_obj.zip
+sis_con_obj/CreaSistema/mapcont1.c	2990	si	2007-01-31 19:53:08	2026-08-12 20:59:39	2007-01-31 16:53:08			sis_con_obj.zip
+sis_con_obj/CreaSistema/variableDoble/main_variable_doble.cpp	3346	si	2008-09-27 15:36:42	2026-08-12 20:59:39	2008-09-27 12:36:42			sis_con_obj.zip
+sis_con_obj/Proyectos/Cálculo del Pi/Calcula_el_PI_private.h	596	si	2008-11-22 19:21:18	2026-08-12 20:59:39	2008-11-22 17:21:18			sis_con_obj.zip
+sis_con_obj/Proyectos/Cálculo del Pi/main_calcula_el_pi.cpp	1574	si	2009-04-03 16:14:02	2026-08-12 20:59:39	2009-04-03 13:14:02			sis_con_obj.zip
+sis_con_obj/Proyectos/Decimal codificado en binario/dcb_private.h	566	si	2009-04-03 16:07:12	2026-08-12 20:59:39	2009-04-03 13:07:12			sis_con_obj.zip
+sis_con_obj/Proyectos/Decimal codificado en binario/main_dcb.cpp	7934	si	2009-04-03 16:06:52	2026-08-12 20:59:39	2009-04-03 13:06:52			sis_con_obj.zip
+sis_con_obj/Proyectos/Factorial/Factorial_private.h	584	si	2008-11-22 21:53:12	2026-08-12 20:59:39	2008-11-22 19:53:12			sis_con_obj.zip
+sis_con_obj/Proyectos/Factorial/main_factorial.cpp	937	si	2009-04-03 16:08:02	2026-08-12 20:59:40	2009-04-03 13:08:02			sis_con_obj.zip
+sis_con_obj/Proyectos/Programas_del_prototipo/16 celdas/Pruebas/Main_procesos.cpp	2485	si	2009-04-03 16:19:22	2026-08-12 20:59:40	2009-04-03 13:19:22			sis_con_obj.zip
+sis_con_obj/Proyectos/Programas_del_prototipo/64 celdas/Pruebas/Main_procesos.cpp	2797	si	2009-04-03 20:34:14	2026-08-12 20:59:40	2009-04-03 17:34:14			sis_con_obj.zip
+sis_con_obj/Proyectos/Programas_del_prototipo/HolaMundo/HolaMundo.cpp	740	si	2009-04-03 16:14:10	2026-08-12 20:59:41	2009-04-03 13:14:10			sis_con_obj.zip
+sis_con_obj/Proyectos/Programas_del_prototipo/Pruebas/Main_procesos.cpp	2470	si	2009-04-03 16:15:28	2026-08-12 20:59:41	2009-04-03 13:15:28			sis_con_obj.zip
+sis_con_obj/Proyectos/Programas_del_prototipo/driver_para_el_prototipo/cambios en la simulacion.doc	10752	si	2009-03-02 12:35:46	2026-08-12 20:59:41	2009-03-02 10:35:46			sis_con_obj.zip
+sis_con_obj/Proyectos/Programas_del_prototipo/especificaciones hardware del prototipo.doc	19456	si	2009-02-28 11:37:12	2026-08-12 20:59:40	2009-02-28 09:37:12	2009-02-28 11:34	2009-02-28 11:37	sis_con_obj.zip
+sis_con_obj/Proyectos/Sucesión de Fibonacci/Fibonacci_private.h	584	si	2008-11-22 21:55:44	2026-08-12 20:59:41	2008-11-22 19:55:44			sis_con_obj.zip
+sis_con_obj/Proyectos/Sucesión de Fibonacci/main_Fibonacci.cpp	2609	si	2009-04-03 16:09:08	2026-08-12 20:59:41	2009-04-03 13:09:08			sis_con_obj.zip
+sis_con_obj/Proyectos/logaritmo/logaritmo_private.h	584	si	2008-11-22 21:53:54	2026-08-12 20:59:40	2008-11-22 19:53:54			sis_con_obj.zip
+sis_con_obj/Proyectos/logaritmo/main_logaritmo_base2.cpp	2229	si	2009-04-03 16:08:34	2026-08-12 20:59:40	2009-04-03 13:08:34			sis_con_obj.zip
+sis_con_obj/Pruebas/HolaMundo/HolaMundo.cpp	582	si	2009-04-03 15:22:28	2026-08-12 20:59:41	2009-04-03 12:22:28			sis_con_obj.zip
+sis_con_obj/Pruebas/HolaMundo/Hola_Mundo_private.h	587	si	2008-11-22 21:58:56	2026-08-12 20:59:41	2008-11-22 19:58:56			sis_con_obj.zip
+sis_con_obj/Pruebas/Multidimensional/Multidimensional_private.h	605	si	2008-11-22 22:07:34	2026-08-12 20:59:41	2008-11-22 20:07:34			sis_con_obj.zip
+sis_con_obj/Pruebas/Multidimensional/main_multi.cpp	3608	si	2009-04-03 16:00:34	2026-08-12 20:59:41	2009-04-03 13:00:34			sis_con_obj.zip
+sis_con_obj/Pruebas/Multidimensional2/Multidimensional2_private.h	608	si	2008-11-22 22:15:54	2026-08-12 20:59:41	2008-11-22 20:15:54			sis_con_obj.zip
+sis_con_obj/Pruebas/Multidimensional2/main_multi2.cpp	4994	si	2009-04-03 16:01:08	2026-08-12 20:59:41	2009-04-03 13:01:08			sis_con_obj.zip
+sis_con_obj/Pruebas/Nueva carpeta/prueba_pot_y_log_private.h	605	si	2009-04-02 23:43:00	2026-08-12 20:59:41	2009-04-02 20:43:00			sis_con_obj.zip
+sis_con_obj/Pruebas/Potencia y logaritmo/main_potencia_y_log.cpp	3135	si	2009-04-03 16:01:46	2026-08-12 20:59:42	2009-04-03 13:01:46			sis_con_obj.zip
+sis_con_obj/Pruebas/Potencia y logaritmo/prueba_pot_y_log_private.h	605	si	2009-04-02 23:57:02	2026-08-12 20:59:42	2009-04-02 20:57:02			sis_con_obj.zip
+sis_con_obj/Pruebas/Precision/Multiplicacion/main_mult.cpp	3348	si	2009-04-03 16:03:08	2026-08-12 20:59:42	2009-04-03 13:03:08			sis_con_obj.zip
+sis_con_obj/Pruebas/Precision/Multiplicacion/mult_private.h	569	si	2009-04-03 16:02:40	2026-08-12 20:59:42	2009-04-03 13:02:40			sis_con_obj.zip
+sis_con_obj/Pruebas/Precision/de que se trata.txt	394	si	2008-09-18 17:53:50	2026-08-12 20:59:42	2008-09-18 14:53:50			sis_con_obj.zip
+sis_con_obj/Pruebas/Prueba Metodos1/main_prueba_m.cpp	10020	si	2009-04-03 16:05:02	2026-08-12 20:59:42	2009-04-03 13:05:02			sis_con_obj.zip
+sis_con_obj/Pruebas/Prueba Metodos1/prueba_metodos_private.h	599	si	2008-11-29 13:09:50	2026-08-12 20:59:42	2008-11-29 11:09:50			sis_con_obj.zip
+sis_con_obj/Pruebas/Variable sin aux/main_var_sin_aux.cpp	10150	si	2009-04-03 16:05:38	2026-08-12 20:59:42	2009-04-03 13:05:38			sis_con_obj.zip
+sis_con_obj/Pruebas/Variable sin aux/main_var_sin_aux01.cpp	36967	si	2008-10-09 13:22:56	2026-08-12 20:59:42	2008-10-09 10:22:56			sis_con_obj.zip
+sis_con_obj/Pruebas/Variable sin aux/main_var_sin_aux02.cpp	28929	si	2008-10-09 17:17:06	2026-08-12 20:59:42	2008-10-09 14:17:06			sis_con_obj.zip
+sis_con_obj/Pruebas/Variable sin aux/var_private.h	566	si	2009-04-03 00:20:14	2026-08-12 20:59:42	2009-04-02 21:20:14			sis_con_obj.zip

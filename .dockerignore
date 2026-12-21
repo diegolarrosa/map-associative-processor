@@ -1,0 +1,14 @@
+.git
+.gitignore
+# research track: not part of the reproduction image
+src
+bench
+tools
+docs/design
+# build outputs: the image rebuilds them from source
+pi
+pi_clang
+add_scaling
+*.o
+d.txt
+digits.txt

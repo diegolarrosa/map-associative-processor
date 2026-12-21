@@ -1,0 +1,735 @@
+e783de82f90c5ec83a38421e03d6490c536dfc8d3fe748ae1861ab37110aab43  ./MAP/Ap/mapadm.c
+7a8ed9780ebe9d66a772406f5acae70b34a1a46c75f551e9aa74ac9818dd1ee7  ./MAP/Ap/mapadm.h
+9fb2e26a19440333a4412bb72ae8c9de7fdde84aa100a03e8b02660511827936  ./MAP/Ap/mapasig.c
+c89c72d15a9ab88a61d0547153d155d8b4490a277fc4526f61bae5a57bf6ddc0  ./MAP/Ap/mapasig.h
+bf99af9090d1e4e168d46612a3572d429f28685e29de5e8d18cc336d7c00bf9e  ./MAP/Ap/mapext.c
+f7b68659c087e4705a3d15a94f5608d031761e99e4fd2370f0d6d8bc94ee9c10  ./MAP/Ap/mapext.h
+3ba07d7b585143b8ec6be584b784b5eddea9be3aee64570812c047a9e6202fab  ./MAP/Ap/mapfap.c
+567a448e6e5620da999bd38a989008be40afcbf1f60338f93d1f9fa201b4af90  ./MAP/Ap/mapfap.h
+3b9542076655e9839300eccd910d5c7ba3ebba2f37b81f9f9ca79a4a974718d9  ./MAP/Ap/mapflot.c
+a32f096f7d898eb6972f19a58a21cf74186a7a126a0d3be7ee950f9d99405097  ./MAP/Ap/mapflot.h
+0c0d4fab0f2105c51a79be51d91420f5a7d7bf26327aa98e73eac8bf79d65987  ./MAP/Ap/mapsaso.c
+1b88186d3a5710ef18cbe9020f6bf9d4a190c022b1b8a323234ef3fadeadd432  ./MAP/Ap/mapsaso.h
+94f6765dff2677dee20590c7c95469eefa1dbc361283e6f47add9e624706ffd1  ./MAP/Ap/mapsfad.c
+5693f531cb232414aab5a24ca919593da4582f2ccdf4161bf2cb8d1da1a6eba8  ./MAP/Ap/mapsfad.h
+8e47be6450f6aa3de52de5a063440352d5fd4df0cba626f748791459fa3259c8  ./MAP/Ap/mapsfap.c
+b4fc41c7c9edd8ece8573b5e9f3ebc6e41f353005b9d5d807d1b0e0b4368d9cc  ./MAP/Ap/mapsfap.h
+18767cce23983e09850f57acd878318a555dc2f9c7c97db33e89731a379a3aad  ./MAP/Ap/maptabla.c
+869f3b03539a2c4067a3e29ba44747a77c325990fb7c2deedab3817c30fd3ae3  ./MAP/Ap/maptabla.h
+8c92c9e3f7ab1d12b6fe190383c8393522b6e7ef44706e38536248223e7ea432  ./MAP/Ap/maputil.c
+f9ef64e953cde0f362c55de999cd8e6aff3a9b2045c0c32f1d93e2564248f125  ./MAP/Ap/maputil.h
+00c5cadf188c62542650f69b845945e0efcf19d0ed57958368c0e1cc58d90703  ./MAP/c8map.h
+e31b03f4ec394739d95d217c923b9e65136875e6f8ce55d9a0d6a812ab24ecf7  ./MAP/cmap.h
+da031a899f6eef79ae58565f5faf509ffb54692657227f40dfa27bbf1ecc0627  ./MAP/conf/cmap.h
+fde96450cb1f40d22a1a26ccf771b761e68729242ed917615419fd00732976ba  ./MAP/conf/vcmap_01.h
+4fe5ac24cdbdce6ed30fc2fcb4ceebc909a2c882f68e56053c330d9ec448b84e  ./MAP/dll.h
+d0c1580de9a68381a4253282742eb76b4899918218b49d1fa9d1f680592e5201  ./MAP/laux/f_impov.c
+038c03907a201ac66253f2dd127bf373e8dd12f20d511c1728a6ecec051d348d  ./MAP/laux/f_impov.h
+2e8fe55ae69b2804cc843386d0449feb1c1d296f3b7d9f625cee89ceaceb7659  ./MAP/laux/f_ma.c
+63e1bf5e2b8c5ea8e58f3bf4fa3cadd160c5d5c72faca04daffbdd2758768ee2  ./MAP/laux/f_ma.h
+f13552e29da397a81756251a52c4a41d228e0008a99899c3db8a79c42f55ceed  ./MAP/laux/f_mv.c
+7f815e892aed3e570b7b5832eea7f5e3e2699dbb1a926f4c150fd6c52bf3ba54  ./MAP/laux/f_mv.h
+72fd4f185ae88c36d03e5d153f8e92d3a7609abc7d8ae0d8d1d5e094c44263df  ./MAP/laux/f_mvcpp.c
+6ea25d2940927f2268512c21f2f8326c9f156a6cf1f00c15466bbef7249f2a4f  ./MAP/laux/f_mvcpp.h
+d523e314461c0447a1eaa11b6f933505f0983a3b51b2d1971bf06eafbae41c6a  ./MAP/laux/f_ng.c
+a8c9a69d1beab7a062a90790fb2f831bb6464ecf76ff57c72fc9558a063f4c32  ./MAP/laux/f_ng.h
+ffa30c20cea8c46747718d33750a059355df30f628ad503cdaa8c05806da92f8  ./MAP/laux/f_pfsv.c
+329509a210e9317acf278aab35ddd7c38d94c031e282d0ed899827abe4c9710d  ./MAP/laux/f_pfsv.h
+d9448e108df7a6c0ab4ade577db40d8bfedc594de061b7cdea3d1593790e6b22  ./MAP/laux/laux.h
+0e84dca4562415e6defdbc32322e32449c9757f0778b4828131b454412d1cea4  ./MAP/map2.c
+d1bdda005df42dd7760b93b8bf7334be1af4d8b2e260a016b59441272314bf49  ./MAP/map2.h
+16809653e6a04c9f24c76fef5eb4d5deb7480ee89d2d43b18ba5b89cead805d3  ./MAP/map2_def.c
+901c4bc7600e8a2e0fa1c830182a7c20cac66c44b38f6269299fd66b15eebf7f  ./MAP/map2_def.h
+65283871fc23a524a4305d7a80607a00690ea3fdae6f4b44affb4f8be8ccad3e  ./MAP/map_s.c
+a6093feea573265f697186be4a3de9dae6e413304828d5d55662dc0f3f26a619  ./MAP/map_s.h
+b1d3cd6f382fc171ae6fe528fae59fb0ae82843610d6f563dbc00e0aa0cfd105  ./MAP/maperr.h
+9979852a26c0fb243784e6340d4e133239bebf31f565828ae06a03d0cc167840  ./MAP/ncmap.h
+39c29923b03326db28b2a60d6c6170c3caca5defc79f2ff262a10dd7e1127983  ./MAP/pfsv/PFSV_3.c
+3df0e479296725784e5afd2ebbc1c4f2e0a6cb0e0434d520b54b0d31583b6235  ./MAP/pfsv/PFbusca.c
+9881abfad5b967ab0a766fc67fa1283e678fabf96e54812b5126ecb7eb6c8497  ./MAP/pfsv/PFcad.c
+daef32c64b65e5fbb120de088cec462d38c23d20cc7d9462654b04989dafe98a  ./MAP/pfsv/PFdato.c
+e3c4f58d2b1c64e8fe74fc375b00a91f6d0393c8f2a6b4d68163679a24f85603  ./MAP/pfsv/PFdato.h
+fc6913232b6e43dbec2008ca7e068ca4ea7af7e2bdab32557746641b96017989  ./MAP/pfsv/PFvisual.c
+4f7888d222e0bc60b7f3571f42af90aba5c0ee5550749d84028976b88201cfc4  ./MAP/pfsv/ayuda.c
+7e32ac22ae8b78105f696259132b126e6e212942b44066f6107dd93f8cc602e9  ./MAP/pfsv/b_e_m.c
+a6f34f97c5666ee08c1cae1b01781ca739e0b34e5c27f300ed7223d855622c13  ./MAP/pfsv/pf.h
+9f84cfb27cd6e8c7b46b48066caf274683284b4af2c3cac50bf0396a02b758ba  ./MAP/pfsv/prueba.c
+3602e6a3873fdf598f552ee52bb0f21074b142976721c98ee34f0f8db7e881a4  ./MAP/pfsv/prueba_pfsv.c
+80f85a99b8e3eb9df39548d0c2176f033758e952e765240b94c9e2dfb5ffab26  ./MAP/pfsv/punto_fijo.txt
+e71d4dc1e360a70f9854c1598b06a3b9ecea482f841b8a0331519c252a8b6b2b  ./MAP/pfsv/sis_map2.c
+dbe05dd0ce0aca70a3914975730c4ccb3366bba544ead7df26c0d09a0a45fd3a  ./MAP/pfsv/v_c8map.h
+fcc1fffa70813a20f6168b28d1734a57000a2a3dbc6a1f17db42b2af27ba2e0d  ./MAP/pfsv/v_map2.c
+1ab94ab212e3ae6b34858cee6af12b1176a86fe730844f9374fc4c848ee63cba  ./MAP/pfsv/v_map2_d.c
+72da46e3073cd90d3692f0c46efdf2b3ca273077e4f65dc322bf3d7037516279  ./MAP/pfsv/v_ncmap.h
+11aa6ec548a60e7d766437f27858ebf5b2dc8fb9f7a90f61c25613a786c5ca5c  ./MAP/pfsv/vc8map.h
+221eb63e7d8bcc020f31929e4116ffb723b237b84edb143d1cd8529ec16a7839  ./MAP/rh_opt.gdt
+8e1540e6bed4d0b7c3a9c56f6e6d061f642ad3fde0263da523e04e9cba1a9567  ./MAP/rh_opt.gpr
+45e67d7241ecfdabaababf926f745968ae7e19e03a6f0f9a7adbd7885a2a023f  ./MAP/spampa/spampa.cpp
+99cadf9943f6a91424e458f80fcd80f513143d0900331428d9077a1746513056  ./MAP/spampa/spampa.h
+aa7b5fea09a2e089df726faa94783eb8c4f17b65bc088f91233f861802a825c2  ./MAP/spampa/spampa_def.h
+4b7656d508c5ab9fdc6a86eb41daa6141b234f14373b96a9374b306d9920ee84  ./MAP/spampa/spampap.cpp
+c352fe95105e62708f3e5b6b8aba7222c681db7acd94d7a72e711535148dd547  ./MAP/spampa/spampap.h
+eb298006594e613e75c3d277d9a4b42ac090b3c77fa03c6a06776aa29a85e142  ./MAP/spampa_def.h
+65d082d0a40aa1ebc7fb2a91d7654ef2ed9f74f938a89c14d5905bd333a9f76c  ./MAP/sr/mapsfapr.c
+09bf0df516af5ad0f1b12507bf9540dc8ca678578629b6504caeb98eb8ef8225  ./MAP/sr/mapsfapr.h
+6ee976538c663c908b25cfebfc799128368ad9e1935f151faeac459f0e5a25d2  ./MAP/sr/spampasr.h
+db0b79d99c499c61aa62e191d4f64050183674aaeb5433b98a79daee8a337fe2  ./MAP/vc8map.h
+fde96450cb1f40d22a1a26ccf771b761e68729242ed917615419fd00732976ba  ./MAP/vcmap.h
+65dc921a8e455ed6309a8d55b965b6abda36bb3fcf2cad86bd4709891fa1edfe  ./PFSV/BIN/and.txt
+a45cee8e6b3eed15758760cbcefa8c440d496bf8d54518be9da84ec5a377be15  ./PFSV/BIN/sp4_1.txt
+2b970d2c11a5437832d1678cabcee3c7647d3f339e40d2087fd45e91d58f68c6  ./PFSV/Código Fuente/Prueba Aleatoria de 32 bits/pr_div.c
+3fee7cb36855a43c357b2cb04a2fdfae96ad981c49070320216fff3f82b43540  ./PFSV/Código Fuente/Prueba Aleatoria de 32 bits/pr_mult.c
+306535c0ba22bab24c48ecaf806218f0f9c1ed0ddbd786de472ce1c464007cde  ./PFSV/Código Fuente/Prueba Aleatoria de 32 bits/pr_raiz.c
+75d30003ad4fbaf534ee885ed1a0675870e446568f7c3b402f6a7d3863c2c305  ./PFSV/Código Fuente/Prueba Aleatoria de 32 bits/pr_resta.c
+c97fc8deb70601a2bc7ad0b5db8599fbd940c13cd45945bb821ba03bff56696c  ./PFSV/Código Fuente/Prueba Aleatoria de 32 bits/pr_suma.c
+d4e5d7c7f5118b7f13f8b97959f77ac63e5b9b35ad354531edd9f3de14514ce2  ./PFSV/Código Fuente/include/MAP/pfsv/PFSV_3.c
+3df0e479296725784e5afd2ebbc1c4f2e0a6cb0e0434d520b54b0d31583b6235  ./PFSV/Código Fuente/include/MAP/pfsv/PFbusca.c
+9881abfad5b967ab0a766fc67fa1283e678fabf96e54812b5126ecb7eb6c8497  ./PFSV/Código Fuente/include/MAP/pfsv/PFcad.c
+daef32c64b65e5fbb120de088cec462d38c23d20cc7d9462654b04989dafe98a  ./PFSV/Código Fuente/include/MAP/pfsv/PFdato.c
+e3c4f58d2b1c64e8fe74fc375b00a91f6d0393c8f2a6b4d68163679a24f85603  ./PFSV/Código Fuente/include/MAP/pfsv/PFdato.h
+fc6913232b6e43dbec2008ca7e068ca4ea7af7e2bdab32557746641b96017989  ./PFSV/Código Fuente/include/MAP/pfsv/PFvisual.c
+4f7888d222e0bc60b7f3571f42af90aba5c0ee5550749d84028976b88201cfc4  ./PFSV/Código Fuente/include/MAP/pfsv/ayuda.c
+7e32ac22ae8b78105f696259132b126e6e212942b44066f6107dd93f8cc602e9  ./PFSV/Código Fuente/include/MAP/pfsv/b_e_m.c
+a6f34f97c5666ee08c1cae1b01781ca739e0b34e5c27f300ed7223d855622c13  ./PFSV/Código Fuente/include/MAP/pfsv/pf.h
+259c853f2c49be5f8e0672e2f0894a87f2dd7bf97e89170b689ba468c4c8993d  ./PFSV/Código Fuente/include/MAP/pfsv/prueba.c
+f1eeefff60765ec5b0781193a5f036cea716a1441311031d92e7dbb6a417d6b3  ./PFSV/Código Fuente/include/MAP/pfsv/prueba_pfsv.c
+80f85a99b8e3eb9df39548d0c2176f033758e952e765240b94c9e2dfb5ffab26  ./PFSV/Código Fuente/include/MAP/pfsv/punto_fijo.txt
+7d4f92615f1adb815b868a10e3df8c0e03c5b83b69751277214a29594bd86db9  ./PFSV/Código Fuente/include/MAP/pfsv/sis_map2.c
+0dc24f73c0b566a018ae94ee529b451f87eec0c59644a7090a1e156faef6505e  ./PFSV/Código Fuente/include/MAP/pfsv/v_c8map.h
+d142fcd0860f785f5157ce7d700faf75d742e2b5ae8bb829ad7507253a6a1fbd  ./PFSV/Código Fuente/include/MAP/pfsv/v_map2.c
+da51ddd1fb1b7d6e443fda689cb5121f0d4c8c841b0f9123c29b86214f6a56f9  ./PFSV/Código Fuente/include/MAP/pfsv/v_map2_d.c
+e49199b8f9410c9dcfd3435c912da996e34846d1eae7c28a3b8fca0ea63e4f49  ./PFSV/Código Fuente/include/MAP/pfsv/v_ncmap.h
+11aa6ec548a60e7d766437f27858ebf5b2dc8fb9f7a90f61c25613a786c5ca5c  ./PFSV/Código Fuente/include/MAP/pfsv/vc8map.h
+909827e84902ac386ade7cf81dbe8511d17b41d2928406b05cc9a3d4a7e611f0  ./PFSV/Descomposición de Operaciones.doc
+172d128eeb73a773d291e16bbfbd2d55331ff447175a4676e8310e729ebc5e00  ./PFSV/Ejemplos/Complemento a 1/32 bits/división.txt
+37d229c405f00827883866d8f10dd4971197367cc11b5704e54a0724d302305f  ./PFSV/Ejemplos/Complemento a 1/32 bits/multiplicación.txt
+acd7cb3eb2b943b9fde2487a21c7f01307c0d727f6ec701ae95bf7d590fdefce  ./PFSV/Ejemplos/Complemento a 1/32 bits/resta.txt
+57af3bec395ba73572eabe4b1f620166b69d1fe44735f4686ed2e92f5e16dc71  ./PFSV/Ejemplos/Complemento a 1/32 bits/suma.txt
+2a21ccdd98835681645d5a85e0e3d93770e8ef7860e5eb610070e64b985239bd  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la división/conversión a1 de complemento a uno.txt
+2c18fd2c5378579f0897b29bf629fbda9d2bb7fb62d303c860d58f3e34edfafb  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la división/conversión a1.txt
+b96eb2808817f6d4f679be375a3f6fed79ca8c3d973a34319214e783b5b0cdb1  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la división/conversión a2 a complemento a uno.txt
+4d910801ea1a609369361b4c4e76e2aa69052df016c92088c7ee2afc9f912f41  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la división/conversión a2.txt
+da7524265508a862e5db6e5568471a68d1c66e4e4c9a34f0eb05360c64c665d8  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la división/desplazamiento a1.txt
+09ae14a107016653eb86036f4f1db7866f1c608d2dca2000bcdd958092d30386  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la división/expansión a1.txt
+f6275155d8e4783eaf70e0ab4f798e2a44b20e7d2b9d0340465f0cdcf612f3b5  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la división/prepara cálculo de la parte fraccionaria.txt
+f465ae9f5547d9ecf2492c7e8685bae6fef73173544b573b277cd3b279e68fe7  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la división/suma a1 de 64 bits.txt
+6fcaf0962ab2133d8fa3ec400dc5f31368cb0821a56bbf3a5cf2af1424498362  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/conversión b1 de complemento a uno.txt
+7cc871b2dbe3ad07758217a1c9f8bba956cdb55eb88c615794fa6bb1d0af74cf  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/conversión b1 final a complemento a uno.txt
+61358fa0ade68a6b84e470aaf86be3e3446b8e3b72265bfd1e39426550d07a10  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/conversión b1 final.txt
+c8c3fe48cf7b717c30148e842a6671d1feb75656cfb62ec6e150b789c2729dbd  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/conversión b1.txt
+69d91774c8afcf32372335c70daa03c4cba35e39928d41256b57dd9f1454e87e  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/copia_a_convertido en x3.txt
+8e2211bb2e904ad4f75600b4135975ecfd352da6d339ee6b7079e72c2f03b517  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/desplazamiento del multiplicador.txt
+1d5a050cf60a9e927388eb4ec77e963f972974dbfb947e49b0ae601d70ffab52  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/desplazamiento del multiplicando.txt
+c5b2feb4758fece2cbfa0abecaa472814e5161233a3815d95ef3eb95e22e12a7  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/expansión para la multiplicación b1_1.txt
+53c4617cc3d066ec77577bdb128148c741a019c3283b27d83cb03171e61dd20c  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/expansión para la multiplicación b1_2.txt
+da6dee39b158508234be05f5fff851fe17f9a7fd0315a91e7a3e4e6b6054ed33  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/suma para la multiplicación b1_1.txt
+e828472ced936f7a28f70e2dd051446aa5e1703b1ef2ff46824cdb74e80cba54  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/suma para la multiplicación b1_2.txt
+94bda443e43e128c387d6788cb2d3e5baa2f27b1c094d70a45202191f49b673b  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la multiplicación/suma para la multiplicación b1_final.txt
+f7ad7fd4a39ad6ef5c43d95990d4174ec76c80db2e0b887b1d3f129964949f90  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la raíz cuadrada/desplazamiento 1.txt
+84db211581742841240b8900e6e08e503c84cb97952c26db33852de6022a05f3  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la raíz cuadrada/desplazamiento 2.txt
+b0222ff1b7720360a9f7ec9df98ad1e187541aa366fcdaba0aa8ae5abbfcb71f  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la raíz cuadrada/desplazamiento final.txt
+aa18f9e417af39ae1a817928d0bd78a3b0f31333b93594f0712048b6a447b6ad  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la raíz cuadrada/escribe cero.txt
+e80089f80cbbb39818decee1f3ac7a0ca6b8d23cbcc4724dc7707e654196d912  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la raíz cuadrada/escribe uno condicional.txt
+f88937f004b11d89436f7c5ce22d1763f39ecc3368b690adc25c1996b9c352cd  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la raíz cuadrada/escribe uno.txt
+67167b56f3026a5be98e1c680028e517d985fcf16e5fc88ba1e2079c82c89a96  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la raíz cuadrada/expansión.txt
+fcc476da7419b360b93493376615623dd9367a7987cfa95371793071c29c04c8  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la raíz cuadrada/menor o igual sin signo.txt
+0ba4d5eead4f73ab75ce509fbf372c3e61c312f102fcfea3f02985b7bf8ba82d  ./PFSV/Ejemplos/Complemento a 2/32 bits/Archivos/Archivos para la raíz cuadrada/suma de 64 bits.txt
+f683050a65b99ff1ef3c18cf155894f057f0f731811cd375190a30b8a73f45eb  ./PFSV/Ejemplos/Complemento a 2/32 bits/Macros/macros de la division de 32 bits.txt
+4eb1b8252e80452f4c16f12261cede4d2bba03450469ece449f8dc97efd23eb8  ./PFSV/Ejemplos/Complemento a 2/32 bits/Macros/macros de la multiplicacion b1 de 32 bits.txt
+76c48a919a22c041aaffa5739aa58f174bc93b1da7eb5c5ee46097aa3d35c837  ./PFSV/Ejemplos/Complemento a 2/32 bits/Macros/macros de la raiz cuadrada de 32 bits.txt
+f98f2aab7cf7b5e5b504a37c2a0df1107a3eee43070c973a08753febf65d3e8a  ./PFSV/Ejemplos/Complemento a 2/32 bits/Macros/macros de la resta de 32 bits.txt
+bf46ea550f43fb5bce3ac0aec7e0f5f284359ae3ecd900bf904542ef62a5523d  ./PFSV/Ejemplos/Complemento a 2/32 bits/división.txt
+dec1b4e7c4491c6486971d3e3f3ceab29219e75e4cc9c6a2339b5d93ca9e3153  ./PFSV/Ejemplos/Complemento a 2/32 bits/multiplicación.txt
+8602ee93f7adcec86cf85bd728fa8fe204879fa066db69dd41db5445842da50c  ./PFSV/Ejemplos/Complemento a 2/32 bits/raíz cuadrada.txt
+109c090c6510207443e3af34ea686ac11e8105b583d1ddb32bbebf870a60e3e4  ./PFSV/Ejemplos/Complemento a 2/32 bits/resta.txt
+1ff6cb137be4d69a4374b150e84dbf1069347289405692c72e7c088f0b2004d4  ./PFSV/Ejemplos/Complemento a 2/32 bits/suma.txt
+08580753075eb5466e32578f1ea1a6edb6f5186d15ad04f4f39ccce3f804e991  ./PFSV/Ejemplos/Sistema 1/Entero/And.txt
+2d6354346f44d6d0250c686b40254b9070c11b9022b17019fee3817ca30a1c25  ./PFSV/Ejemplos/Sistema 1/Entero/CÓDIGO DE OPERACIÓN.txt
+69a31b24ce59c06e2c1e1c1f95240f35d96de5b5c8083a9158b085830c46317c  ./PFSV/Ejemplos/Sistema 1/Entero/EXADECIMAL.txt
+9840168488466d48dfaed8af6d9a089b736502af3168ea01c42f5be2abf93733  ./PFSV/Ejemplos/Sistema 1/Entero/Ejemplo de suma de 3 bits.txt
+65f51e42b4cef9ffec863738ac9894f8967b8d82c300e3f55a963e9e387cebcc  ./PFSV/Ejemplos/Sistema 1/Entero/Ejemplo de suma de 4 bits.txt
+94d4e34350c98adcb0c295b5e0b279f4ba3dddb3703d906951378415cd6144d3  ./PFSV/Ejemplos/Sistema 1/Entero/Ejemplo.txt
+f3c785e8fbb6058d3a4e6f76018fc11f80e215fae5b595bbdfdd69327c786b15  ./PFSV/Ejemplos/Sistema 1/Entero/Nand.txt
+74d6c4932671bcf98b27fafc551616c0ed253dd5f403ed87269f5c7c5b9f0c09  ./PFSV/Ejemplos/Sistema 1/Entero/Nor.txt
+099b5918f13d5d1f43b2c04886ed1fb18e498fe9da49f9dc45ba952ded64ffb1  ./PFSV/Ejemplos/Sistema 1/Entero/Not.txt
+09bcd5adcf60f8bb2d0016a61ca7b881eec366a9e8d1cc501a12abbd056f5657  ./PFSV/Ejemplos/Sistema 1/Entero/Or.txt
+13c0268c4ee6deafef8bbc44ae4ca5e5aa839614b8d0387b0a5b48fac23f2516  ./PFSV/Ejemplos/Sistema 1/Entero/Recorrido completo.txt
+ab6c30d426126bfd626f553bd050d6419e50e5027c35db1a1823dcfa7807b923  ./PFSV/Ejemplos/Sistema 1/Entero/Suma de 2 bits.txt
+0fabda68ad9a0ee649a1a33e81648fcf9836bb471fe4c8ec63ddd2d6d8009b06  ./PFSV/Ejemplos/Sistema 1/Entero/Suma de 8 bit.txt
+ab6580e1ae155884f510714f9489983b4968ce83222319a1a9ccf43bc94f2e06  ./PFSV/Ejemplos/Sistema 1/Entero/Xnor.txt
+906ff41ee7d7454159860309c75b89a54e101ddad77e76764f2d382457d4fbff  ./PFSV/Ejemplos/Sistema 1/Entero/Xor.txt
+b6cc8e955685d5f03e22f8d4815cf858e0aae41e96c6b34980ee2d066ac9c628  ./PFSV/Ejemplos/Sistema 1/Entero/desplazamiento a la derecha.txt
+2b1cd606e941206a631bf5921596ed9fa28ffc8f9d49063077b7aefd10862752  ./PFSV/Ejemplos/Sistema 1/Entero/desplazamiento a la izquierda.txt
+30762bf471413ef23299d8d696cce075181d03e52848f35b9f622d098093dbcf  ./PFSV/INCLUIR/macro.txt
+dbdcf3051ffe6d11f770a9c43c7a7272d240a0ad5ad77d71a4ed669f6d9815dc  ./PFSV/INCLUIR/macros de la comparacion.txt
+69f2653b78bde7d71c295c78767dd84791bc5ab930d0c2f63bc8210f9ec2c174  ./PFSV/INCLUIR/macros de la division a1.txt
+f683050a65b99ff1ef3c18cf155894f057f0f731811cd375190a30b8a73f45eb  ./PFSV/INCLUIR/macros de la division de 32 bits.txt
+8b85464409f4e551d11b05adaf82155fb374fc792a9db52c6acb5e3fb5842347  ./PFSV/INCLUIR/macros de la multiplicacion 1.txt
+748ce4fa7118e2127d5c8252b073fde605547b7727f29e86e34150798ace58f0  ./PFSV/INCLUIR/macros de la multiplicacion 2.txt
+a0a62180210b0c6e2e6e18c8745ca75450b86acca5f82eb95bc001f7e142216a  ./PFSV/INCLUIR/macros de la multiplicacion a1.txt
+4eb1b8252e80452f4c16f12261cede4d2bba03450469ece449f8dc97efd23eb8  ./PFSV/INCLUIR/macros de la multiplicacion b1 de 32 bits.txt
+606009be5138bf215aa0c6dd3e6b3db22f048073e72b400c153f6a01c72a5207  ./PFSV/INCLUIR/macros de la multiplicacion b1.txt
+76c48a919a22c041aaffa5739aa58f174bc93b1da7eb5c5ee46097aa3d35c837  ./PFSV/INCLUIR/macros de la raiz cuadrada de 32 bits.txt
+1cc94281fa04f55688b1687638610438d95e222734f2b92c7af45f27f761c46a  ./PFSV/INCLUIR/macros de la raiz cuadrada.txt
+b7b36ed37c144ad78f945aa6412d973aab87a846e40f9a6066f1257288c05391  ./PFSV/INCLUIR/macros de la resta 1.txt
+a678627428760b10ebb6ad087a8f3c9bcd416fd33f83b01e37c4b30649f710fb  ./PFSV/INCLUIR/macros de la resta de 32 bits.txt
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_administracion/f_pfsv.c
+037608440b51ad52db3b3c07a06ea4fbdc329a4d2c7c17f765c401af3ac7b2ec  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_administracion/mapadm.c
+f6ea29c81b0d9108ad9dbdf6bfd5b750d5c70d3ad747d87c1e393e8263248fb7  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_administracion/mapadm.h
+2269f4ce8fd217f2d68deccdc60ec575b23cbce7ca7c8661f0f62c209f885464  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_administracion/p_adm01.c
+618fd1b6262927d9742272fc666fde1cec2ddd9ae60d65fa9b33f7c8059ff899  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_administracion/p_adm02.c
+76b3c838c052cb0b07ac91d270eedb81912d3acc92b2fc4b9397bc0bc14f4e16  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_asignacion/Leer.txt
+9684956ee26ecfad0ab3e19067a910c63402057ebbfaa2cc436dee7773223630  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_asignacion/cmap_01.h
+89a5e9e0ef4d9a5ec0b7977705cee9aad75543f21d7bc7afc093de15a3b4538d  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_asignacion/cmap_02.h
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_asignacion/f_pfsv.c
+8af5fa4d26501362fa2c4cc178749102cc0a1c0d2756a03f41774508f4498cf8  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_asignacion/p_ap15_1.c
+2cbd1cc0fc4a3d00b374f32662dd6d205e494b55272cc09c336e823bdfe5f520  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_asignacion/p_ap15_2.c
+0fab2dae1e92fda52a39de83e9cbc937eb267b5c9762a96a9408ce764efb0470  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_asignacion/p_ap15_3.c
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_asignacion/vcmap_01.h
+7b3bcad058ef05e41cb864c350a864af7d70cf6314ade007d1ef9d089b9129a5  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_ext_sis/Leer.txt
+9684956ee26ecfad0ab3e19067a910c63402057ebbfaa2cc436dee7773223630  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_ext_sis/cmap_01.h
+a8bec9ffcef0843d9b30abb6882bc79826474a6fe23026f3cc59861f29374344  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_ext_sis/cmap_02.h
+a736752d23f63522023991996b23e7b07fdc7cdaa35751d5b6976563f56483d0  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_ext_sis/cmap_03.h
+a736752d23f63522023991996b23e7b07fdc7cdaa35751d5b6976563f56483d0  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_ext_sis/cmap_04.h
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_ext_sis/f_pfsv.c
+52af86e274dca2bee6108f898bce1289e130d04dad8f40aced968ef2a611a642  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_ext_sis/p_ap4_01.c
+7e20d7cdbcb38a9b42fdafc42d55de2b34049a4dd349251253fa6258a8e93b37  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_ext_sis/p_ap4_02.c
+74d967ea0cb79317592bf6a6469d5fa705c103713e1a90e4186f3913cc92981c  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_ext_sis/p_ap4_03.c
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_ext_sis/vcmap_01.h
+76db6f510ab94e8f30678de04aa46c421eae3232b54d7b074ffc1e71e07cb2d9  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/Leer.txt
+9684956ee26ecfad0ab3e19067a910c63402057ebbfaa2cc436dee7773223630  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/cmap_01.h
+b8c4a3ba971dc5a0a14366eacc88257798d85ec0e3366633106e6c857974ca69  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/cmap_02.h
+0ec532fd263820a935248ba3775658bf5a2c5d0edb47911d110ffafccbf217f5  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/cmap_03.h
+510cc4090b939b429c0493a71eb1d8c842c1e14fa805be3752ceb37f3329599b  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/f_impov.c
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/f_pfsv.c
+4bd06c79a211142d656e65ad9f2ee950b33563646a0af2d398198621ce464cef  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/p_ap17_1.c
+6e7fcba4ece88fc62db25843fbf770071e12997077650dab2f0026c50289d370  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/p_ap17_2.c
+6b8ef74eb15cfd113628e4ae548ee44d1c3f079148d7224e1cf3be75b76dc5e9  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/p_ap17_3.c
+bccd07c579976592b5ac55890f8352c1295a0e555fda457966493674d0ab95d2  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/p_ap17_4.c
+1821d86e9f5538d55f59260f973819e656c869c4c3f05aa7f5477e0e3cf0f8ad  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/p_ap17_5.c
+64d77ba33ed6096fcae67bc013f26b1fab400cd4df49d9b9d11b87d9c8283601  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/p_ap17_6.c
+57e540ea878cba97f06113c9bd19c7eb9d1ebb3df3672ff0d6fee9d1e99fdf1d  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/p_ap17_7.c
+0eb97d8531ad1a246027d8e16307d8c8874ee52b8fbe2b83ccd407d823fe1e71  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/p_ap17_8.c
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_operaciones/vcmap_01.h
+1191c8e9fd8a79f349e6f8a6dc013960e286f66cf6151e7e0857dfcf9b76b3a1  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/Leer.txt
+9684956ee26ecfad0ab3e19067a910c63402057ebbfaa2cc436dee7773223630  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/cmap_01.h
+b8c4a3ba971dc5a0a14366eacc88257798d85ec0e3366633106e6c857974ca69  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/cmap_02.h
+510cc4090b939b429c0493a71eb1d8c842c1e14fa805be3752ceb37f3329599b  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/f_impov.c
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/f_pfsv.c
+69bde3112ec5bcd941a5c7e14d196160915aedc7c15f33bf8778ab98038643e7  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/p_ap16_1.c
+eebdf449067c188d75dc68e06fb3aff6e713fa7257d21734eea099e75bfa1d63  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/p_ap16_2.c
+56438d48f78afca617411c7835c30fd45a9767e3c18ddcef9ee75ff4e1dafb4f  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/p_ap16_3.c
+71636def169d0170964d6e8368ff6da05b281c31f49cedf0644da1fe1f98ad27  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/p_ap16_4.c
+38fb213a5b2661b88439bd618a0c86737da9a10ddf0ea14664bb11a25a9db235  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/p_ap16_5.c
+6c513da3ff44a01ac4a8cf4bb9224b6351a1ed747313863ef40ed6731b70bf64  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/p_ap16_6.c
+cf9b2289835f52614861944dee0d526d1fb11e11b6b012460308f87c79d47f3c  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/p_ap16_7.c
+15d835b148f28f882f20aa69329f25c196437b0a52a023410137e7fe5eb96a9e  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/p_ap16_8.c
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/ap_variables/vcmap_01.h
+1191c8e9fd8a79f349e6f8a6dc013960e286f66cf6151e7e0857dfcf9b76b3a1  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/Leer.txt
+0221585427e9334d9d018da7be8f00017a5a96680598dd45e2d668d1e3ffe0fa  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/_mapsfap.c
+0169287a5779d94f1d0dca60abfd853e2bbb0018b1e728e3e28a6f8c7720de07  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/_p_ap16_1.c
+0ae7d92332f2d3ecf0b433bb337d25c03ee9596db2cd3a7ed8e792ea2a369013  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/_p_ap16_2.c
+7a4387a3b508f1aaa8d07c61d44c56cdeb3663ced192622902fca77f39eb6f3b  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/_p_ap16_3.c
+69bde3112ec5bcd941a5c7e14d196160915aedc7c15f33bf8778ab98038643e7  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/_p_ap16_4.c
+eebdf449067c188d75dc68e06fb3aff6e713fa7257d21734eea099e75bfa1d63  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/_p_ap16_5.c
+7e9bf327e5e7f27744b0e2b84ebaf33f70391b6372f3905f3923fd6897e33815  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/_p_ap16_6.c
+9684956ee26ecfad0ab3e19067a910c63402057ebbfaa2cc436dee7773223630  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/cmap_01.h
+b8c4a3ba971dc5a0a14366eacc88257798d85ec0e3366633106e6c857974ca69  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/cmap_02.h
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/f_pfsv.c
+0221585427e9334d9d018da7be8f00017a5a96680598dd45e2d668d1e3ffe0fa  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/mapsfap.c
+3fb682d8bb6b481ee3df2000b6d3164e4c10b0f8649223e93687300f8aa3c039  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/simplificado.doc
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/archivos anteriores/vcmap_01.h
+3fb682d8bb6b481ee3df2000b6d3164e4c10b0f8649223e93687300f8aa3c039  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_simplificado/simplificado.doc
+77aeaed6bb4e7112b0453cfd9823b377a86c4714a283c1a711df70a0a32bcff9  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_tabla/archivos anteriores/maptabla.c
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_tabla/f_pfsv.c
+58c8ce91a4d46c8b8136bee8172903ae8d48458f6d9fbd9f8437e12ac8569d7a  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_tabla/maptabla.c
+df597063d6bdc69aae4e695c65def6f0dd77b376fc4494e319b1b980200ccabe  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_configuracion/Leer.txt
+9684956ee26ecfad0ab3e19067a910c63402057ebbfaa2cc436dee7773223630  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_configuracion/cmap_01.h
+89a5e9e0ef4d9a5ec0b7977705cee9aad75543f21d7bc7afc093de15a3b4538d  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_configuracion/cmap_02.h
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_configuracion/f_pfsv.c
+1751e9a7f5f4590b9fd67080ae1d503f2c78885615fa6898f5136608501eab6f  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_configuracion/p_ut_c01.c
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_configuracion/vcmap_01.h
+118645ab99aaa7d2ed2a82b46a3af46a90a204a8d00bbe02efffe597cbff41f2  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_numeros/Leer.txt
+9684956ee26ecfad0ab3e19067a910c63402057ebbfaa2cc436dee7773223630  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_numeros/cmap_01.h
+89a5e9e0ef4d9a5ec0b7977705cee9aad75543f21d7bc7afc093de15a3b4538d  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_numeros/cmap_02.h
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_numeros/f_pfsv.c
+3ba74cb87e0e3948c0e73cdcb992830b04b09f6f254b7ccf64ea1528ff4ca57c  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_numeros/p_ut_b01.c
+2170dcf16e9d83b25184d411886b073e7a6b0c4ac9322dabb328b1798ebc597d  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_numeros/p_ut_b02.c
+335aa87527a31e7b0546d443909db909d525f1e7f513c8501b76d60eb51eef43  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_numeros/p_ut_b03.c
+050e681225c9be60689e4c151955a5b7e7b4fc7e009fc9b147307b3758956ab9  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_numeros/p_ut_b04.c
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_numeros/vcmap_01.h
+26a99890fdaf1314c4f379bc2b8673fa7a543ee676264461d4bf9e2657cf5ca1  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_serie/Leer.txt
+9684956ee26ecfad0ab3e19067a910c63402057ebbfaa2cc436dee7773223630  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_serie/cmap_01.h
+89a5e9e0ef4d9a5ec0b7977705cee9aad75543f21d7bc7afc093de15a3b4538d  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_serie/cmap_02.h
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_serie/f_pfsv.c
+d07d30ff414a34d1450f95aec21a2748b1f0f2a66016f0226b5b06ca01a65a63  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_serie/p_ut_a01.c
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/ap_u_serie/vcmap_01.h
+9cba84ed28c819be991ebffcc347e2095b2a4aa6bc40584f401202cefbd47e31  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/archivos anteriores/maputil.c
+041d811e5efc113b0d5820353523f7619cb3ce6bfd602ee046f1e34b0ff97c97  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/archivos anteriores/maputil.h
+e26cadebb177cb8b381ef6610e762147e08c37f3c850edac6a41875dfcc953c4  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/archivos anteriores/p_util01.c
+ea7bcefb6624674784208fa5ee60eac44c1e0eafd15261f8789ea888ba684575  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/archivos anteriores/p_util02.c
+ff81489ae424262900a97cf059a70eb8ef177213b9b2b1cb83e9db2fff536ac3  ./PFSV/Libreria_en_C/Ap/Libreria_extra/ap_util/archivos anteriores/p_util03.c
+1109eea4e1192a95c92d4cf6c2240c89cf45803579d0e7212c9b9def6838e0d3  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_division/Leer.txt
+cc49ca0af279a604edfe9c66752399fb8fce15cb57e15422500c968fc67cc9af  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_division/cmap_01.h
+6ba1099a8e399b7f6d0c509ff936f8ab57492989148fd654dc2f6803fca3c52f  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_division/cmap_02.h
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_division/f_pfsv.c
+9b0f7ed5b085ca76845d61a229439798da7a0b43a85d2b399b796fffbfa39e3f  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_division/p_ap12_1.c
+b923b19199fd399be065f02a1d2a7dd3dd8805e1e2fbd3948b681964e712b0cf  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_division/p_ap12_2.c
+038bcc859c44153acdecb43993dba33c5a9f911bb4ed51bb2599042535aa0769  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_division/p_ap12_3.c
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_division/vcmap_01.h
+c1efc744462be87b6d86d380bbab4370e4a05acf15f37c3310caf3d02a988ced  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/Leer.txt
+cc49ca0af279a604edfe9c66752399fb8fce15cb57e15422500c968fc67cc9af  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/cmap_01.h
+6ba1099a8e399b7f6d0c509ff936f8ab57492989148fd654dc2f6803fca3c52f  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/cmap_02.h
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/f_pfsv.c
+a0a62180210b0c6e2e6e18c8745ca75450b86acca5f82eb95bc001f7e142216a  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/macros de la multiplicacion a1.txt
+e8ec16f6398700a80ef025fbf49b82be8c8224efd2710a5b6c426b8c03f52b9e  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/multiplicación a1.txt
+3175d03aae9468da37fc0e7a6616754c5a986b56ec4260349fb8be65c382377c  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/p_ap11_1.c
+6a243271e3232d69659b56b3b1dfcbb461c66a5145fc8f0ccb23977a1301fea4  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/p_ap11_2.c
+a6c1769d8efda1c1a6d9db15b93cf2e6960f6030a84bec6ecd7890cd60e11616  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/p_ap11_3.c
+2d7a1c839193f9a7adb17b460f5916a58180a101c4584b03a06ec23ab0f74c7b  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/p_ap11_4.c
+5901a1df07fd6082d788138362c1d006fcd28814a40d6be4fa734f36ca3864be  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/p_ap11_5.c
+27382ef35029208692bec35bc4080ce9bb00b796089ab461ce4ee2ed2416ba5b  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/p_ap11_6.c
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_multiplicacion/vcmap_01.h
+b9b2ad0a9442d27136f8a36934948219bd9fe7be2c8d1543e54edf820414d46b  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_resta/Leer.txt
+cc49ca0af279a604edfe9c66752399fb8fce15cb57e15422500c968fc67cc9af  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_resta/cmap_01.h
+6ba1099a8e399b7f6d0c509ff936f8ab57492989148fd654dc2f6803fca3c52f  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_resta/cmap_02.h
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_resta/f_pfsv.c
+2d756c5b0e93dc3019b595e6d8bec21fb60b52bb2c0842e6f9220f86227b0114  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_resta/p_ap10_01.c
+bb5ca612af33c4605554bec3117d353b001198b2967fba9e1dadee430e08addb  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_resta/p_ap10~1.exe
+198cff6b6f88f4d0525a9aded6ab7ac433b239952b219187ec4e2f1c23798358  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_resta/p_ap10~1.o
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_resta/vcmap_01.h
+45480d6e0d4f16e9483a684235e206d53a7ffaa46401d1afb5f238bbcc2681b9  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/Leer.txt
+0fabda68ad9a0ee649a1a33e81648fcf9836bb471fe4c8ec63ddd2d6d8009b06  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/Suma de 8 bit.txt
+cc49ca0af279a604edfe9c66752399fb8fce15cb57e15422500c968fc67cc9af  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/cmap_01.h
+6ba1099a8e399b7f6d0c509ff936f8ab57492989148fd654dc2f6803fca3c52f  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/cmap_02.h
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/f_pfsv.c
+c54408e87003c00700662f41754af363546c767736d1db58029aa93ac16d59c0  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_01.c
+72fc46f2fa0a00b8775969785f68634edeec31f2ab11feb8f34b1bf2dadd1f70  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_01.exe
+67aa9226f9943a127065462229280dbde94fe6e62d327efed19d58e4a6a5d205  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_01.o
+c4135627823c1a711d23a4c3b263d3ade8aec71ee9ccfab45c8ddb721fd156f2  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_02.c
+998a7d7f816587b389b329648e5c2bfb842c03ad0ffdb522a1d1d1a615caf95f  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_02.exe
+11c6895df46d5f925275ae507d344017b78d5532827d77d64cff624ca723f3fb  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_02.o
+a6a8ff048998d4568ec6eb2892b2069d55f0c230ef5c1262494f19f7e04b0a7d  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_03.c
+fb469e3def8e07239a1434255b86650c47da3e948782455d7ed589da5fa34f57  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_03.exe
+43fce7ef535a7865369067c51c288a45c93ac4008113d2d12d00daa558936168  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_03.o
+c7e5ee3846cab34248928abc941658e876ffe7044d65fc04732e6700d6f9c262  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_04.c
+265729a25305e5233d69b7de4df09dbf7f705834f2a457175448464d622c239d  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_04.exe
+942d0b507305a742f3ea5c5b61b57f4b9e35a406ff61efaa4bceec02cf94a454  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/p_ap9_04.o
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/ap_aritmetica/ap_suma/vcmap_01.h
+207f00f23a73d577126bacdb9127f6c41cdd03d21381bc4b86772b8ef49b5feb  ./PFSV/Libreria_en_C/Ap/ap_booleanas/Leer.txt
+9684956ee26ecfad0ab3e19067a910c63402057ebbfaa2cc436dee7773223630  ./PFSV/Libreria_en_C/Ap/ap_booleanas/cmap_01.h
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/ap_booleanas/f_pfsv.c
+d92b3ed4dcccbc4724310cedaa4b37004916bf94c4f749130a3f434ddab962f3  ./PFSV/Libreria_en_C/Ap/ap_booleanas/p_ap05.c
+250f86d17b33a8006f5470b68098868dd9c97c04a716bcc43c7e65da4895b18e  ./PFSV/Libreria_en_C/Ap/ap_booleanas/p_ap06.c
+b5879c434a2c894a53ebf420e97ee72801d577d705d2f058a9d2a2974ee3cc90  ./PFSV/Libreria_en_C/Ap/ap_booleanas/p_ap07.c
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/ap_booleanas/vcmap_01.h
+6214573df7b8f712660a30adcd86e571f0cb98d52785f65445e282979248725e  ./PFSV/Libreria_en_C/Ap/ap_comparacion/Leer.txt
+29dbed30400fa617caf6b6d4e1488f86c1546c001264db165998d4dee397c29b  ./PFSV/Libreria_en_C/Ap/ap_comparacion/_mapext.c
+9684956ee26ecfad0ab3e19067a910c63402057ebbfaa2cc436dee7773223630  ./PFSV/Libreria_en_C/Ap/ap_comparacion/cmap_01.h
+a736752d23f63522023991996b23e7b07fdc7cdaa35751d5b6976563f56483d0  ./PFSV/Libreria_en_C/Ap/ap_comparacion/cmap_02.h
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/ap_comparacion/f_pfsv.c
+a3ae73d652e08ccf1b25477099fc72f7466d37f107b485bdd0953ca49d0cccfd  ./PFSV/Libreria_en_C/Ap/ap_comparacion/p_ap7_01.c
+0db15c8103ec0baf8142f4bc0136c87989bcf94516b5cbdfe6e51c4296770ba1  ./PFSV/Libreria_en_C/Ap/ap_comparacion/p_ap7_02.c
+66b18ff24079d2439bcff690d8a1849fb84a1b1181fac2a3f02b2addb87764ab  ./PFSV/Libreria_en_C/Ap/ap_comparacion/p_ap7_03.c
+47dfdbd652672664a04d11148a828e0849b810f8432c578eff348d1bf1654018  ./PFSV/Libreria_en_C/Ap/ap_comparacion/p_ap7_04.c
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/ap_comparacion/vcmap_01.h
+4480c46e80e01defb3d9cfed530ee1214a326b0baa6e26d3b68fc486765fcd66  ./PFSV/Libreria_en_C/Ap/ap_complemento/Leer.txt
+9684956ee26ecfad0ab3e19067a910c63402057ebbfaa2cc436dee7773223630  ./PFSV/Libreria_en_C/Ap/ap_complemento/cmap_01.h
+a736752d23f63522023991996b23e7b07fdc7cdaa35751d5b6976563f56483d0  ./PFSV/Libreria_en_C/Ap/ap_complemento/cmap_02.h
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/ap_complemento/f_pfsv.c
+5583c873e118ea3557f81a6f08918e225662335df2effd02f23c6c04a3f92363  ./PFSV/Libreria_en_C/Ap/ap_complemento/p_ap6_01.c
+9d16d548b896c55523810bdfd21b691902f33d472a493a571ede277faaf472ab  ./PFSV/Libreria_en_C/Ap/ap_complemento/p_ap6_02.c
+5b8092bc9ab86fd3ab60378af5373c3541004327b3ed24060778675907c29263  ./PFSV/Libreria_en_C/Ap/ap_complemento/p_ap6_03.c
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/ap_complemento/vcmap_01.h
+96875d4013d410bdc3460530d816adc8455b40f6714af88fec9c3a281d0818be  ./PFSV/Libreria_en_C/Ap/ap_conversion/Leer.txt
+9684956ee26ecfad0ab3e19067a910c63402057ebbfaa2cc436dee7773223630  ./PFSV/Libreria_en_C/Ap/ap_conversion/cmap_01.h
+a736752d23f63522023991996b23e7b07fdc7cdaa35751d5b6976563f56483d0  ./PFSV/Libreria_en_C/Ap/ap_conversion/cmap_02.h
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/ap_conversion/f_pfsv.c
+7dd8fc5c4ade7063456f4acf93138ae45ec0a363c834b1cf836645392bababaf  ./PFSV/Libreria_en_C/Ap/ap_conversion/p_ap5_01.c
+bc1bfe215913260a0ad4d97ee0f82faed41ece3b0f80c66a73e42117f68eb950  ./PFSV/Libreria_en_C/Ap/ap_conversion/p_ap5_02.c
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/ap_conversion/vcmap_01.h
+f48c2a120979f386930f9611fcb15bdda7d666551f8fbf044feff28847061351  ./PFSV/Libreria_en_C/Ap/ap_desplazamiento/Leer.txt
+9684956ee26ecfad0ab3e19067a910c63402057ebbfaa2cc436dee7773223630  ./PFSV/Libreria_en_C/Ap/ap_desplazamiento/cmap_01.h
+a736752d23f63522023991996b23e7b07fdc7cdaa35751d5b6976563f56483d0  ./PFSV/Libreria_en_C/Ap/ap_desplazamiento/cmap_02.h
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/ap_desplazamiento/f_pfsv.c
+4ee95089ea5d07f8bdaaf065ab2007cf649eae131bd7495f249feefc9c1871b4  ./PFSV/Libreria_en_C/Ap/ap_desplazamiento/p_ap2_10.PIF
+7184eb77fd9aaa05e779219f33c8fe33cd3b334c9ab6e66aa175cd8d7b620056  ./PFSV/Libreria_en_C/Ap/ap_desplazamiento/p_ap8_01.c
+afcee2eedb96e176233f442c5c2a855231a404c55f2da4206957adac31a4f36d  ./PFSV/Libreria_en_C/Ap/ap_desplazamiento/p_ap8_02.c
+2fa613c78944263971db37acff68f2a3dd495c30daae6cf4540cf0d7a1602946  ./PFSV/Libreria_en_C/Ap/ap_desplazamiento/p_ap8_03.c
+1f857085137cbf452ec658a4eaaa5703a2fc43175f90d0fa94bb0162031782af  ./PFSV/Libreria_en_C/Ap/ap_desplazamiento/p_ap8_04.c
+0ff29ea9151b04e408c37dae0eb37b84bf90f7598dec4e12319fb0c559b1aef5  ./PFSV/Libreria_en_C/Ap/ap_desplazamiento/p_ap8_05.c
+39b70bdd08280946f1fe9047fa5bfd7a3be280638bc3cf3aaaf178e313dadf0b  ./PFSV/Libreria_en_C/Ap/ap_desplazamiento/p_ap8_06.c
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/ap_desplazamiento/vcmap_01.h
+3b94a1eaead34b15f51a5d58d864361f113294e455fc54659272889ce16c483c  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza/Leer.txt
+9684956ee26ecfad0ab3e19067a910c63402057ebbfaa2cc436dee7773223630  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza/cmap_01.h
+89a5e9e0ef4d9a5ec0b7977705cee9aad75543f21d7bc7afc093de15a3b4538d  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza/cmap_02.h
+a8238ff5b44f073fb75dc15a3258685c58188402340c09d1b1046943469b4606  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza/cmap_03.h
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza/f_pfsv.c
+ad48703fa883be54ef1380b6af249b0e6543c29416e023280616634d0293d4d7  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza/p_ap18_1.c
+9b5267af8d61492f368383f7aee862e44e49908471e376b77bba715fee9f8657  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza/p_ap18_2.PIF
+b2551ce540574a743d899a5139a4e0fea0a7cf384d412963cc41c591d43a4bbb  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza/p_ap18_2.c
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza/vcmap_01.h
+d4a39201fc7a0940ed873536b2fbcc8b990da1512ba63654c028266cd2619170  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza_derecha/Leer.txt
+9684956ee26ecfad0ab3e19067a910c63402057ebbfaa2cc436dee7773223630  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza_derecha/cmap_01.h
+89a5e9e0ef4d9a5ec0b7977705cee9aad75543f21d7bc7afc093de15a3b4538d  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza_derecha/cmap_02.h
+a8238ff5b44f073fb75dc15a3258685c58188402340c09d1b1046943469b4606  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza_derecha/cmap_03.h
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza_derecha/f_pfsv.c
+0d69405c445aa6c08f3a2f6446d612c4805b5039135fb8a76eda7b366415e944  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza_derecha/p_ap19_1.c
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_normaliza_derecha/vcmap_01.h
+0ab984e71f79a00ec9f85d01bbcaed8865daf6a20a69d829c458106451a6ba2f  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_ordena_coma/Leer.txt
+9684956ee26ecfad0ab3e19067a910c63402057ebbfaa2cc436dee7773223630  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_ordena_coma/cmap_01.h
+89a5e9e0ef4d9a5ec0b7977705cee9aad75543f21d7bc7afc093de15a3b4538d  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_ordena_coma/cmap_02.h
+a8238ff5b44f073fb75dc15a3258685c58188402340c09d1b1046943469b4606  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_ordena_coma/cmap_03.h
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_ordena_coma/f_pfsv.c
+529d5cf24d9a93eb0293cb9840020b69fa8f960b83ede2f46bc40879ae741b70  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_ordena_coma/p_ap20_1.c
+eb1e08bb853b3485aab0f3c0bef82b6db728e16698ab0750307e059af88a9811  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_ordena_coma/p_ap20_2.c
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/ap_flotante/ap_ordena_coma/vcmap_01.h
+6db43b4e9ac7b5594472f79842eaeb5a7c61c6f54824c578ca63ebb2b1e3321d  ./PFSV/Libreria_en_C/Ap/ap_incremento/Leer.txt
+037608440b51ad52db3b3c07a06ea4fbdc329a4d2c7c17f765c401af3ac7b2ec  ./PFSV/Libreria_en_C/Ap/ap_incremento/archivos anteriores/mapadm.c
+f6ea29c81b0d9108ad9dbdf6bfd5b750d5c70d3ad747d87c1e393e8263248fb7  ./PFSV/Libreria_en_C/Ap/ap_incremento/archivos anteriores/mapadm.h
+fe033e1e451cc6206583748a52cff3d2749d26094b3b1e48c97419edc9b65852  ./PFSV/Libreria_en_C/Ap/ap_incremento/archivos anteriores/mapext.c
+b5190c41a3fe06892cbc5757b7ed7a1d7a20d5982283459cb5a4b70cfa0c3597  ./PFSV/Libreria_en_C/Ap/ap_incremento/archivos anteriores/mapfap.c
+73166b2ec57d4cd173759130461ccb8dc4a859b8a28b748b7e403fa369dd136b  ./PFSV/Libreria_en_C/Ap/ap_incremento/archivos anteriores/mapfap.h
+77aeaed6bb4e7112b0453cfd9823b377a86c4714a283c1a711df70a0a32bcff9  ./PFSV/Libreria_en_C/Ap/ap_incremento/archivos anteriores/maptabla.c
+89d5cd89b7a63b140aeddfff0c58de656d6f6531b3745f36f212ee8f7a5c98a8  ./PFSV/Libreria_en_C/Ap/ap_incremento/archivos anteriores/maputil.c
+041d811e5efc113b0d5820353523f7619cb3ce6bfd602ee046f1e34b0ff97c97  ./PFSV/Libreria_en_C/Ap/ap_incremento/archivos anteriores/maputil.h
+9684956ee26ecfad0ab3e19067a910c63402057ebbfaa2cc436dee7773223630  ./PFSV/Libreria_en_C/Ap/ap_incremento/cmap_01.h
+a8bec9ffcef0843d9b30abb6882bc79826474a6fe23026f3cc59861f29374344  ./PFSV/Libreria_en_C/Ap/ap_incremento/cmap_02.h
+a736752d23f63522023991996b23e7b07fdc7cdaa35751d5b6976563f56483d0  ./PFSV/Libreria_en_C/Ap/ap_incremento/cmap_03.h
+a736752d23f63522023991996b23e7b07fdc7cdaa35751d5b6976563f56483d0  ./PFSV/Libreria_en_C/Ap/ap_incremento/cmap_04.h
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/ap_incremento/f_pfsv.c
+0dcc1d8cfc6e2d1d16f8b8f2dc4026dafd5b14c57e5364cc25f3804ccd69f796  ./PFSV/Libreria_en_C/Ap/ap_incremento/maptabla.o
+7dafb0b3ba340c5753ebd5b0d6d8b5215174605142841dc23207c725cc6c07c6  ./PFSV/Libreria_en_C/Ap/ap_incremento/p_ap2_01.c
+f0d9fe73d66e8e522e70b2bbdd6c45669014c5b15a2f8a759144d0bb5b7a2aeb  ./PFSV/Libreria_en_C/Ap/ap_incremento/p_ap2_02.c
+5fab116f7ad4e578c3b2273cdf94c7ba717e7cd07b62506d1ac5407f8f7fd509  ./PFSV/Libreria_en_C/Ap/ap_incremento/p_ap2_03.c
+56ca2e4faecab7d67c7b84e98fcc20b77a2ef74aaec28e0741e1453fbbb30831  ./PFSV/Libreria_en_C/Ap/ap_incremento/p_ap2_04.c
+a0c8bb799221c6432d176f111862696218cff09612d8032aeb56892c3e594311  ./PFSV/Libreria_en_C/Ap/ap_incremento/p_ap2_05.c
+7a7e504ac1abbccb725edd9d55db544c057c9862f78b88d79d52fd4c1f33faee  ./PFSV/Libreria_en_C/Ap/ap_incremento/p_ap2_06.c
+c00df10c5fa00442ed994e4d5bb7479df196cabb4499b267a2e1333f59c7fc39  ./PFSV/Libreria_en_C/Ap/ap_incremento/p_ap2_07.c
+099347accde75e32dc5463714151984748a031f5555e0639229acffc947b3081  ./PFSV/Libreria_en_C/Ap/ap_incremento/p_ap2_08.c
+fb3cb01a82bdbfa3af40672e2dafbb6c17544aff863a7e03b6c011bfee8a01e1  ./PFSV/Libreria_en_C/Ap/ap_incremento/p_ap2_09.c
+4ee95089ea5d07f8bdaaf065ab2007cf649eae131bd7495f249feefc9c1871b4  ./PFSV/Libreria_en_C/Ap/ap_incremento/p_ap2_10.PIF
+04c45dbeaa7f6e0e05e87537d494335c1408440c8047a4d636f243bbd540f82b  ./PFSV/Libreria_en_C/Ap/ap_incremento/p_ap2_10.c
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/ap_incremento/vcmap_01.h
+14c5832be81718410b129d5aa51cfe3c1a9a85e625d86dd98e736f41bebe2647  ./PFSV/Libreria_en_C/Ap/ap_m_de_bits/Leer.txt
+9684956ee26ecfad0ab3e19067a910c63402057ebbfaa2cc436dee7773223630  ./PFSV/Libreria_en_C/Ap/ap_m_de_bits/cmap_01.h
+89a5e9e0ef4d9a5ec0b7977705cee9aad75543f21d7bc7afc093de15a3b4538d  ./PFSV/Libreria_en_C/Ap/ap_m_de_bits/cmap_02.h
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/ap_m_de_bits/f_pfsv.c
+c19f663b3a7518ffae24893a5095fb253fb2c91c643bbcf0652ae325aaf3e6a1  ./PFSV/Libreria_en_C/Ap/ap_m_de_bits/mapfap.o
+5a97fc9c8fc02f316d45d87c357cfaa7a137e41d529cf6470b6c314c2df05a97  ./PFSV/Libreria_en_C/Ap/ap_m_de_bits/p_ap3_01.c
+d7189f8139486b0b3753151241f0da67fba6f7006ca1a3fd4d54d5f3a41c7189  ./PFSV/Libreria_en_C/Ap/ap_m_de_bits/p_ap3_02.c
+6d2640594a6e1148b03546c6fab9163f0d8b161cab2ef3e4ca3a8cd8f04659f1  ./PFSV/Libreria_en_C/Ap/ap_m_de_bits/p_ap3_03.c
+b030f44b05d0f623a236bf03f60150cd3af7b00275cf09a80717f40f55390b26  ./PFSV/Libreria_en_C/Ap/ap_m_de_bits/p_ap3_04.c
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/ap_m_de_bits/vcmap_01.h
+6b63308f544640547982483b1f1b13d6a74602996aae2bc620f8fbb21b77d090  ./PFSV/Libreria_en_C/Ap/ap_matematica/ap_raiz_cuadrada/Leer.txt
+cc49ca0af279a604edfe9c66752399fb8fce15cb57e15422500c968fc67cc9af  ./PFSV/Libreria_en_C/Ap/ap_matematica/ap_raiz_cuadrada/cmap_01.h
+6ba1099a8e399b7f6d0c509ff936f8ab57492989148fd654dc2f6803fca3c52f  ./PFSV/Libreria_en_C/Ap/ap_matematica/ap_raiz_cuadrada/cmap_02.h
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/ap_matematica/ap_raiz_cuadrada/f_pfsv.c
+5d347483ba028102171c1bb0a83db84f781feca91a3be4fd5027e4f73b0a6c59  ./PFSV/Libreria_en_C/Ap/ap_matematica/ap_raiz_cuadrada/p_ap13_1.c
+7c236ab5999f72f14b26580ab3e7433d166da9703f9234eec572627f2ff754bc  ./PFSV/Libreria_en_C/Ap/ap_matematica/ap_raiz_cuadrada/p_ap13_2.c
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/ap_matematica/ap_raiz_cuadrada/vcmap_01.h
+eb390d28cc0d02383fb92abfd35dfd08fb928cf1f007a2656d633f0ecc133f81  ./PFSV/Libreria_en_C/Ap/ap_proceso/Leer.txt
+9684956ee26ecfad0ab3e19067a910c63402057ebbfaa2cc436dee7773223630  ./PFSV/Libreria_en_C/Ap/ap_proceso/cmap_01.h
+89a5e9e0ef4d9a5ec0b7977705cee9aad75543f21d7bc7afc093de15a3b4538d  ./PFSV/Libreria_en_C/Ap/ap_proceso/cmap_02.h
+c070272240e009c668b7da0dc58bc506491d4bc3697663d29df9c465cb6d7e47  ./PFSV/Libreria_en_C/Ap/ap_proceso/cmap_03.h
+cb96a7b3fc8952af4e7df9001248946e1bc713f1905b9392110faf11f6b8cd46  ./PFSV/Libreria_en_C/Ap/ap_proceso/f_pfsv.c
+69c9311f6d0a7e8bd52ed19b47109a034d7a4414e5d2321d5310565fed4578d4  ./PFSV/Libreria_en_C/Ap/ap_proceso/p_ap14_1.c
+77d8656c2d9b5b948bafca5e0dbfb5bd1f4564f5c3445ed7033184fc43c446b8  ./PFSV/Libreria_en_C/Ap/ap_proceso/p_ap14_2.c
+fa5e840a41f3da9ff3a285e35601a5425ece7b3c7630c2c9ddaa363af91074c1  ./PFSV/Libreria_en_C/Ap/ap_proceso/p_ap14_3.c
+783723c7d4dbdccb1a34dc34403edb63fb662e95fa2be87a123a9f5ce70ccb5a  ./PFSV/Libreria_en_C/Ap/ap_proceso/p_ap14_4.c
+6c369dc643cc057a0301d84356ee8bb69f3b5c8d224a821728fc9ae9d69e10b2  ./PFSV/Libreria_en_C/Ap/ap_proceso/p_ap3_04.o
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/ap_proceso/vcmap_01.h
+5aa00285601d538b657f321f2d06f25c8db501756744b4bdb5e32554dc980903  ./PFSV/Libreria_en_C/Ap/archivos anteriores/Leer.txt
+d4e5d7c7f5118b7f13f8b97959f77ac63e5b9b35ad354531edd9f3de14514ce2  ./PFSV/Libreria_en_C/Ap/archivos anteriores/PFSV_3.c
+9684956ee26ecfad0ab3e19067a910c63402057ebbfaa2cc436dee7773223630  ./PFSV/Libreria_en_C/Ap/archivos anteriores/cmap_01.h
+4bd49a46ea61ca751edb57b32e45048ab5ca4ab240d0acb80f93a173bc156a23  ./PFSV/Libreria_en_C/Ap/archivos anteriores/f_pfsv.c
+e09b6451e0ea9f555a439e50f93929f2fb97d4a92946a125a3d9c564dcb0c60a  ./PFSV/Libreria_en_C/Ap/archivos anteriores/main_01.c
+f36915a2b4cc210bfc28cf3d24eceae76c1f6d8302f31a518f60f9adcfb7afa8  ./PFSV/Libreria_en_C/Ap/archivos anteriores/main_02.c
+037608440b51ad52db3b3c07a06ea4fbdc329a4d2c7c17f765c401af3ac7b2ec  ./PFSV/Libreria_en_C/Ap/archivos anteriores/mapadm.c
+f6ea29c81b0d9108ad9dbdf6bfd5b750d5c70d3ad747d87c1e393e8263248fb7  ./PFSV/Libreria_en_C/Ap/archivos anteriores/mapadm.h
+fe033e1e451cc6206583748a52cff3d2749d26094b3b1e48c97419edc9b65852  ./PFSV/Libreria_en_C/Ap/archivos anteriores/mapext.c
+1f2e3786e8c44d0ceacafbd236f7c64fd5c34c0b65cc2e02012f9cab67bff345  ./PFSV/Libreria_en_C/Ap/archivos anteriores/mapfap.c
+f1e4aba5e96ccec1e0af2599898997d2cc4b3b57aef61edfdbaee3c51499bde3  ./PFSV/Libreria_en_C/Ap/archivos anteriores/mapfap.h
+f3fd68005468b49a864d56ab99e049fd23d3670e2a32717db678bc67352c0c64  ./PFSV/Libreria_en_C/Ap/archivos anteriores/maputil.c
+041d811e5efc113b0d5820353523f7619cb3ce6bfd602ee046f1e34b0ff97c97  ./PFSV/Libreria_en_C/Ap/archivos anteriores/maputil.h
+2269f4ce8fd217f2d68deccdc60ec575b23cbce7ca7c8661f0f62c209f885464  ./PFSV/Libreria_en_C/Ap/archivos anteriores/p_adm01.c
+618fd1b6262927d9742272fc666fde1cec2ddd9ae60d65fa9b33f7c8059ff899  ./PFSV/Libreria_en_C/Ap/archivos anteriores/p_adm02.c
+925af37036880f4524f26288686db5d6e85680fd44833e8ae9cf2635791ed101  ./PFSV/Libreria_en_C/Ap/archivos anteriores/p_ap01.c
+afd26ef7ffacce89b808827897fb800996b2ddca51469707241ecacb73b69613  ./PFSV/Libreria_en_C/Ap/archivos anteriores/p_ap02.c
+208f98674462516cd3090b7797b145b70d6c492eb58111bd0ceba124e4e9a2a5  ./PFSV/Libreria_en_C/Ap/archivos anteriores/p_ap03.c
+721111293831e365c2546e928dde79b871b74090ec4d31dc5842ce1108214576  ./PFSV/Libreria_en_C/Ap/archivos anteriores/p_ap04.c
+a480e3b43c28d259137425ef5ad603b2ddd1a7d35ac3d710c7262925fb02a7a2  ./PFSV/Libreria_en_C/Ap/archivos anteriores/p_ap05.c
+e26cadebb177cb8b381ef6610e762147e08c37f3c850edac6a41875dfcc953c4  ./PFSV/Libreria_en_C/Ap/archivos anteriores/p_util01.c
+ea7bcefb6624674784208fa5ee60eac44c1e0eafd15261f8789ea888ba684575  ./PFSV/Libreria_en_C/Ap/archivos anteriores/p_util02.c
+ff81489ae424262900a97cf059a70eb8ef177213b9b2b1cb83e9db2fff536ac3  ./PFSV/Libreria_en_C/Ap/archivos anteriores/p_util03.c
+00a8d0f0fae53d23ff8491a6d408c93e1637a01d8ecc735ded0ab5a4691aad90  ./PFSV/Libreria_en_C/Ap/archivos anteriores/r1_f_pfsv.c
+fddbe94d25c4dd4ccc468e744aa5f619d89c077988faa4d76e7d2b6665354788  ./PFSV/Libreria_en_C/Ap/archivos anteriores/r2_f_pfsv.c
+0e7f5c59e6fd5ba67b37a99ae4593ccad5d8f1649598086acb32a6fbcded42f6  ./PFSV/Libreria_en_C/Ap/archivos anteriores/r3_f_pfsv.c
+b9868d322e4e68d9484d0597031c639b11fba23c84ebb27eda7d41decd251e52  ./PFSV/Libreria_en_C/Ap/archivos anteriores/r4_f_pfsv.c
+1019c2e8306e444bc484f476a77da6aadd65d38f1cc45664486e24a0829bb2ed  ./PFSV/Libreria_en_C/Ap/archivos anteriores/r5_f_pfsv.c
+f508fa110df4423c335d11a5ad15b0486b6cb08ae60354c492e88750f505d0c8  ./PFSV/Libreria_en_C/Ap/archivos anteriores/vcmap_01.h
+aa1f605e6d679e254629c08783699c6f29009a11ab2362d43fae694077ad5345  ./PFSV/Libreria_en_C/Ap/constantes y funciones.c
+42e9a34e28f60855ebfafcaf947b2410767745a466df412821870560808fd9bf  ./PFSV/Libreria_en_C/DISEÑO/Constantes.doc
+64ed0001ca030fb891c5c091df4490e16789a1a7451c3f97b8a0e1177534f38a  ./PFSV/Libreria_en_C/DISEÑO/Diseño de la Librería en C.doc
+3eb2766c500cabb966a7254aad69915e9ff246618e30f5ae55222d0b40cdff89  ./PFSV/Libreria_en_C/DISEÑO/Distribución de la memoria.doc
+78238f604f473e01f7553050ced9ea08b58cd424ea240633924cafe001039c98  ./PFSV/Libreria_en_C/DISEÑO/Estructuras.doc
+d889ce8fa76c2f8ab68a3d5550f6f2a4635ba1bd11e43fb87574156ecd910c78  ./PFSV/Libreria_en_C/DISEÑO/Funciones.doc
+91fa0a6bee423c78297bed742372ddd460189b04e4f168debd5a88917edb50b6  ./PFSV/Libreria_en_C/DISEÑO/Sistemas.doc
+06f7826c2862d184a49e3672c0aa6097b11e7771a4bf613ec37941236c1a8e20  ./PFSV/Libreria_en_C/DISEÑO/Tipos de datos.doc
+fbb50af39480f3c9ab4094f02dbb4d3f3df444e62ea09d9e397b7f527d4602af  ./PFSV/Libreria_en_C/DISEÑO/Variables.doc
+97e6e59d30e74f0ff39cde6998f4361b81da6c963a1591df0bccb698e8f99c1b  ./PFSV/Libreria_en_C/Ejemplos/pfsv_ver/Nand.txt
+d4e5d7c7f5118b7f13f8b97959f77ac63e5b9b35ad354531edd9f3de14514ce2  ./PFSV/Libreria_en_C/Ejemplos/pfsv_ver/PFSV_3.c
+4efd688700aa3da7f96af516b45c5d34ff540743fe0c59873272417c873c32f1  ./PFSV/Libreria_en_C/Ejemplos/pfsv_ver/PFSV_4.c
+3df0e479296725784e5afd2ebbc1c4f2e0a6cb0e0434d520b54b0d31583b6235  ./PFSV/Libreria_en_C/Ejemplos/pfsv_ver/PFbusca.c
+9881abfad5b967ab0a766fc67fa1283e678fabf96e54812b5126ecb7eb6c8497  ./PFSV/Libreria_en_C/Ejemplos/pfsv_ver/PFcad.c
+daef32c64b65e5fbb120de088cec462d38c23d20cc7d9462654b04989dafe98a  ./PFSV/Libreria_en_C/Ejemplos/pfsv_ver/PFdato.c
+e3c4f58d2b1c64e8fe74fc375b00a91f6d0393c8f2a6b4d68163679a24f85603  ./PFSV/Libreria_en_C/Ejemplos/pfsv_ver/PFdato.h
+fc6913232b6e43dbec2008ca7e068ca4ea7af7e2bdab32557746641b96017989  ./PFSV/Libreria_en_C/Ejemplos/pfsv_ver/PFvisual.c
+4f7888d222e0bc60b7f3571f42af90aba5c0ee5550749d84028976b88201cfc4  ./PFSV/Libreria_en_C/Ejemplos/pfsv_ver/ayuda.c
+7e32ac22ae8b78105f696259132b126e6e212942b44066f6107dd93f8cc602e9  ./PFSV/Libreria_en_C/Ejemplos/pfsv_ver/b_e_m.c
+a6f34f97c5666ee08c1cae1b01781ca739e0b34e5c27f300ed7223d855622c13  ./PFSV/Libreria_en_C/Ejemplos/pfsv_ver/pf.h
+259c853f2c49be5f8e0672e2f0894a87f2dd7bf97e89170b689ba468c4c8993d  ./PFSV/Libreria_en_C/Ejemplos/pfsv_ver/prueba.c
+f1eeefff60765ec5b0781193a5f036cea716a1441311031d92e7dbb6a417d6b3  ./PFSV/Libreria_en_C/Ejemplos/pfsv_ver/prueba_pfsv.c
+80f85a99b8e3eb9df39548d0c2176f033758e952e765240b94c9e2dfb5ffab26  ./PFSV/Libreria_en_C/Ejemplos/pfsv_ver/punto_fijo.txt
+be3fdee7ace3b7314935b978564cd10284541c6f0c05af0c40af5a8d32bb8f82  ./PFSV/Libreria_en_C/Ejemplos/pfsv_ver/rh_opt.gdt
+d64700e61dffc64987d3b0ebaa70b428217885774de4874c8487432b5d64b018  ./PFSV/Libreria_en_C/Ejemplos/pfsv_ver/rh_opt.gpr
+7d4f92615f1adb815b868a10e3df8c0e03c5b83b69751277214a29594bd86db9  ./PFSV/Libreria_en_C/Ejemplos/pfsv_ver/sis_map2.c
+0dc24f73c0b566a018ae94ee529b451f87eec0c59644a7090a1e156faef6505e  ./PFSV/Libreria_en_C/Ejemplos/pfsv_ver/v_c8map.h
+d142fcd0860f785f5157ce7d700faf75d742e2b5ae8bb829ad7507253a6a1fbd  ./PFSV/Libreria_en_C/Ejemplos/pfsv_ver/v_map2.c
+da51ddd1fb1b7d6e443fda689cb5121f0d4c8c841b0f9123c29b86214f6a56f9  ./PFSV/Libreria_en_C/Ejemplos/pfsv_ver/v_map2_d.c
+e49199b8f9410c9dcfd3435c912da996e34846d1eae7c28a3b8fca0ea63e4f49  ./PFSV/Libreria_en_C/Ejemplos/pfsv_ver/v_ncmap.h
+11aa6ec548a60e7d766437f27858ebf5b2dc8fb9f7a90f61c25613a786c5ca5c  ./PFSV/Libreria_en_C/Ejemplos/pfsv_ver/vc8map.h
+43c65f731f3859774493ac287dca43518cf5c231673403fcd86ff3bd129e4a5c  ./PFSV/Proyectos/Aritmética/División/Archivos para la división a1/conversión a1 de complemento a uno.txt
+851eebcd54d17306a15466b2831431b254050c96bc413d15011f16ba658b97fe  ./PFSV/Proyectos/Aritmética/División/Archivos para la división a1/conversión a1.txt
+0272894a63394ad28769e289a22d7624c8c86004da282eaa8b7c5e426041d108  ./PFSV/Proyectos/Aritmética/División/Archivos para la división a1/conversión a2 a complemento a uno.txt
+69724d04e70119913d77f24843748d3d0f750f341a2293487a784d6b01fb560d  ./PFSV/Proyectos/Aritmética/División/Archivos para la división a1/conversión a2.txt
+bbe16ffccd5662180023e49f80ec000bbd1a7d98766e8c53acc63173ccca3c9a  ./PFSV/Proyectos/Aritmética/División/Archivos para la división a1/desplazamiento a1.txt
+8322531be0b9046e08ec8f5d68b04427556b967083e80c7e6ab4f63e729e202b  ./PFSV/Proyectos/Aritmética/División/Archivos para la división a1/expansión a1.txt
+5711454157b7586fbb0c407f10b40aa4a88a831c8c07f05c7e8c6497d22fe345  ./PFSV/Proyectos/Aritmética/División/Archivos para la división a1/suma a1 de 16 bits.txt
+663dbac1ea8ce8aa8ff8051e9df3f9f6338ee4bebf228b92ff5c383089e184bb  ./PFSV/Proyectos/Aritmética/División/División.doc
+16e20f2a3121df8b7bddd0d57a6ce486c4e3432e113dbb00b5d7703cc5ba3597  ./PFSV/Proyectos/Aritmética/División/división a1 en complemento a uno.txt
+3f7d3244a90817413afb298f96b23f65609d1dee37bef5cb534c77f52968027c  ./PFSV/Proyectos/Aritmética/División/división a1.txt
+69f2653b78bde7d71c295c78767dd84791bc5ab930d0c2f63bc8210f9ec2c174  ./PFSV/Proyectos/Aritmética/División/macros de la division a1.txt
+3f2a2b3016679c52f261c9189e2941062c35c187d974d5d4a6678ee15bc735ba  ./PFSV/Proyectos/Aritmética/División/pr_div.PIF
+e25cc558c09292f5faf77c6100f3c7acfbb23068df4436b03a3e45a3bbf561f3  ./PFSV/Proyectos/Aritmética/División/pr_div.c
+c5a75345d243ea7639207195fe23d71e4e4fd955c74136a39f3d1ba84e6b1e80  ./PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación a1/conversión a1 de complemento a uno.txt
+908f1567e72c4bd3159e585b7b94e9d6734686cc6a3780632e187ceea27fbf03  ./PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación a1/conversión a1_1.txt
+0fa306cda6c02cccbf6379fb898ced67198b0aa90ba15bd7b78ecc52308d8db7  ./PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación a1/conversión a2 a complemento a uno.txt
+2ea3500239f8eb4126a207bb3df92ef11815050c5142f536afaf5f526f15f7ac  ./PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación a1/conversión a2.txt
+4319f75b5c776b18daf2169a4419e65b53d1fa7b3e2eafcc8bdead461c6539f6  ./PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación a1/desplazamiento a1.txt
+2f50b346220e9db18dab2d1dcdd58adfafa83d8e70d1cf0b30da1c4f2a6ac9fd  ./PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación a1/expansión a1.txt
+b52bd22db39234a3ebdd3fe93f345f769970d8ed507edc5007ee73a9bc3df193  ./PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación a1/suma a1.txt
+d6cdb578eb5e8548d635f8fb0c063dfb2d98df3f9364e05a04c4aaea3c0a31d7  ./PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación a1/suma a2.txt
+8ea0cd25edfe6e382c26ad54e78f6d154f31598129e14708359a4651a27b0ea7  ./PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación a1/suma a3.txt
+5b1dda7fa395c34a2829797775b989eeb767ca1d39db4d7fb78e99e9e82e15ad  ./PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/conversión b1 de complemento a uno.txt
+5fe709bf9d92fb2aebc11363012ec9acdd9c17052f3c45cd4248580b16549d88  ./PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/conversión b1 final a complemento a uno.txt
+6f56778218391c6ff047638d9e2f6eefcccc841d6e155389021a1f35e4808fd5  ./PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/conversión b1 final.txt
+43ca0e390c2dfa30933193dc6941707dd2d56f2e5174c4dcb3e7ade92ec515f7  ./PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/conversión b1.txt
+859dd81df7007a0e6d41470183a8e3e08547cb79bcaaf75aa783891dfdf9ff2e  ./PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/copia_a_convertido en x3.txt
+313d381a47b20dc7fe578d2bb0111854c4314638193a6330e88273b3d0ea849a  ./PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/desplazamiento del multiplicador.txt
+0f07c766d0e4e43e1ce719242da8c7561136d297313f8aa017bad0eea0df80a2  ./PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/desplazamiento del multiplicando.txt
+331c2a8823339c74dc0d98d9feee0f1310fac0cbffd4cee1d348159a4b37b8ff  ./PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/expansión para la multiplicación b1_1.txt
+b92f8fad494ca17020ac207cf2e9a737d9e7599d7adf2235a1d238f6d1b1526b  ./PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/expansión para la multiplicación b1_2.txt
+e071e0857a49e531941246a07c5c89563d16dcc6e4d95bbe39e7c0467ca6d75c  ./PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/suma para la multiplicación b1_1.txt
+e61e966261c6066ee51cb550a9b33eae0c0f336adcdef797e2cf3be83a9285d3  ./PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/suma para la multiplicación b1_1_2.txt
+0cd9ae255f5eb8d80205b16bc52eed3e65e287ee0cec41f487ef939a91d3ae06  ./PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/suma para la multiplicación b1_2.txt
+6774447d6e566b7cfccb907c65dedf399d626d7ee910ad4a3dd4d109878291b2  ./PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/suma para la multiplicación b1_final.txt
+4a55ce081acc3a2fdb736bf98a6c2179da94652879d876d11dd3aa8dabe9e8f1  ./PFSV/Proyectos/Aritmética/Multiplicación/Archivos para la multiplicación b1/varios/incremento b1 final.txt
+32d12a790393ff372d3c7aede5e2b4c1f27d2dfc7734b9ba711a56b027c3db3f  ./PFSV/Proyectos/Aritmética/Multiplicación/Multiplicación Simple/ejemplo de multiplicacion 1.txt
+1e36d2cbec92c26047ea8b9c46390d6a260abf13a450d422ef02eae259b6d652  ./PFSV/Proyectos/Aritmética/Multiplicación/Multiplicación Simple/ejemplo de multiplicacion 2.txt
+02f62f333c80e0d861d16c09f897c9d9d1b2533959f683634b5498b443563316  ./PFSV/Proyectos/Aritmética/Multiplicación/Multiplicación Simple/macros de la multiplicacion 1.txt
+748ce4fa7118e2127d5c8252b073fde605547b7727f29e86e34150798ace58f0  ./PFSV/Proyectos/Aritmética/Multiplicación/Multiplicación Simple/macros de la multiplicacion 2.txt
+496648ae329d6b28983a0ead53764c42c594a42a91fa284ae89872db37b080ad  ./PFSV/Proyectos/Aritmética/Multiplicación/Multiplicación.doc
+a0a62180210b0c6e2e6e18c8745ca75450b86acca5f82eb95bc001f7e142216a  ./PFSV/Proyectos/Aritmética/Multiplicación/macros de la multiplicacion a1.txt
+606009be5138bf215aa0c6dd3e6b3db22f048073e72b400c153f6a01c72a5207  ./PFSV/Proyectos/Aritmética/Multiplicación/macros de la multiplicacion b1.txt
+5fb1eb5a92180b92991756b58d287dac3a291920b48295d94df5f2ac83dcc063  ./PFSV/Proyectos/Aritmética/Multiplicación/multiplicación a1 en complemento a uno.txt
+e8ec16f6398700a80ef025fbf49b82be8c8224efd2710a5b6c426b8c03f52b9e  ./PFSV/Proyectos/Aritmética/Multiplicación/multiplicación a1.txt
+fb4e44f288978932a9c9f3a1e17f603f72a85c3106b35abb63b6d43536c285a2  ./PFSV/Proyectos/Aritmética/Multiplicación/multiplicación a1_2.txt
+8353487baf21af860bb334d3b4c074c5a0a385c2c8054403e00e891efb1a5dea  ./PFSV/Proyectos/Aritmética/Multiplicación/multiplicación b1 en complemento a uno.txt
+c46db63bc988e39e3a9df987b4daf779e919e99a484125f5fbaaa4f7b0257076  ./PFSV/Proyectos/Aritmética/Multiplicación/multiplicación b1.txt
+4321277306d2ee9066db9769190c08a3a63dfb2210bce5d10d045bd14e0ec9fd  ./PFSV/Proyectos/Aritmética/Multiplicación/pr_mult.c
+c46db63bc988e39e3a9df987b4daf779e919e99a484125f5fbaaa4f7b0257076  ./PFSV/Proyectos/Aritmética/Multiplicación/varios/multiplicación b1_2.txt
+a84c52bb46be75b736803ba778c25d01c0bd4bc587fedf98be8e47b89b6d3245  ./PFSV/Proyectos/Aritmética/Resta/Resta.doc
+b7b36ed37c144ad78f945aa6412d973aab87a846e40f9a6066f1257288c05391  ./PFSV/Proyectos/Aritmética/Resta/macros de la resta 1.txt
+3aa702e0324741009bde0b5617e0f8861556d4b04d2fe7e59c6c998304d77ab5  ./PFSV/Proyectos/Aritmética/Resta/pr_resta.c
+216bc58de07a0626ab55a5e823692f57c5e56aaf9e2c275dd7a51980ffbe4c90  ./PFSV/Proyectos/Aritmética/Resta/resta en  compl a dos.txt
+a4aef80e6eccf93f6ab6e1d66c3a329167a6e20317c7c5f2142a328967cfb805  ./PFSV/Proyectos/Aritmética/Resta/resta en  compl a uno.txt
+1edea259e7d9765bc1e42cb982f5b8094b0ddb08f26690123aaa7a765647ee59  ./PFSV/Proyectos/Aritmética/Suma/Suma.doc
+bafebf015c928c2670b10a41fddcbdd7b97fa4dc61bcfec6e4a869e9d63183c2  ./PFSV/Proyectos/Aritmética/Suma/pr_suma.c
+b52bd22db39234a3ebdd3fe93f345f769970d8ed507edc5007ee73a9bc3df193  ./PFSV/Proyectos/Aritmética/Suma/suma a1.txt
+d6cdb578eb5e8548d635f8fb0c063dfb2d98df3f9364e05a04c4aaea3c0a31d7  ./PFSV/Proyectos/Aritmética/Suma/suma a2.txt
+8ea0cd25edfe6e382c26ad54e78f6d154f31598129e14708359a4651a27b0ea7  ./PFSV/Proyectos/Aritmética/Suma/suma a3.txt
+d6cdb578eb5e8548d635f8fb0c063dfb2d98df3f9364e05a04c4aaea3c0a31d7  ./PFSV/Proyectos/Aritmética/Suma/suma b1 final.txt
+994be2a980328ceb523f635a7b9fc38dc3ee2adf8c06d69cbf2da596c188a6c6  ./PFSV/Proyectos/Aritmética/Suma/suma en  compl a dos.txt
+5a9bb1c911f75ea9cd0247147366521f7911c8639ff95cd3114476cfa1e7d711  ./PFSV/Proyectos/Aritmética/Suma/suma en  compl a uno.txt
+feaac57fd2cda4733d6bd294d1106eeb49050f4aa134516acccff50fcc067edc  ./PFSV/Proyectos/Aritmética/Suma/suma en módulo.txt
+5032f34b756c8f16fb12e19b8928f632e3ad5383dfe564dba2a9b4c80f2c2a00  ./PFSV/Proyectos/Aritmética/Suma/varios/suma a1.txt
+dc73a1933cf8f98a5a05ec5a1ea95dcb6d39eb0e6239893ef43ebf693c723805  ./PFSV/Proyectos/Aritmética/Suma/varios/suma en  compl a dos 2.txt
+d543f753b8e3c051ebbc69b7bea0ee600fa80c90b2424069b137d68242214dba  ./PFSV/Proyectos/Aritmética/Suma/varios/suma en  compl a dos t2.txt
+7efc27d450f5733b11e7c5943d8b4a6d93a7ef6d627d1c87af0d8f7f564a89d2  ./PFSV/Proyectos/Aritmética/Suma/varios/suma en  compl a uno t2.txt
+d6b1b8c6d0879896f22d6c5bb3a1148ff3ba4407e255aa0363de319a84f08f66  ./PFSV/Proyectos/Comparación/comparación de números sin signo.doc
+31ddfee21473f8bfdab4682e7cf557ba7eca3b18e50563fb00e067c3e6e42ebe  ./PFSV/Proyectos/Comparación/comparación en complemento a dos.doc
+037f06264a8a2e34566b4e48e6af7ade0b33e1d38d8daec30912276ea502d615  ./PFSV/Proyectos/Comparación/comparación en complemento a uno.doc
+9474ee25b7bea3ca37363377123009578e7cf99252cd9396f61d0f357737eadb  ./PFSV/Proyectos/Comparación/comparación en signo y módulo.doc
+cd8f58e76eec1359f11a73e262836c3a0d0c7632bddcec4312a093afaf404ccc  ./PFSV/Proyectos/Comparación/igual en complemento a dos.txt
+6aec8ccd2749ebebf2848a42b9c165ad0cd12007b60ca2d6daa5233485806b30  ./PFSV/Proyectos/Comparación/igual en complemento a uno.txt
+d158f9c1dab4444a09c3edb8aff7ea96e2d389f3c4cf1fe34faf3bf03c2278e0  ./PFSV/Proyectos/Comparación/igual en signo y modulo.txt
+19f9b59b2e8468774155a21ec6d8a5ca5e64050fe74dab85fc898e332d607ef9  ./PFSV/Proyectos/Comparación/igual sin signo.txt
+dbdcf3051ffe6d11f770a9c43c7a7272d240a0ad5ad77d71a4ed669f6d9815dc  ./PFSV/Proyectos/Comparación/macros de la comparacion.txt
+4494ee2fc92f87d787559e1ec92c53f9a68ff165e3830d4c675be43c1bd1888a  ./PFSV/Proyectos/Comparación/mayor o igual en complemento a dos.txt
+98757b86c805674dc83d462e4321b872c13ca02030ddcf2b53d772045b5d1c1f  ./PFSV/Proyectos/Comparación/mayor o igual en complemento a uno.txt
+86076f32f10895a5e5bb6c9eba3320334cbd0decf6405b14f632ce34b8adc0dd  ./PFSV/Proyectos/Comparación/mayor o igual en signo y modulo.txt
+db5034f74fdc4de371ffffe79323305a1707fbbd67d74dd5117527bef7cf4d49  ./PFSV/Proyectos/Comparación/mayor o igual sin signo.txt
+c18739a11730553cf9f72fb9ed1aaf2049d73983b8ecb1fdcfdfbbb2ab2df05d  ./PFSV/Proyectos/Comparación/menor o igual en complemento a dos.txt
+5e74557ed7789f4a8bca5ab4cd343c0c289ef670963c5f74eab1e717e9e75ced  ./PFSV/Proyectos/Comparación/menor o igual en complemento a uno.txt
+f5fb5e07e0a9dcf8fcd8f77d026e51a4b842de6d00d6cbc352da6d6a708299f7  ./PFSV/Proyectos/Comparación/menor o igual en signo y modulo.txt
+50b8ce4b3498d6eb9fd9f05b93f18369d9c3b3a9ab3623554240c1ae28690a16  ./PFSV/Proyectos/Comparación/menor o igual sin signo.txt
+568c7bd04116d3b0b8ad44e36382e0ef3188e69657a71164d04274ddec5b0eb1  ./PFSV/Proyectos/Comparación/pr_igual.c
+aed2e331fd300974fcf7425ff695515129de510ccd5dc3bf9f734188db0f4dae  ./PFSV/Proyectos/Comparación/pr_mayor.c
+af76554db8682a4d470c74c452cb92612f25560d5411dc1374071633f61065ce  ./PFSV/Proyectos/Comparación/pr_menor.c
+0235a3a6b36adeed8d0452608985b8f90f73e6d4e6898c7f13ae4e0ddfbc2517  ./PFSV/Proyectos/Comparación/prueba igual c1.txt
+6d319c28ad8b3bb1f5d4c95124543754d679e93f074131278a403754d7bcb6b9  ./PFSV/Proyectos/Comparación/prueba.txt
+6dcc5c051c15bc6fb6868be712d17f4c260798f6b46105d3922012998a4148ee  ./PFSV/Proyectos/Comparación/varios/igualdad con saltos potencia de dos.txt
+eda13f6ddd47d6618c5658cdd53735778e5746a2071e99f2e25de8076d6b2816  ./PFSV/Proyectos/Comparación/varios/menor o igual.txt
+194d91aad2f6dae29fc2b43b264e78cfa82690eab9bfaabc6c4837c1d3289c0d  ./PFSV/Proyectos/Complemento/Complemento.doc
+cb6628ba9b3bfea8c50c858e5c4d34828dd8eef900f02c72ce1ba31f3e3252fb  ./PFSV/Proyectos/Complemento/en complemento a 1.txt
+a644d3d8de7f6df50f06bd0e565d0f22d933c11b21ed96ff09c1dbf2abe31271  ./PFSV/Proyectos/Complemento/en complemento a 2.txt
+8622a6bb46e245e3770115441c0d504f84c2da36b1f99e3879669278fa9b4c25  ./PFSV/Proyectos/Complemento/en signo y módulo.txt
+6ee90cc714ef004dd43be528594cf2c01a52c9d3eb547e0c6e8f1b8b9a88ebb3  ./PFSV/Proyectos/Complemento/pr_compl.c
+2b71d9d2bc07d8a9260dbcf55932625b671970c6a942b5e340979f84dcbb1cbc  ./PFSV/Proyectos/Conversión/Conversión.doc
+d84770a2063eb84853d6e1c973c87c61f2e712a2d0687c03f1aaaa6e61a39e1a  ./PFSV/Proyectos/Conversión/conversión a1.txt
+908f1567e72c4bd3159e585b7b94e9d6734686cc6a3780632e187ceea27fbf03  ./PFSV/Proyectos/Conversión/conversión a1_1.txt
+fb5ea2650e74273186ec81fb1008cf47e57c20957f61bc431f935a92150b7a59  ./PFSV/Proyectos/Conversión/conversión a2.txt
+43ca0e390c2dfa30933193dc6941707dd2d56f2e5174c4dcb3e7ade92ec515f7  ./PFSV/Proyectos/Conversión/conversión b1.txt
+3cd8f523890111e75db3aef236064d603df88118a429e5a3ef5ef3008a34b56e  ./PFSV/Proyectos/Conversión/de c_a_1 a c_a_2.txt
+3d34e29d8aca9a0fa855e08f27216337834a458f51af910d0d40107bdd90807a  ./PFSV/Proyectos/Conversión/de c_a_1 a s_y_m.txt
+51e0b7af0ac24c1e720e25fe1ca5261e3cd1601520d7e45a6c70ace7d1ec3ea0  ./PFSV/Proyectos/Conversión/de c_a_2 a c_a_1.txt
+789c5a9e0bc54890d84c122524f1ed33e27600c9851744815a8075da5e25458e  ./PFSV/Proyectos/Conversión/de c_a_2 a s_y_m.txt
+c0b17e4eb1eda2eea6e475abb963f1fcf4931e318bebda415c0795ad07aeb52e  ./PFSV/Proyectos/Conversión/de mod a s_y_m.txt
+d7238d28c8e62b3ba807ed6dfb0562e96b57a0e4e4458ea391dbf5b40d3149bf  ./PFSV/Proyectos/Conversión/de s_y_m a c_a_1.txt
+b614117f9e7f01cb8946fb45ab0b5c51f3b49fa6d8018dd416a5512beb3445a4  ./PFSV/Proyectos/Conversión/de s_y_m a c_a_2.txt
+d1e6bcdd3eb10f405b70dafde73a18fef29c8ecb2302acb9c5a17496b6f8b3e1  ./PFSV/Proyectos/Conversión/pr_c_a1.c
+32bbc0daeeba608f075fac0a99d7d1dba8e7f5c21c79a0b8189a6ae44dcd6ba3  ./PFSV/Proyectos/Conversión/pr_conv.c
+2cc4089fd3157d8160fcfd27ab3d23507061b57551a9eabee0f6099b9171ad15  ./PFSV/Proyectos/Desplazamiento/Desplazamiento.doc
+c8a7be3c33219c46fb6fe2cca7d6ec57f9fe0f8af8ae1827a87cf53a9398822b  ./PFSV/Proyectos/Desplazamiento/d_1b_der.c
+f728f962d42392851911ab5412c42784e6e0517cab5b94af118fcd4232eba1b7  ./PFSV/Proyectos/Desplazamiento/d_1b_iz.c
+961661d1e6957cf30442920d444efc70ff29c65da08b444f08d4444cf1758dc7  ./PFSV/Proyectos/Desplazamiento/desp a la derecha 1 bit.txt
+3f67e6cedd96237c84c892f264ee59a7cc0d0b65fa652b066ff7b6c154c1e2fa  ./PFSV/Proyectos/Desplazamiento/desp a la derecha 2 bits 1 aux pot 2.txt
+1c471757e63ca7df0d5456f6c0fca12a2e923c23dad07c95fb132dfdef5963ae  ./PFSV/Proyectos/Desplazamiento/desp a la derecha 2 bits con aux.txt
+a1d80ad4f280c0e17dd387142e175c2e97cb44bed5a07a94c520e84ecccbc474  ./PFSV/Proyectos/Desplazamiento/desp a la derecha 2 bits sin aux.txt
+785ea0e97ddb610157fefe3f7a8ac09b9d955cde765c93182ce98fbb0165c4c3  ./PFSV/Proyectos/Desplazamiento/desp a la izquierda 1 bit.txt
+c956d4208782da3bf14a8402b45a29df81ecd12444b03c3859488de6c9648923  ./PFSV/Proyectos/Desplazamiento/desp para la multiplicación.txt
+4319f75b5c776b18daf2169a4419e65b53d1fa7b3e2eafcc8bdead461c6539f6  ./PFSV/Proyectos/Desplazamiento/desplazamiento a1.txt
+a9d0c1c4f4711372c3c5653ee429bbeeb40b3e17ef0aa68092d5cb70a2884192  ./PFSV/Proyectos/Desplazamiento/varios/despl a la derecha 1 bit.txt
+4112d233c82b91847a24d3dd8804f7010981abc06da26d379f1ac0c369e7392a  ./PFSV/Proyectos/Distribución/Distribución.doc
+21f461be33ea948fc82323585d41fe68533b6e16dcc16bcae885cc865414f1f5  ./PFSV/Proyectos/Distribución/distribución de 8 bits.txt
+64554a0acb5491477e937aea2df6fe0574d3486151d04b3144a1a340a3242b04  ./PFSV/Proyectos/Expansión/Expansión.doc
+2f50b346220e9db18dab2d1dcdd58adfafa83d8e70d1cf0b30da1c4f2a6ac9fd  ./PFSV/Proyectos/Expansión/expansión a1.txt
+e054e05a2b91b895891077c07388763056503a9c051da5ea131c8e4053c4d7eb  ./PFSV/Proyectos/Expansión/expansión potencia de 2.txt
+7b667a353e4bc14c6d3ac40cd11459239f007c9bc93fb26bab30f9e599737a64  ./PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/RaÍz Cuadrada.doc
+798c1a009079b4ee9c49648fbc462e5dbc857dc882a46258e04fc015fef55672  ./PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/archivos para la radicación/desplazamiento 1.txt
+5db4b081c8eafa3f0d2174aae3a9af064b41872348ea92847e0a381322606f0c  ./PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/archivos para la radicación/desplazamiento 2.txt
+d9c619a373902eb6915660a8abfa034eb66d339803d8f0f73dfb1969b909b497  ./PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/archivos para la radicación/escribe cero.txt
+fb8d63c11914671453ced5e83a7a54499f4a15b32c0063cdd976cd59d6c78c67  ./PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/archivos para la radicación/escribe uno condicional.txt
+514bf92b2d9380dccf7305328eb9950f277b1f5e12542327b9fce7004ff2f0c6  ./PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/archivos para la radicación/escribe uno.txt
+b91178aee7cb25d2fb42a177bea470fec473a5df32798b4e16d40d026ddd1ad2  ./PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/archivos para la radicación/expansión.txt
+a071afa46d5feb59aaa6d52b67861b3fbe5dc4d3f15272cc5bb42e067a9a6a76  ./PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/archivos para la radicación/menor o igual sin signo.txt
+a658be09c1e54e47f92f5f18c7d8eab852df711c608e866c58db8550bcf7ba56  ./PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/archivos para la radicación/suma de 16 bits.txt
+1cc94281fa04f55688b1687638610438d95e222734f2b92c7af45f27f761c46a  ./PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/macros de la raiz cuadrada.txt
+c921bc8c25f5f47d4ba68733f24e1c85904b5e1774e5895eba5f25a09f210769  ./PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/pr_raiz.c
+e056f03fe0ca2e91d89d6621d52692086306d89e41fd0c253c68c170ad38fc28  ./PFSV/Proyectos/Funciones Matemáticas/RaÍz Cuadrada/raíz cuadrada.txt
+f089df9871fdb61773bfacad0fa27abe15615e3c4d7a5e42214647ffe933e39d  ./PFSV/Proyectos/Incremento/Incremento  eficiencia.doc
+46a54f3dadfead7f6c3af64f6252a438f96cf7dec6ec3f7a7cd126321c3e8860  ./PFSV/Proyectos/Incremento/Incremento.doc
+8db2ef74c577c376d8ca61103a9927f77fe8b7ad738cf324e4893a8b4a49507f  ./PFSV/Proyectos/Incremento/VARIOS/__incremento 7.txt
+ad6b1965ec096166c1af6fb7b8ec1456875a54edfc862848a04e268b43d1c69f  ./PFSV/Proyectos/Incremento/VARIOS/incremento 2.txt
+9e244b9950d74f4ee5c5615284d3829da8106034cedc5b483ca15a69321ce7ef  ./PFSV/Proyectos/Incremento/VARIOS/incremento 3.txt
+96e2260deb88252f4648d7bb72403ba53cdec0a4103223583684e5f3fe015e4d  ./PFSV/Proyectos/Incremento/VARIOS/incremento 4.txt
+00a4ec599d46ae3161427eac73f1758b5aeb145a015525b05859b7485e762122  ./PFSV/Proyectos/Incremento/VARIOS/incremento 5.txt
+113f5b488cd9add9afac296a78819531ff420c065ff6b7fcb35525fa14bed2b3  ./PFSV/Proyectos/Incremento/VARIOS/incremento 6.txt
+3bc55a7da1caa421d9700f58e7f31340c1b511b62d9792cd40fa1290f1f7b060  ./PFSV/Proyectos/Incremento/VARIOS/incremento 7.txt
+e82c7f56bfb02e47777c4df79832263b4ccd2d3bd56757ad49958f608b3719ed  ./PFSV/Proyectos/Incremento/VARIOS/incremento 8.txt
+9722dd18eaad8e67d2f24f1ea93d1128c7b0e8bdba63bb35b51720fb3a1941f4  ./PFSV/Proyectos/Incremento/decremento con saltos potencia de dos 2.txt
+2e0086399faa5d25d9a3369f8a6c841df621a5483e22845d3a638f47ff7e6885  ./PFSV/Proyectos/Incremento/decremento con saltos potencia de dos.txt
+1e2ef0c3cb99009238f0c21912afa46ab322d8b77e565c2cad07a7393fa81bcf  ./PFSV/Proyectos/Incremento/decremento de dos bits.txt
+cf63e8658f1746066f0216ef97ea6f312db64431aa8e77d7182c3588ee6c925d  ./PFSV/Proyectos/Incremento/decremento de dos instrucciones.txt
+85722e9fdfb7b5fd2a73f8523601f9cc9ad4c6dc23019e53f8cf33afa6440f5e  ./PFSV/Proyectos/Incremento/decremento de una instruccion.txt
+60db68e50c74ef248338539973f97ca3a9c114a5cff1bb56f6ead4820908c3b8  ./PFSV/Proyectos/Incremento/incremento con saltos potencia de dos.txt
+6b3b620f56cf6e1d6c10b4287d9c399c7549b2da72a3d9dc9a2924c71261dfd6  ./PFSV/Proyectos/Incremento/incremento de dos bits.txt
+0e716ce18f0c1e19fb7024f1b6148bc02c0ee1a685c18aed1befdca149c55c7c  ./PFSV/Proyectos/Incremento/incremento de dos instrucciones.txt
+1934603cfbe061928d7763adbed52d81ee99ba5cfa9cbd11e5b6c5c208abb9eb  ./PFSV/Proyectos/Incremento/incremento de una instruccion.txt
+958d22f63b72ae1d5a9806ce62ae750e7719a1fbaae9b92d3386b206592877a1  ./PFSV/Proyectos/Operaciones Simples/And.doc
+c476f394e79fe93090d809726001c81a8a8d56bb5b89b7bbe020b64f9fd974d1  ./PFSV/Proyectos/Operaciones Simples/Borrar.doc
+8befa7e2d1fadef70961088294a76cc959d792b0e547c00ec3d3224275981a0a  ./PFSV/Proyectos/Operaciones Simples/Copiar.doc
+95026eebb33338273b854f53f85d48ed9c086b69cb9a96dd0362fb6f2b72cee7  ./PFSV/Proyectos/Operaciones Simples/Escribir.doc
+8eaa516d4c0aec3f8dce40979d64631704458772c91debac43b474917198743c  ./PFSV/Proyectos/Operaciones Simples/Nand.doc
+547ffed2c8a9770b14a4ca5e4b2c8aa29625caff909f38e5c8c927d6a4af5f4d  ./PFSV/Proyectos/Operaciones Simples/Nor.doc
+6153b4c231760da02b29e265864860ab208b7103d81fca6951b3720412f7e491  ./PFSV/Proyectos/Operaciones Simples/Not.doc
+98190e085d023452e768988d3dd3f90441ae9e4e04cb15f7ba9a4f414095f4bb  ./PFSV/Proyectos/Operaciones Simples/Or.doc
+2d455d62d451050988cb872432c76fcbd80b04722e84b888139584b89882e6e7  ./PFSV/Proyectos/Operaciones Simples/Suma de un bit.doc
+5b4f563a30c8df399ca223699aa7c50d323f2627b18125ff6de77b033f9395d4  ./PFSV/Proyectos/Operaciones Simples/Xnor.doc
+d567694df1ba0901ffa30c0155b67bb9980fb615e133ac0b44a1d70db142e77e  ./PFSV/Proyectos/Operaciones Simples/Xor.doc
+65dc921a8e455ed6309a8d55b965b6abda36bb3fcf2cad86bd4709891fa1edfe  ./PFSV/Proyectos/Operaciones Simples/and.txt
+6d2b306e3543736d999f26b756db57f106a33a59fa1d2800ffc8ff8d38efdbd7  ./PFSV/Proyectos/Operaciones Simples/borrar.txt
+540c357778a122bec772a07cd41b9ce67c2af73071b7103b8533d6c2c392f993  ./PFSV/Proyectos/Operaciones Simples/copiar.txt
+7b2478fff33c8e9291e8bd724ed50647588bffed2fbe0a29800df4058b3be9c9  ./PFSV/Proyectos/Operaciones Simples/escribir.txt
+dddfbd6751e59ef46c404d4ce3b67b8d368f18db06675fa34c51226d59f987ea  ./PFSV/Proyectos/Operaciones Simples/nand.txt
+b1ba0a58fcf504f341f54300e32c8e28f8efce6b79a9b5512aadff83f9c72194  ./PFSV/Proyectos/Operaciones Simples/nor.txt
+00a9f79f6d88de3806cf748ef772f5afc1329d569176cd9d36318394907e0921  ./PFSV/Proyectos/Operaciones Simples/not.txt
+b04483160ba644a5d74165929e7a24b9de55fc1e29153d99a68e5a710e739d8b  ./PFSV/Proyectos/Operaciones Simples/or.txt
+ea80e62f3d3f2e6d6db7c2bbe095385114b8a01ce5a4fc2114455deb04f7d20e  ./PFSV/Proyectos/Operaciones Simples/suma de un bit.txt
+786e3e9948c3936f3470652dd51b61129b77e57f62b9af34d0c0b63e16f6aaee  ./PFSV/Proyectos/Operaciones Simples/xnor.txt
+3430a5745a57dd208722eec392ecc19de7ad71826ae3758cb42c440be2f789ec  ./PFSV/Proyectos/Operaciones Simples/xor.txt
+41a6de9332c5c01278f8f53da74c8d6e6c8b0ebbdbabbfafc4d728471d14858f  ./PFSV/Proyectos/entrada_y_salida/entrada y salida.doc
+748c5a8bd78ff0a79e93945b9fe14e65a9a972421bf60c736dc93ad0d6b722ea  ./PFSV/Proyectos/entrada_y_salida/entrada.txt
+65dc921a8e455ed6309a8d55b965b6abda36bb3fcf2cad86bd4709891fa1edfe  ./PFSV/Proyectos/entrada_y_salida/salida.txt
+b7d95a368bc82613d1d9a2e5c68084a6d6b546daf419f308138abf4872d1e93d  ./PFSV/punto_fijo.txt
+a860504199714ad39efc2666d35fb293d6899b6ec106370df5a8868c8402949a  ./PROCEDENCIA.md
+9ad12ce8d458245b40e7489899f2c14709b5187ce867dcace7e058c2844e422e  ./sis_con_obj/CreaSistema/Correccion_01.cpp
+418fc79ecdf58fb1aa5ab3b831314b7310ffaf218c903abbfdff57fcd97c1f90  ./sis_con_obj/CreaSistema/Pruebas/objetoVar/main_maps.cpp
+02feec7afe63a5ef7a22ed61999b22b3ad4c61437c46d763326d08ccea11dc84  ./sis_con_obj/CreaSistema/Pruebas/pi/main_calcula_el_pi.cpp
+cebb89d18af9f9277774b7aeb57e22cffdd83ce0ad8667c9536f58aea06b5393  ./sis_con_obj/CreaSistema/Pruebas/pi2/Calcula_el_PI_private.h
+55553342b2d13787db036783ec929035eb290e96e411a1eb6fc46db1129ba85d  ./sis_con_obj/CreaSistema/Pruebas/pi2/_spampa.h
+aa7b5fea09a2e089df726faa94783eb8c4f17b65bc088f91233f861802a825c2  ./sis_con_obj/CreaSistema/Pruebas/pi2/_spampa_def.h
+c352fe95105e62708f3e5b6b8aba7222c681db7acd94d7a72e711535148dd547  ./sis_con_obj/CreaSistema/Pruebas/pi2/_spampap.h
+23b0f67227eff5b2b541bbead996a37f6fffe3f6828cc3c782a22f6085c5f58a  ./sis_con_obj/CreaSistema/Pruebas/pi2/main_calcula_el_pi.cpp
+eb298006594e613e75c3d277d9a4b42ac090b3c77fa03c6a06776aa29a85e142  ./sis_con_obj/CreaSistema/Pruebas/pi2/spampa_def.h
+b721d9188725f7f20a20e51fc7303638f14d3662124de5cdf310dbdb26dca85f  ./sis_con_obj/CreaSistema/creaCambios/Cambios propuestos.txt
+dd81d4c6bc2b3a425edd9bb7505adc3da163607542e989ce02fec2eab77ccc82  ./sis_con_obj/CreaSistema/creaCambios/main_maps.cpp
+6612b8a3fba8c4c71bd2b59fc6defac6d97e75aa5941eb9334386b98760cce17  ./sis_con_obj/CreaSistema/main_maps.cpp
+4729b9c99973b3ca3b4b4a1e542b8a2a99d3503437409dfc6c4344181c3f63f8  ./sis_con_obj/CreaSistema/main_maps01.cpp
+630abb97fb99051a3b176d2dcc620535d80567b40b35b9dbef693173b427045a  ./sis_con_obj/CreaSistema/mapcont1.c
+1a73f8a312aeb6235638a4612170dea2c1a175b32335a5c4eaac69df56092749  ./sis_con_obj/CreaSistema/variableDoble/main_variable_doble.cpp
+cebb89d18af9f9277774b7aeb57e22cffdd83ce0ad8667c9536f58aea06b5393  ./sis_con_obj/Proyectos/Cálculo del Pi/Calcula_el_PI_private.h
+ea8a11965599cdf6218fccbfc43a73592650151456afce4edc9a20ca6cf1dac2  ./sis_con_obj/Proyectos/Cálculo del Pi/main_calcula_el_pi.cpp
+f28e71dc2d5ac86fa6e3162a3d0a3147f0d10f41d4ed258a2009818960d40fcc  ./sis_con_obj/Proyectos/Decimal codificado en binario/dcb_private.h
+b6a78105f22ca2e776da24c8501bc5009bb6d2b7bf49d3920efca9b6bc72611d  ./sis_con_obj/Proyectos/Decimal codificado en binario/main_dcb.cpp
+91cc07d15e666156e3e52858e5435933cb9e8b0e1564572746c1a2071f2df0d4  ./sis_con_obj/Proyectos/Factorial/Factorial_private.h
+2d6aa83dd5662b2faace17767a88952d938f1d47a56903bd29733411e5e679b1  ./sis_con_obj/Proyectos/Factorial/main_factorial.cpp
+59756bbccb6119c15def7ce0c649506d18df52c82dee2aacd114779bc7ac7a9d  ./sis_con_obj/Proyectos/Programas_del_prototipo/16 celdas/Pruebas/Main_procesos.cpp
+e73131d2fa3c030d180ce33a265b55b780cc1e96defd8dc266fc44d2034ff9a5  ./sis_con_obj/Proyectos/Programas_del_prototipo/64 celdas/Pruebas/Main_procesos.cpp
+740fa60a1476ee143ff115a6197babbb1e91f7b6cac7a71399794142c332c781  ./sis_con_obj/Proyectos/Programas_del_prototipo/HolaMundo/HolaMundo.cpp
+e2277ea7fbd46e213905c0a3c339e90b83a96413e4a63b168e6bc37b7feb2d97  ./sis_con_obj/Proyectos/Programas_del_prototipo/Pruebas/Main_procesos.cpp
+06f7826c2862d184a49e3672c0aa6097b11e7771a4bf613ec37941236c1a8e20  ./sis_con_obj/Proyectos/Programas_del_prototipo/driver_para_el_prototipo/cambios en la simulacion.doc
+4905473ad8e1bd2ba9373582b8cb0887ae20f5903f787709195399dbc4372bc5  ./sis_con_obj/Proyectos/Programas_del_prototipo/especificaciones hardware del prototipo.doc
+a6e4ffa72ed03ad7a6209f94c0b7486fa81d76c6d6f4cc74c94e9884b66f60cd  ./sis_con_obj/Proyectos/Sucesión de Fibonacci/Fibonacci_private.h
+ea07d35da2473d6fdd26944ff91a07f85f49890f52a8522b977c4c3fb1f9bf2a  ./sis_con_obj/Proyectos/Sucesión de Fibonacci/main_Fibonacci.cpp
+6d7e855a31bf90041da669ca4f858a0f725064f43d0b1edc9a38f318eb83e570  ./sis_con_obj/Proyectos/logaritmo/logaritmo_private.h
+e0c473f811a695d55fec703a2dbc718905d4012874d7f847dc85d46e5ac88cd2  ./sis_con_obj/Proyectos/logaritmo/main_logaritmo_base2.cpp
+8bb56e54ded45a334b3f9392648ee5e9961071c484ed7ffc46cba352628216f3  ./sis_con_obj/Pruebas/HolaMundo/HolaMundo.cpp
+5ac74e59e72786ea5fdcab589b014ad6109275b5eaa5eaf87a33166f5f366a19  ./sis_con_obj/Pruebas/HolaMundo/Hola_Mundo_private.h
+13b06b556dde487828c88b3e5915f0311dda85cbc250f24874b38f0041304bbf  ./sis_con_obj/Pruebas/Multidimensional/Multidimensional_private.h
+728ca92e62a44471a58ca309d6d86ed6a5cd6349de0cb7d0fa514da970ab32b4  ./sis_con_obj/Pruebas/Multidimensional/main_multi.cpp
+9466c6be66dd7e0e743b5568d61f3cb48e0bdef8901bffe58acd13d1c8591d07  ./sis_con_obj/Pruebas/Multidimensional2/Multidimensional2_private.h
+04e3783ee00da2b106a2805d672a03ab24deceac2caaca4db02b91bb45e3d5ac  ./sis_con_obj/Pruebas/Multidimensional2/main_multi2.cpp
+cec82eccfae679f56fd6ac08e1ce1ad42c6a58b5d26153a5cd0278a07a98d25b  ./sis_con_obj/Pruebas/Nueva carpeta/prueba_pot_y_log_private.h
+72813ded817c7ccf46382bc48f973bbba56103d05b79158d849bf989fa403a53  ./sis_con_obj/Pruebas/Potencia y logaritmo/main_potencia_y_log.cpp
+cec82eccfae679f56fd6ac08e1ce1ad42c6a58b5d26153a5cd0278a07a98d25b  ./sis_con_obj/Pruebas/Potencia y logaritmo/prueba_pot_y_log_private.h
+4bd23e0e8fd153a8fed92b56b9cef4ca3047a088172191358759fde439c5b729  ./sis_con_obj/Pruebas/Precision/Multiplicacion/main_mult.cpp
+5571af8d70efd3bdb56eea51887ecc352b68d7fdb2b71300c8d4f429a286fd98  ./sis_con_obj/Pruebas/Precision/Multiplicacion/mult_private.h
+c258bc702e6036c53dec3b3c2b5441eebf8d9308799696995e11216a34e443aa  ./sis_con_obj/Pruebas/Precision/de que se trata.txt
+abc49113898ccedb05e81246273cc852868f2006d469c7c0e99f3c3958b95c81  ./sis_con_obj/Pruebas/Prueba Metodos1/main_prueba_m.cpp
+8cc97fe284893e38a275e5ebab817dff9b52ec564c0e8f5071d5b9d81ef2ccd4  ./sis_con_obj/Pruebas/Prueba Metodos1/prueba_metodos_private.h
+ad83038fb8cd8b81e97391d9ecdecc5d5f6354f23c0587e127bbbd1fec9deee9  ./sis_con_obj/Pruebas/Variable sin aux/main_var_sin_aux.cpp
+05c0217be4300844109fe2ae7c9517e3e538d240295d1cc240a881baa65adbf7  ./sis_con_obj/Pruebas/Variable sin aux/main_var_sin_aux01.cpp
+44675f5f1e1f693ba6d1a23cb4ad85b35c7aeaa43106fafed564d71f4dff3e84  ./sis_con_obj/Pruebas/Variable sin aux/main_var_sin_aux02.cpp
+500ee325821ae05360981bd978742d4c15cd7d08c2f59cbfbb3035bad8aa81a6  ./sis_con_obj/Pruebas/Variable sin aux/var_private.h

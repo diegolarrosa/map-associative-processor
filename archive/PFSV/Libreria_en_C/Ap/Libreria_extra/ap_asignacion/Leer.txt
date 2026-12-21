@@ -1,0 +1,7 @@
+CREA FUNCIONES PARA LA ASIGNACIÓN DE NÚMEROS
+
+El programa principal es: "p_ap15_x.c"
+Contiene un programa para probar las funciones de asignación
+
+Librería: mapadm.c, mapadm.h, mapfap.c, mapfap.h, maputil.c, maputil.h, f_pfsv.c, 
+map2.c, cmap_01.h, stdio.h

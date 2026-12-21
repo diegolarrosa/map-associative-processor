@@ -1,0 +1,164 @@
+# macros PARA LA MULTIPLICACIÓN 1
+
+DECIMAL
+
+VERIFICA_CONFIGURACION NOMBRE_DE_SISTEMA_MAP Sistema_1
+
+VERIFICA_CONFIGURACION CANTIDAD_DE_PARAMETROS_DE_INSTRUCCION_MAP == 6
+
+VERIFICA_CONFIGURACION CANTIDAD_DE_BITS_MAP >= 8
+
+VERIFICA_CONFIGURACION CANTIDAD_DE_SALTOS_MAP >= 1
+VERIFICA_CONFIGURACION SALTO1_MAP == 1
+
+EXADECIMAL
+
+COMIENZO_DE_MACRO BORRA_2_5
+
+EXADECIMAL
+
+      0       0         0         0         7         0
+      1       0         0        12         7         0
+
+FIN_DE_MACRO
+
+COMIENZO_DE_MACRO BORRA_3_4
+
+EXADECIMAL
+
+      0       0         0         0         3         4
+      1       0         0         c         3         4
+
+FIN_DE_MACRO
+
+
+COMIENZO_DE_MACRO COPIA_B_EN_S
+
+EXADECIMAL
+
+      0       0         1         1         3         0
+      1       0         2         2         3         0
+
+FIN_DE_MACRO
+
+
+COMIENZO_DE_MACRO EXPANDE_S_1_EN_X3
+
+EXADECIMAL
+
+      0       0         0         0         3         4
+      1       0         0        10         3         4
+      0       0         2         2         0         0
+      6       0         0         0         0         1
+      6       0         0         0         0         2
+      6       0         0         0         0         3
+      7       0        10        10         0         4
+      7       0        10        10         0         5
+      7       0        10        10         0         6
+      7       0        10        10         0         7
+
+FIN_DE_MACRO
+
+
+COMIENZO_DE_MACRO SI_X3_ES_1_COPIA_A_EN_S
+
+EXADECIMAL
+
+      0       0        10        10         3         4
+      1       0         0         2         3         4
+      0       0        11        11         3         4
+      1       0         2         2         3         4
+
+FIN_DE_MACRO
+
+
+COMIENZO_DE_MACRO DESPLAZA_S_A_LA_DERECHA
+
+EXADECIMAL
+
+      0       0         0         0         7         1
+      1       0         0        10         7         1
+      0       0         2         2         6         0
+      3       0        10        10         6         1
+      0       0         2         2         6         1
+      3       0        10        10         6         0
+      0       0         0         0         7         0
+      1       0         0         2         7         0
+      0       0        10        10         7         0
+      1       0         2         2         7         0
+
+FIN_DE_MACRO
+
+
+COMIENZO_DE_MACRO BORRAR_S_8
+
+EXADECIMAL
+
+      0       0         0         0         0         7
+      1       0         0         2         0         7
+
+FIN_DE_MACRO
+
+
+COMIENZO_DE_MACRO SUMA_A_Y_S5_A_S8
+
+EXADECIMAL
+
+      4       0         0         0         3         4
+      5       0         0        1c         3         4
+      4       0         1         3         3         4
+      5       0        14        1c         3         4
+      4       0         2         3         3         4
+      5       0        14        1c         3         4
+      4       0         3         3         3         4
+      5       0         8         c         3         4
+
+      6       0         0         4         2         5
+      5       0         4         4         2         5
+      6       0        10        10         2         5
+      5       0         8         c         2         5
+
+      4       0         8         8         0         5
+      6       0         0         4         0         6
+      5       0         c         c         0         6
+      6       0         4         c         0         6
+      5       0         8         c         0         6
+
+
+      6       0         0         4         0         7
+      5       0         4         4         0         7
+      6       0        10        10         0         7
+      5       0         8         c         0         7
+
+FIN_DE_MACRO
+
+COMIENZO_DE_MACRO SI_X3_ES_1_COPIA_X1_EN_S
+
+EXADECIMAL
+
+      0       0        10        10         3         4
+      1       0         0         2         3         4
+      0       0        14        14         3         4
+      1       0         2         2         3         4
+
+FIN_DE_MACRO
+
+COMIENZO_DE_MACRO COPIA_X2_4_EN_S_8
+
+EXADECIMAL
+
+      0       0         0         0         0         7
+      1       0         0         2         0         7
+      0       0         8         8         0         7
+      1       0         2         2         0         7
+
+FIN_DE_MACRO
+
+COMIENZO_DE_MACRO SI_X3_8_ES_1_BORRA_X2_4
+
+EXADECIMAL
+
+      0       0         0        10         0         7
+      1       0         0         8         0         7
+
+FIN_DE_MACRO
