@@ -21,20 +21,27 @@ Blackwell already exceeds it in installed power), and it can be rented by the ho
 
 **BitNet b1.58 2B4T** (Microsoft, April 2025, open weights): 2 billion parameters, each −1, 0 or +1, trained on 4
 trillion tokens. Small enough to run on a laptop: the kind of model of on-device AI. On the H100 it runs with
-Microsoft's official BitNet kernel (2-bit weights): the model authors' own program, the most GPU-favorable way to run
-it. **What MAP computes:** the model's matrices exactly (proven on hardware, section 5); attention approximately.
+Microsoft's official BitNet kernel (2-bit weights): the model authors' official, public kernel. It uses about 15 % of
+the card's bandwidth, so the table also shows the H100's **floor**, the least it would spend with a perfect program.
+**What MAP computes:** the model's matrices exactly (proven on hardware, section 5); attention and the choice of the
+next word approximately, together with the host computer. MAP's figures include the host's work.
 
 | | MAP (simulated) | H100 (measured) | |
 |---|---:|---:|---|
 | energy per token, one user | 5.7 – 6.9 mJ (at 4,096 context; almost flat with context) | 590 mJ at 512 context, 660 mJ at 2,048; 750 mJ at 4,096, extrapolated | **about 100× less** (96 to 131)¹ |
+| the same, against the floor | 5.7 – 6.9 mJ | 81 – 279 mJ: the H100's floor² | **12 to 49× less** |
 | tokens per second, one user | about 2,500 (399 µs per token, counted) | about 382 | **about 6× faster** |
-| many users batched | 5.7 – 6.9 mJ | 10 – 34 mJ: the floor of any GPU² | **1.5 to 6× less** |
+| many users batched | 5.7 – 6.9 mJ | 10 – 34 mJ: the H100's floor² | **1.5 to 6× less** |
 
 ¹ Always at the same context. At 2,048 (the longest measured on the H100): 660 / 5.7 – 6.9 = 96 to 116 (MAP at 2,048
 spends the same or less than at 4,096). At 4,096, extrapolated on the H100: 109 to 131.
-² The energy per byte measured in batch on the H100 (0.35 – 0.41 nJ), applied to the data each conversation must read;
-with datasheet energy, 10 – 19 mJ. Measured: 64 users batched, 161 mJ per token (23 to 28× MAP), with our own engine,
-not optimized for servers; an optimized one would spend less, so the floor is used, the most GPU-favorable figure.
+² The floor: a perfect program doing the same approximate computation as MAP (the same quality), which only fetches
+what it needs from memory, at the energy per byte measured in batch on the H100 (0.35 – 0.41 nJ) and at datasheet
+energy (0.12 – 0.21), plus 1 – 3 mJ of compute. One user: about 670 MB per token (the weights and the conversation).
+Batched: about 76 MB, because the weights are shared and each conversation's data is not. With full (exact) attention
+the batched floor rises to 41 – 140 mJ. Measured: 64 users batched, 148 – 161 mJ per token (21 to 28× MAP), with our
+own engine, not optimized for servers. It is the H100's floor: a GPU whose memory spends less per bit would have a
+lower one.
 
 ![Energy per token](results/ia_energia_en.png)
 

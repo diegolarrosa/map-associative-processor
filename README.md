@@ -24,8 +24,9 @@ and what none of it shows. In Spanish: [`es/INFORME.md`](es/INFORME.md).
 | | MAP (simulated, 3 nm) | NVIDIA H100 (measured) |
 |---|---:|---:|
 | language model (BitNet b1.58 2B), one user: energy per token | **5.7 – 6.9 mJ** | 590 – 660 mJ |
+| the same, against the H100's floor (a perfect program) | **5.7 – 6.9 mJ** | 81 – 279 mJ (calculated) |
 | the same: tokens per second | **~2,500** | ~380 |
-| the same, many users batched: energy per token | **5.7 – 6.9 mJ** | 10 – 34 mJ (the floor of any GPU) |
+| the same, many users batched: energy per token | **5.7 – 6.9 mJ** | 10 – 34 mJ (the H100's floor) |
 | nearest neighbours among 1 M vectors (SIFT1M): latency of one query | **2 µs** | 0.3 ms |
 | the same: energy per query, the GPU batching 10,000 | **10.0 – 13.4 µJ** | 197 – 205 µJ |
 
