@@ -50,8 +50,9 @@ lower one.
   the weights; there MAP wins by 1.5 to 6×.
 - **The H100 is not the competitor on a device.** MAP has not yet been measured against phone accelerators, nor against
   a laptop CPU running Microsoft's bitnet.cpp. That measurement is next.
-- **How much chip it takes:** the whole of BitNet takes about 300 mm² of cells at 3 nm (296 in the simulator), a large
-  chip (the H100 is 814 mm²): it fits a computer, a car or a server; a phone would need a smaller model.
+- **How much chip it takes:** all of BitNet's weights and the memory of a 4,096-token conversation take about 300 mm²
+  of cells at 3 nm (296 in the simulator), a large chip (the H100 is 814 mm²); the full-precision output layer stays in
+  the host's memory, which reads only what it needs: it fits a computer, a car or a server; a phone would need a smaller model.
 - Quality with approximate attention, measured on WikiText (Wikipedia articles, 4,096 context): loss rises 0.6 % on average (1.7 % over the last
   1,000 tokens), and the top token matches the exact model's in 93 % of positions. Longer conversations: not measured.
 
