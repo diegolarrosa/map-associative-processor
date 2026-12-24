@@ -137,4 +137,4 @@ hardware description is not in this repository.
 ## 6. What is not in this repository
 
 The language-model and search experiments, the FPGA prototype, the energy model's code and the GPU measurement scripts
-run in a private lab. Their detail is available to evaluators under a non-disclosure agreement: **map.processor.contacto@gmail.com**.
+run in a private lab. Their detail is available to evaluators under a non-disclosure agreement: **contact@associativeprocessor.com**.

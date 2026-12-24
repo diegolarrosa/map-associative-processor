@@ -42,7 +42,7 @@ available to evaluators under a non-disclosure agreement. What is here reproduce
 arithmetic.
 
 **Investor report:** [English](docs/report/INVESTOR-REPORT_en.pdf) · [castellano](docs/report/INFORME-INVERSORES_es.pdf).
-**Investors and hardware partners:** map.processor.contacto@gmail.com
+**Investors and hardware partners:** contact@associativeprocessor.com
 
 ---
 
