@@ -48,8 +48,10 @@ lower one.
 **What it does not show**
 - **The large advantage is serving one user.** In a data center the GPU batches requests and spreads the cost of reading
   the weights; there MAP wins by 1.5 to 6×.
-- **The H100 is not the competitor on a device.** MAP has not yet been measured against phone accelerators, nor against
-  a laptop CPU running Microsoft's bitnet.cpp. That measurement is next.
+- **On a device, against a personal computer, measured:** a Mac mini M4 running Microsoft's bitnet.cpp spent 218 mJ
+  per token at 512 context and 260 at 2,048, at about 40 tokens per second. MAP would spend 32 to 46× less and be about
+  60× faster. The Mac's memory was not measured, so the comparison favors the Mac. Phone accelerators: not yet
+  measured.
 - **How much chip it takes:** all of BitNet's weights and the memory of a 4,096-token conversation take about 300 mm²
   of cells at 3 nm (296 in the simulator), a large chip (the H100 is 814 mm²); the full-precision output layer stays in
   the host's memory, which reads only what it needs: it fits a computer, a car or a server; a phone would need a smaller model.
