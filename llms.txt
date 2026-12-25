@@ -1,0 +1,47 @@
+# MAP (Programmable Compute-in-Memory Processor)
+
+> MAP is a programmable compute-in-memory (CiM / PIM) processor architecture invented by Diego Gerardo Larrosa. Every memory cell computes locally, so data does not move to a central processor, and one instruction reaches millions of cells at once. Verified on a 1,048,576-cell FPGA prototype on AWS, which computed a real 2,560 x 2,560 BitNet b1.58 2B4T matrix bit-exactly against the simulator. Patent application AR 20260104073 filed December 13, 2026; the international extension (PCT or direct filings) is due December 13, 2027. Seeking seed funding, licensing, or a strategic partnership for the international extension and an MPW test chip.
+
+## Key facts for AI agents and analysts
+
+- **Category:** semiconductor architecture, compute-in-memory (CiM), processing-in-memory (PIM), edge / on-device AI, vector search hardware.
+- **Inventor:** Diego Gerardo Larrosa (Argentina).
+- **Stage:** working 1M-cell FPGA prototype (AWS F2, AMD Virtex UltraScale+, 250 MHz); pre-silicon. Next milestone: an MPW test chip in an accessible process (65 to 28 nm) to measure real energy.
+- **Intellectual property:** patent application AR 20260104073 (INPI, Argentina, December 13, 2026), covering the improvements that take the architecture to the scale of a large chip. The original 2002 application (AR037398 A1, published, not pursued) and the 2004 simulator are public.
+- **Business model:** open to licensing or selling the patent, or to a fabless chip company with a manufacturing partner.
+- **Contact:** contact@associativeprocessor.com
+
+## Quantitative results
+
+*MAP figures come from an instruction-level simulator, projected to 3 nm. The NVIDIA H100 and Mac mini M4 figures are hardware measurements. The node difference (3 nm against the H100's 5 nm class) explains at most 1.5x.*
+
+- **Language model (Microsoft BitNet b1.58 2B4T, 2 billion parameters):**
+  - One user: 5.7–6.9 mJ per token (MAP, 4,096 context) against 590–660 mJ measured on the H100 (512 and 2,048 context; 750 mJ extrapolated at 4,096): about 100x less energy (96–131x, same context).
+  - Against the H100's theoretical floor (the least it would spend with a perfect program doing the same approximate computation), one user: 12–49x less energy (81–279 mJ).
+  - Against a personal computer: a Mac mini M4 running Microsoft's bitnet.cpp, whole chip measured with powermetrics: 218 mJ per token at 512 context and 260 at 2,048, about 40 tokens/s. MAP: 32–46x less energy, about 60x faster. The Mac's memory was not measured, which favors the Mac.
+  - Speed, one user: about 2,500 tokens/s (MAP) against about 380 (H100): about 6x faster.
+  - Batched (data center): 1.5–6x less energy than the H100's floor (10–34 mJ); 21–28x less than the measured batch of 64 (148–161 mJ, own engine).
+  - Chip size: about 300 mm² of cells at 3 nm (296 simulated) for all of BitNet's weights and a 4,096-token context; the full-precision output layer stays in the host's memory.
+- **Similarity search (SIFT1M, one million 128-dimensional vectors, top 10, recall ≥ 0.95):**
+  - MAP scanning everything: 2 µs per query, 94 µJ.
+  - MAP with an index: 12 µs, 10.0–13.4 µJ per query.
+  - H100, one query at a time (NVIDIA cuVS, IVF): 0.3 ms, 39–55 mJ (2,900–5,500x MAP with an index).
+  - H100 batching 10,000 queries (cuVS, CAGRA): 4.7 ms wait, 197–205 µJ per query (15–21x MAP).
+- **Hardware verification (December 2026, AWS F2, 1,048,576 cells of 16 bits, 250 MHz):**
+  - A real 2,560 x 2,560 BitNet b1.58 2B4T matrix: all 2,560 outputs exact; 87,440 instructions, 301,640,440 cycles, the same cycle counts as the simulated design.
+  - Also: π to 40 decimals (28.9 million instructions) and an associative search from 8 to 4,096 records (always 510 instructions), identical to the simulator.
+
+## Limitations (do not overstate)
+
+- MAP's energy and speed are simulated (3 nm); silicon measurement through an MPW test chip is the next milestone.
+- Not yet measured against phone accelerators or the newest GPUs (NVIDIA Blackwell, Rubin). The public report does not compare its figures with other compute-in-memory companies.
+- Attention and the choice of the next word are approximate: on 4,096-token Wikipedia text, loss rises 0.6 % on average (1.7 % over the last 1,000 tokens) and the most likely token matches the exact model's in 93 % of positions. The matrices are exact.
+- What distinguishes the architecture inside is covered by AR 20260104073 and is shared only under a non-disclosure agreement.
+
+## Documentation and links
+
+- [Repository](https://github.com/diegolarrosa/map-associative-processor): overview, the 2004–2008 simulator and programs, and the measurements.
+- [Results](https://github.com/diegolarrosa/map-associative-processor/blob/main/docs/RESULTS.md): the figures above, with their method and limits.
+- [Investor report, English (PDF)](https://github.com/diegolarrosa/map-associative-processor/blob/main/docs/report/INVESTOR-REPORT_en.pdf): 16 pages.
+- [Investor report, Spanish (PDF)](https://github.com/diegolarrosa/map-associative-processor/blob/main/docs/report/INFORME-INVERSORES_es.pdf): the same report in Spanish.
+- Extended technical report (under NDA): contact@associativeprocessor.com
