@@ -1,5 +1,7 @@
 # MAP — a massively parallel associative processor (2002 / 2004–2008)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25673545.svg)](https://doi.org/10.5281/zenodo.25673545)
+
 An associative processor in which the bits of each number are spread across many small memory cells, and
 every operation is a masked search or a masked write applied to all cells at once. There is no adder and no
 ALU: arithmetic is microcode made of those two operations and a cascade between cells at power-of-two

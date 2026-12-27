@@ -8,6 +8,7 @@
 - **Inventor:** Diego Gerardo Larrosa (Rosario, Argentina).
 - **Stage:** working 1M-cell FPGA prototype (AWS F2, AMD Virtex UltraScale+, 250 MHz); pre-silicon. Next milestone: an MPW test chip in an accessible process (65 to 28 nm) to measure real energy.
 - **Intellectual property:** patent application AR 20260104073 (INPI, Argentina, December 13, 2026), covering the improvements that take the architecture to the scale of a large chip. The original 2002 application (AR037398 A1, published, not pursued) and the 2004 simulator are public.
+- **Citation:** MAP v1.0 (December 2026), DOI [10.5281/zenodo.25673545](https://doi.org/10.5281/zenodo.25673545) (Zenodo; also archived in Software Heritage).
 - **Business model:** open to licensing or selling the patent, or to a fabless chip company with a manufacturing partner.
 - **Contact:** contact@associativeprocessor.com
 
